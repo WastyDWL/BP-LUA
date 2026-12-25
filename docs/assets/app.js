@@ -135,7 +135,7 @@
   $('prev-page').addEventListener('click',()=>turnPage(-1));$('next-page').addEventListener('click',()=>turnPage(1));
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)){e.preventDefault();$('api-search').focus();}});
   function readHash(){const prefix='#api/';if(!location.hash.startsWith(prefix))return false;let id;try{id=decodeURIComponent(location.hash.slice(prefix.length));}catch(_){return false;}if(!byId.has(id))return false;Object.assign(state,{query:'',family:'all',category:'all',status:'all',page:Math.floor(all.findIndex(e=>e.id===id)/state.pageSize),selected:id});$('api-search').value='';$('api-family').value='all';$('api-status').value='all';categories();filter(true);$('api').scrollIntoView();return true;}
-  const pages=['top','start','lifecycle','api','examples','cinematics','mod-sources','mods','faq'];
+  const pages=['top','start','lifecycle','api','examples','cinematics','texture-layers','mod-sources','mods','faq'];
   let activePage='top';
   const search=$('api-search').closest('label');$('global-search').append(search);
   function showPage(id){activePage=id;for(const key of pages)$(key).hidden=key!==id;document.querySelectorAll('#sidebar nav a').forEach(a=>{const h=a.getAttribute('href');const active=h===location.hash||h==='#'+id&&(!location.hash||location.hash.startsWith('#example-')||location.hash.startsWith('#api/'));a.classList.toggle('nav-active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});$('sidebar').classList.remove('open');$('nav-toggle').setAttribute('aria-expanded','false');window.scrollTo(0,0);}

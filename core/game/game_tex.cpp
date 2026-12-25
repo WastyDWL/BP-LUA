@@ -107,25 +107,37 @@ bool is_image_name(const std::string& s) {
     return e == ".tga" || e == ".dds" || e == ".bmp" || e == ".png" || e == ".jpg";
 }
 
-struct Mat { uint32_t index; std::string name, file; int slot; };
-bool read_mat(uint32_t i, Mat& m) {
-    uint32_t p = 0;
-    if (!rd(g_mat_tab + i * 4, &p, 4) || !p) return false;
-    if(p>0xffffffffu-48u)return false;
-    uint8_t type=0;uint32_t np=0;
-    if(!rd(p,&type,1)||!rd(p+8,&np,4))return false;
+struct Mat { uint32_t index; std::string name, file; int slot; unsigned layer=1; uint8_t type=0; };
+bool read_mat_layer(uint32_t i, unsigned layer, Mat& m) {
+    uint32_t p=0;
+    if (!rd(g_mat_tab + i*4, &p, 4) || !p || p>0xffffffffu-0xc4u) return false;
+    uint8_t type=0; uint32_t np=0;
+    if (!rd(p,&type,1) || !rd(p+8,&np,4)) return false;
+    uint32_t dynamic_count=0; uint8_t second=0;
+    if (type==7 && !rd(p+0x1c,&dynamic_count,4)) return false;
+    if (type==0 && !rd(p+0x1c,&second,1)) return false;
+    if (layer>=texture_layer_count(type,dynamic_count,second!=0)) return false;
     char buf[264];
-    m.index=i;m.name=rd_cstr(np,buf,sizeof(buf))?buf:"";m.file.clear();
-    // Runtime record layouts are packed and vary by material type. A byte
-    // sweep fabricated addresses out of adjacent floats and caused hundreds
-    // of unnecessary first-chance access violations while loading a level.
-    const int off=texture1_offset(type);
+    m.index=i; m.layer=layer+1; m.type=type;
+    m.name=rd_cstr(np,buf,sizeof(buf))?buf:"";m.file.clear();m.slot=-1;
+    const int off=texture_layer_offset(type,layer);
     uint32_t fp=0;
-    if(off>=0 && rd(p+(uint32_t)off,&fp,4) && rd_cstr(fp,buf,sizeof(buf)) && is_image_name(buf) && !strchr(buf,':'))m.file=buf;
-    uint16_t idx = 0;
-    m.slot = rd(g_idx_tab + i * 0xC, &idx, 2) ? idx : -1;
+    if (off>=0 && rd(p+uint32_t(off),&fp,4) && rd_cstr(fp,buf,sizeof(buf)) && is_image_name(buf) && !strchr(buf,':')) m.file=buf;
+    // The dynamic terrain layer array has 32 u16 slots allocated by
+    // sub_6101B1C0. Never reinterpret its auxiliary mask index as a layer.
+    const uint32_t row=g_idx_tab+i*0xc;
+    uint16_t slot=0xffff;
+    if(type==7){
+        uint32_t layers=0;
+        if(rd(row+8,&layers,4) && layers && layers<=0xffffffffu-64u)
+            rd(layers+layer*2,&slot,2);
+    }else{
+        rd(row+layer*2,&slot,2);
+    }
+    if(slot!=0xffff)m.slot=slot;
     return true;
 }
+bool read_mat(uint32_t i, Mat& m) { return read_mat_layer(i,0,m); }
 
 bool in_module(HMODULE m, uint32_t a) {
     if (!m) return false;
@@ -486,6 +498,8 @@ IDirect3DTexture9* check_slot(lua_State* L, int i, D3DSURFACE_DESC& d) {
 void push_mat(lua_State* L, const Mat& m) {
     lua_createtable(L, 0, 8);
     lua_pushinteger(L, m.index); lua_setfield(L, -2, "material");
+    lua_pushinteger(L, m.layer); lua_setfield(L, -2, "layer");
+    lua_pushinteger(L, m.type); lua_setfield(L, -2, "material_type");
     lua_pushstring(L, m.name.c_str()); lua_setfield(L, -2, "name");
     lua_pushstring(L, m.file.c_str()); lua_setfield(L, -2, "file");
     lua_pushinteger(L, m.slot); lua_setfield(L, -2, "slot");
@@ -520,6 +534,24 @@ int l_list(lua_State* L) {
         if (!want.empty() && lower_path(m.file).find(want) == std::string::npos && lower_path(m.name).find(want) == std::string::npos) continue;
         push_mat(L, m);
         lua_rawseti(L, -2, k++);
+    }
+    return 1;
+}
+// Enumerate all actual renderer colour-layer slots, including layered and
+// terrain materials. Keep list/find as primary-layer-compatible helpers.
+int l_list_layers(lua_State* L) {
+    std::string want=lower_path(luaL_optstring(L,1,""));
+    lua_newtable(L);
+    if(!find_tables())return 1;
+    int k=1;const uint32_t n=mat_count();
+    for(uint32_t i=0;i<n;++i){
+        for(unsigned layer=0;layer<32;++layer){
+            Mat m;
+            if(!read_mat_layer(i,layer,m))break;
+            if(m.file.empty()||m.slot<0)continue;
+            if(!want.empty()&&lower_path(m.file).find(want)==std::string::npos&&lower_path(m.name).find(want)==std::string::npos)continue;
+            push_mat(L,m);lua_rawseti(L,-2,k++);
+        }
     }
     return 1;
 }
@@ -662,11 +694,12 @@ std::unordered_map<uintptr_t, std::pair<int, std::string>> ptr_slots() {
     if (!find_tables()) return r;
     uint32_t n = mat_count();
     for (uint32_t i = 0; i < n; ++i) {
-        Mat m;
-        if (!read_mat(i, m) || m.slot < 0) continue;
-        uint32_t raw[2];
-        raw_ptrs(m.slot, raw);
-        for (auto p : raw) if (p && !r.count(p)) r[p] = { m.slot, m.file };
+        for(unsigned layer=0;layer<32;++layer){
+            Mat m;if(!read_mat_layer(i,layer,m))break;
+            if(m.slot<0)continue;
+            uint32_t raw[2];raw_ptrs(m.slot,raw);
+            for(auto p:raw)if(p&&!r.count(p))r[p]={m.slot,m.file};
+        }
     }
     return r;
 }
@@ -849,7 +882,7 @@ void open_lua(lua_State* L) {
     gfx::set_game_texture_resolver(&resolve_for_gfx);
     restore_all();                                    // новое состояние Lua: всё, что меняли моды, — назад
     static const luaL_Reg fns[] = {
-        { "available", l_available }, { "list", l_list }, { "find", l_find }, { "read", l_read },
+        { "available", l_available }, { "list", l_list }, { "list_layers", l_list_layers }, { "find", l_find }, { "read", l_read },
         { "original", l_original }, { "write", l_write }, { "restore", l_restore }, { "stamp", l_stamp },
         { "hits", l_hits }, { "prepare", l_prepare }, { "trace", l_trace }, { "traced", l_traced }, { "read_ptr", l_read_ptr },
         { "write_ptr", l_write_ptr }, { "restore_ptr", l_restore_ptr }, { "find_color", l_find_color },

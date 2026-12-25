@@ -487,6 +487,55 @@
       "script": "main.lua (local QA, not included)",
       "log": "02-anim_dump.log (local QA, not included)",
       "detail": "Guard in scan returned only when player pointer existed; NPC snapshot logged. Exact pointer not printed."
+    },
+    {
+      "name": "bp.texture.list_layers",
+      "verification_scope": "actual_game",
+      "arguments": "(\"\")",
+      "observed_result": "3177 записей; 579 дополнительных слоёв; terrain TERRA texture1 -> slot 1148",
+      "script": "00_winter_qa.lua (local QA, not included)",
+      "log": "20261226-032542, 20261226-032817, 20261226-033225 (local QA, not included)",
+      "detail": "Steam x86, new native candidate. 33 then 54 texture replacements; three QA passes completed without Lua errors and original game assets were byte-identical after restoration. Does not certify the published RC1 binary."
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.list"
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.play_rf2"
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.play_avi"
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.state"
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.is_busy"
+    },
+    {
+      "verification_scope": "sandbox",
+      "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+      "name": "bp.cinematics.stop_avi"
+    },
+    {
+      "verification_scope": "actual_game",
+      "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
+      "name": "cutscene.available"
+    },
+    {
+      "verification_scope": "actual_game",
+      "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
+      "name": "cutscene.play"
     }
   ]
 }

@@ -16,7 +16,7 @@
 <body>
   <a class="skip" href="#content">К содержанию</a>
   <header class="topbar"><div class="top-inner"><button id="nav-toggle" type="button" aria-label="Открыть оглавление" aria-expanded="false">☰</button><a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="32" height="32"><strong>BP-LUA</strong><small>Документация</small></a><div id="global-search"></div><div class="header-links"><a href="https://github.com/WastyDWL/BP-LUA-Compiler/releases">Compiler ↗</a><a href="https://github.com/WastyDWL/BP-LUA">GitHub ↗</a></div></div></header>
-  <div class="wiki-layout"><aside id="sidebar" class="sidebar" aria-label="Оглавление"><nav><p class="nav-label">Руководство</p><a href="#top">Начало</a><a href="#start">Установка</a><a href="#lifecycle">Первый мод и события</a><p class="nav-label">Справочник</p><a href="#api">API — все функции</a><a href="#api-family/public">Публичный Lua API</a><a href="#api-family/advanced">Нативный API</a><a href="#api-family/discovered">Исследуется</a><details><summary>Категории API</summary><div id="category-nav"></div></details><p class="nav-label">Примеры и моды</p><a href="#examples">Учебные примеры</a><a href="#cinematics">Кат-сцены RF2 и AVI</a><a href="#mod-sources">Примеры из модов</a><a href="#mods">Готовые моды</a><a href="#faq">Частые вопросы</a></nav><div class="sidebar-foot">Lua 5.4.7 · Windows x86<br>Предварительная версия 0.1.0-rc.1</div></aside><main id="content" tabindex="-1">
+  <div class="wiki-layout"><aside id="sidebar" class="sidebar" aria-label="Оглавление"><nav><p class="nav-label">Руководство</p><a href="#top">Начало</a><a href="#start">Установка</a><a href="#lifecycle">Первый мод и события</a><p class="nav-label">Справочник</p><a href="#api">API — все функции</a><a href="#api-family/public">Публичный Lua API</a><a href="#api-family/advanced">Нативный API</a><a href="#api-family/discovered">Исследуется</a><details><summary>Категории API</summary><div id="category-nav"></div></details><p class="nav-label">Примеры и моды</p><a href="#examples">Учебные примеры</a><a href="#texture-layers">Слои материалов и текстуры</a><a href="#cinematics">Кат-сцены RF2 и AVI</a><a href="#mod-sources">Примеры из модов</a><a href="#mods">Готовые моды</a><a href="#faq">Частые вопросы</a></nav><div class="sidebar-foot">Lua 5.4.7 · Windows x86<br>Предварительная версия 0.1.0-rc.1</div></aside><main id="content" tabindex="-1">
 
     <section class="section wrap" id="top" aria-labelledby="welcome-title"><h1 id="welcome-title">Документация BP-LUA</h1><p>BP-Lua — плагин для Lua-модификаций Xenus: Точка кипения. Оно предоставляет доступ к событиям, персонажам, интерфейсу, инвентарю, карте и состоянию игрового мира.</p><div class="callout"><strong>Предварительная версия 0.1.0-rc.1</strong><p>Ядро доступно для тестирования. Длительная игровая обкатка ещё не завершена. Совместимость всех изданий игры не подтверждена.</p></div><h2>С чего начать</h2><ul class="contents-list"><li><a href="#start">Установка BP-LUA</a> — готовый архив и расположение файлов.</li><li><a href="#lifecycle">Первый мод и события</a> — структура скрипта и жизненный цикл.</li><li><a href="#api-family/public">Публичный Lua API</a> — функции с понятными именами.</li><li><a href="#examples">Примеры</a> — готовые учебные скрипты с объяснениями.</li><li><a href="#mods">Готовые моды</a> — официальные и экспериментальные комплекты.</li></ul><h2>Для разработчиков</h2><p><a href="https://github.com/WastyDWL/BP-LUA-Compiler/releases">BP-LUA Compiler</a> проверяет Lua 5.4.7, подсказывает стандартные функции Lua, API BP-LUA и встроенный LÖVE, управляет файлами проекта и собирает моды. <a href="https://github.com/WastyDWL/BP-LUA-Compiler/blob/main/docs/usage.md">Руководство по редактору</a>. <a href="https://github.com/WastyDWL/BP-LUA/blob/main/docs/BUILD.md">Сборка ядра из исходников</a>.</p><p>Справочник различает игровые тесты, песочницу, проверки ABI и сведения из SDK. Не все перечисленные экспортные символы доступны для вызова.</p></section>
     <section class="section wrap" id="start" aria-labelledby="start-title">
@@ -67,6 +67,38 @@
 <h3>Нативная цепочка RF2</h3><p>Просмотрщик проверяет <code>cutscene.available()</code>, наличие файлов, активность сюжета и загруженную клетку. При необходимости вызывает <code>bp.game.mapLoadSM(smid)</code>, снова проверяет загрузку и вызывает <code>cutscene.play(id, smid, -1, 0)</code>. Последние два аргумента — проверенный режим без переноса игрока в миссионную точку. <strong>Не вызывайте сырой нативный API без этих проверок.</strong></p>
 <h3>AVI</h3><p>Родной видеодекодер Xenus и вывод его текстуры в Direct3D9. Перед видео мод показывает подготовку, останавливает игровую симуляцию и возвращает её состояние при завершении/отмене. Для триггера не нужно обращаться к памяти или vtable.</p>
 <p><strong>Проверено:</strong> API из отдельного Lua-мода — список, постановка запросов, отмена очереди и передача RF2/AVI в песочнице. В реальной Xenus проверены запуск RF2 и AVI из меню, вывод 373 кадров, Escape, пауза и восстановление состояния здоровья. Не все издания и пользовательские сцены проверены.</p></section>
+<section id="texture-layers" class="section wrap" aria-labelledby="layers-title"><h1 id="layers-title">Слои материалов и текстуры</h1><div class="callout"><strong>Новый кандидат ядра</strong><p>В опубликованном RC1 от 25 декабря доступны только прежние функции первого слоя. Полное перечисление добавлено в исходники и проверено в Steam x86.</p></div><p>Используйте <code>bp.texture.list_layers(name_filter?)</code>, когда материал содержит несколько цветовых слоёв. <code>layer</code> — номер с 1; <code>slot</code> — реальный слот текстуры; маска смешивания terrain не считается цветовым слоем.</p><h2>Найти дополнительные слои</h2><p>Код ничего не меняет, выводит данные при первом входе в игру.</p><pre><code>local bp = require(&quot;bp&quot;)
+local scanned = false
+function love.update()
+    if scanned or not bp.in_game() or not bp.texture.available() then return end
+    scanned = true
+    for _, layer in ipairs(bp.texture.list_layers(&quot;kir_gr_grass&quot;)) do
+        if layer.layer and layer.layer &gt; 1 then
+            log.info((&quot;material=%s layer=%d slot=%d file=%s&quot;):format(
+                layer.name, layer.layer, layer.slot, layer.file))
+        end
+    end
+end
+</code></pre><h2>Подмена второго слоя</h2><p>Подготовьте свою текстуру <code>plugins/bp-lua/mods/my_snow/textures/snow.png</code>. При выгрузке восстановите только те записи, которые изменили сами.</p><pre><code>local bp = require(&quot;bp&quot;)
+local changed, next_scan = {}, 0
+function love.update()
+    local now = love.timer.getTime()
+    if not bp.in_game() or not bp.texture.available() or now &lt; next_scan then return end
+    next_scan = now + 2
+    for _, layer in ipairs(bp.texture.list_layers(&quot;city2\\cty_plitka8&quot;)) do
+        if layer.layer and layer.layer &gt; 1 and layer.w and layer.h
+            and not layer.changed and not changed[layer.slot] then
+            local ok = pcall(bp.texture.write_image, layer, &quot;mods/my_snow/textures/snow.png&quot;)
+            if ok then changed[layer.slot] = layer end
+        end
+    end
+end
+events.on(&quot;shutdown&quot;, function()
+    for _, layer in pairs(changed) do
+        pcall(bp.texture.restore_original, layer)
+    end
+end)
+</code></pre><p>Подробности и ограничения: <a href="texture-layers.md">руководство по слоям материалов</a>. Кандидат в игре перечислил 3177 слоёв, из них 579 дополнительных; 54 поверхности были заменены зимним модом, исходные файлы остались неизменными.</p></section>
     <section id="examples" class="section wrap" aria-labelledby="examples-title">
       <div class="section-heading"><div><div class="eyebrow">04 / УЧЕБНЫЕ ПРОЕКТЫ</div><h1 id="examples-title">Учебные примеры</h1></div><p>Короткие самостоятельные скрипты. Каждый объясняет, куда вставить код, что произойдёт и какой сценарий проверен.</p></div>
       <div class="recipe-controls"><label>Сложность <select id="tutorial-level"><option value="all">Все уровни</option><option value="beginner">Начальный</option><option value="intermediate">Средний</option><option value="advanced">Продвинутый</option></select></label><span id="tutorial-count" class="muted" aria-live="polite"></span></div><div id="tutorials" class="example-grid"></div>

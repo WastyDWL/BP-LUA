@@ -1257,6 +1257,31 @@
       ]
     },
     {
+      "name": "bp.texture.list_layers",
+      "signature": "bp.texture.list_layers(name_filter?) -> table",
+      "description": "Перечисляет цветовые слои материалов, включая второй и последующие слои LAYERED/TERRAIN. Возвращает записи с layer (нумерация с 1), material, material_type, file, slot и данными загруженной текстуры. Новый API ядра: в архиве RC1 от 25 декабря доступно только прежнее перечисление первого слоя.",
+      "category": "texture",
+      "status": "public_helper",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "actual_game"
+      ],
+      "runtime_evidence": [
+        {
+          "name": "bp.texture.list_layers",
+          "verification_scope": "actual_game",
+          "arguments": "(\"\")",
+          "observed_result": "3177 записей; 579 дополнительных слоёв; terrain TERRA texture1 -> slot 1148",
+          "script": "00_winter_qa.lua (local QA, not included)",
+          "log": "20261226-032542, 20261226-032817, 20261226-033225 (local QA, not included)",
+          "detail": "Steam x86, new native candidate. 33 then 54 texture replacements; three QA passes completed without Lua errors and original game assets were byte-identical after restoration. Does not certify the published RC1 binary."
+        }
+      ],
+      "source": "lua/bp/texture.lua",
+      "requires": "Core candidate with native gametex.list_layers; current RC1 lacks all-layer enumeration"
+    },
+    {
       "name": "bp.texture.find_by_name",
       "signature": "bp.texture.find_by_name(filename)",
       "description": "Найти материал или текстуру по имени файла.",
@@ -2017,7 +2042,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2031,7 +2056,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.list"
         }
       ]
     },
@@ -2043,7 +2069,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2057,7 +2083,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.play_rf2"
         }
       ]
     },
@@ -2069,7 +2096,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2083,7 +2110,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.play_avi"
         }
       ]
     },
@@ -2095,7 +2123,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2104,7 +2132,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.state"
         }
       ]
     },
@@ -2116,7 +2145,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2125,7 +2154,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.is_busy"
         }
       ]
     },
@@ -2137,7 +2167,7 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": true,
+      "verified_runtime": false,
       "verification_scopes": [
         "sandbox"
       ],
@@ -2146,7 +2176,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
-          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
+          "name": "bp.cinematics.stop_avi"
         }
       ]
     },
@@ -144942,7 +144973,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "actual_game",
-          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus."
+          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
+          "name": "cutscene.available"
         }
       ]
     },
@@ -144981,7 +145013,8 @@
       "runtime_evidence": [
         {
           "verification_scope": "actual_game",
-          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus."
+          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
+          "name": "cutscene.play"
         }
       ]
     }
@@ -157007,7 +157040,7 @@
     }
   ],
   "counts": {
-    "public": 131,
+    "public": 132,
     "advanced": 2816,
     "sdk_exact_callable": 2514,
     "sdk_named_callable": 2514,

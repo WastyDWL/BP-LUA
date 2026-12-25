@@ -21,6 +21,13 @@ function T.available() return gametex ~= nil and gametex.available() end
 
 -- Список материалов с текстурами: часть имени файла или материала (без регистра), например "hud\\"
 function T.list(part) return gametex and gametex.list(part or "") or {} end
+-- All loaded/discovered colour layers (1-based), including layered and
+-- terrain materials. Each entry can be passed directly to read/write/restore.
+-- Older cores keep their primary-layer behavior as a compatibility fallback.
+function T.list_layers(part)
+    if not gametex then return {} end
+    return (gametex.list_layers or gametex.list)(part or "")
+end
 
 -- Запись о текстуре по имени файла ("hud\menudetail.tga", можно с "textures\\" и "/") или nil
 function T.find(file)

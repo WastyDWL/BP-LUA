@@ -11,13 +11,15 @@ for key in ('public','advanced'):
 for key in ('discovered','excluded','non_callable_data'):
     assert all(not x['callable'] for x in catalog[key])
 assert len({x['name'] for x in catalog['public']+catalog['advanced']})==len(catalog['public']+catalog['advanced'])
-bykey={(x['dll'],x['export']):x for x in catalog['advanced']}
+native=[x for x in catalog['advanced'] if x.get('dll') and x.get('export')]
+assert {x['name'] for x in catalog['advanced'] if x not in native} == {'cutscene.available','cutscene.play'}
+bykey={(x['dll'],x['export']):x for x in native}
 for mod in ('game','vital'):
     rows=list(csv.DictReader((root/f'docs/reverse/{mod}.dll.exports.csv').open(encoding='utf-8-sig')))
     expected={(mod+'.dll',x['mangled']) for x in rows}
     got={(x['dll'],x['export']) for key in ('advanced','discovered','excluded','non_callable_data') for x in catalog[key] if x.get('export') and x['dll']==mod+'.dll'}
     assert expected==got, (mod,len(expected-got),len(got-expected))
-    assert sum(1 for x in catalog['advanced'] if x['dll']==mod+'.dll')==len([k for k in bykey if k[0]==mod+'.dll'])
+    assert sum(1 for x in native if x['dll']==mod+'.dll')==len([k for k in bykey if k[0]==mod+'.dll'])
     s=(root/f'lua/bp/api_{mod}.lua').read_text(encoding='utf-8')
     for name,export,conv,sig in re.findall(r'^\s*\["([^"\n]+)"\]\s*=\s*\{"([^"\n]+)",\s*"([cstf])",\s*"([^"]+)"\},',s,re.M):
         x=bykey[(mod+'.dll',export)]
@@ -29,9 +31,9 @@ assert len(known)==47 and all(x['sdk_exact_signature'] for x in known)
 assert {x['name'] for x in known if x['status']=='abi_review_required'}=={
  'bp.game.upgradeGetLevel','bp.game.upgradeGetParameterLevel','bp.vital.clGetFocus','bp.vital.msgSendOutside','bp.vital.GetCurTime','bp.vital.pwNewInitBuffer'}
 assert all(x['sdk_abi_type_match'] is False for x in known if x['status']=='abi_review_required')
-assert sum(x['sdk_exact_signature'] for x in catalog['advanced'])==2514
-assert sum(x['sdk_abi_type_match'] is True for x in catalog['advanced'])==2508
-assert all(p['sdk_name'] for x in catalog['advanced'] if x['sdk_exact_signature'] for p in x['parameters'])
+assert sum(x['sdk_exact_signature'] for x in native)==2514
+assert sum(x['sdk_abi_type_match'] is True for x in native)==2508
+assert all(p['sdk_name'] for x in native if x['sdk_exact_signature'] for p in x['parameters'])
 found=next(x for x in catalog['discovered'] if x.get('export')=='missionAccomplish')
 assert [p['sdk_name'] for p in found['parameters']]==['mission_id','subid','bSetTriger'] and not found['callable']
 assert bykey[('game.dll','?missionTake@@YAXH@Z')]['callable']

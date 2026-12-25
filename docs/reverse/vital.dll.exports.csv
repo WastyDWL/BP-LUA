@@ -1,0 +1,1668 @@
+﻿ordinal,rva,preferred_va,section,kind,class,signature,mangled,shares_address_with,imported_by_game_dll
+3,0x68B50,0x55068B50,.text,func,Camera,Camera::Camera(void),??0Camera@@QAE@XZ,0,
+165,0x1210,0x55001210,.text,func,Camera,class Camera & Camera::operator=(class Camera const &),??4Camera@@QAEAAV0@ABV0@@Z,0,
+720,0x68BA0,0x55068BA0,.text,func,Camera,void Camera::Update(void),?Update@Camera@@QAEXXZ,0,
+166,0x1250,0x55001250,.text,func,ibuffer,class ibuffer & ibuffer::operator=(class ibuffer const &),??4ibuffer@@QAEAAV0@ABV0@@Z,0,
+229,0x8E728,0x5508E728,.rdata,vftable,ibuffer,const ibuffer::`vftable',??_7ibuffer@@6B@,0,
+4,0x1230,0x55001230,.text,func,ibuffer,ibuffer::ibuffer(class ibuffer const &),??0ibuffer@@QAE@ABV0@@Z,0,
+6,0x38C10,0x55038C10,.text,func,ibuffer,ibuffer::ibuffer(void),??0ibuffer@@QAE@XZ,0,yes
+124,0x38C30,0x55038C30,.text,func,ibuffer,ibuffer::~ibuffer(void),??1ibuffer@@QAE@XZ,0,yes
+1085,0x39D10,0x55039D10,.text,func,ibuffer,unsigned char * ibuffer::load(unsigned char *),?load@ibuffer@@QAEPAEPAE@Z,0,yes
+1381,0x39CA0,0x55039CA0,.text,func,ibuffer,unsigned char * ibuffer::save(unsigned char *),?save@ibuffer@@QAEPAEPAE@Z,0,yes
+422,0x391A0,0x550391A0,.text,func,ibuffer,"virtual float ibuffer::GetFloat(unsigned char,float)",?GetFloat@ibuffer@@UAEMEM@Z,0,
+423,0x395E0,0x550395E0,.text,func,ibuffer,"virtual float ibuffer::GetFrame(unsigned char,float,unsigned short *,unsigned short *,unsigned short *)",?GetFrame@ibuffer@@UAEMEMPAG00@Z,0,
+452,0x39060,0x55039060,.text,func,ibuffer,"virtual float ibuffer::GetLoopLen(unsigned char,unsigned char *,unsigned char *)",?GetLoopLen@ibuffer@@UAEMEPAE0@Z,0,
+495,0x39160,0x55039160,.text,func,ibuffer,virtual float ibuffer::GetStartTime(unsigned char),?GetStartTime@ibuffer@@UAEME@Z,0,
+313,0x39A30,0x55039A30,.text,func,ibuffer,virtual int ibuffer::Changed(void),?Changed@ibuffer@@UAEHXZ,0,
+394,0x39000,0x55039000,.text,func,ibuffer,"virtual int ibuffer::GetCmdLen(unsigned char,unsigned char)",?GetCmdLen@ibuffer@@UAEHEE@Z,0,
+534,0x395C0,0x550395C0,.text,func,ibuffer,virtual int ibuffer::IsPlaying(unsigned char),?IsPlaying@ibuffer@@UAEHE@Z,0,
+377,0x39340,0x55039340,.text,func,ibuffer,"virtual void ibuffer::GetAngle(unsigned char,float,float * const)",?GetAngle@ibuffer@@UAEXEMQAM@Z,0,
+529,0x38D00,0x55038D00,.text,func,ibuffer,"virtual void ibuffer::InitAngle(unsigned char,float,float * const)",?InitAngle@ibuffer@@UAEXEMQAM@Z,0,
+530,0x38CC0,0x55038CC0,.text,func,ibuffer,"virtual void ibuffer::InitFloat(unsigned char,float,float)",?InitFloat@ibuffer@@UAEXEMM@Z,0,
+531,0x38D40,0x55038D40,.text,func,ibuffer,"virtual void ibuffer::InitFrame(unsigned char,float,float)",?InitFrame@ibuffer@@UAEXEMM@Z,0,
+579,0x38FA0,0x55038FA0,.text,func,ibuffer,virtual void ibuffer::LoopBegin(unsigned char),?LoopBegin@ibuffer@@UAEXE@Z,0,
+580,0x38FD0,0x55038FD0,.text,func,ibuffer,virtual void ibuffer::LoopEnd(unsigned char),?LoopEnd@ibuffer@@UAEXE@Z,0,
+671,0x39A70,0x55039A70,.text,func,ibuffer,virtual void ibuffer::SetMark(void),?SetMark@ibuffer@@UAEXXZ,0,
+929,0x38F10,0x55038F10,.text,func,ibuffer,"virtual void ibuffer::cmdIncrease(unsigned char,float * const,float * const)",?cmdIncrease@ibuffer@@UAEXEQAM0@Z,0,
+931,0x38EB0,0x55038EB0,.text,func,ibuffer,"virtual void ibuffer::cmdInterpolate(unsigned char,float * const,float * const,float)",?cmdInterpolate@ibuffer@@UAEXEQAM0M@Z,0,
+930,0x38D90,0x55038D90,.text,func,ibuffer,"virtual void ibuffer::cmdInterpolate(unsigned char,float,float,float)",?cmdInterpolate@ibuffer@@UAEXEMMM@Z,0,
+932,0x38E40,0x55038E40,.text,func,ibuffer,"virtual void ibuffer::cmdInterpolateFrame(unsigned char,float,float,float)",?cmdInterpolateFrame@ibuffer@@UAEXEMMM@Z,0,
+933,0x39BE0,0x55039BE0,.text,func,ibuffer,"virtual void ibuffer::compare(unsigned char,struct t_bitptr *)",?compare@ibuffer@@UAEXEPAUt_bitptr@@@Z,0,
+1038,0x38C60,0x55038C60,.text,func,ibuffer,"virtual void ibuffer::init(unsigned char,unsigned char,float)",?init@ibuffer@@UAEXEEM@Z,0,
+1290,0x38F60,0x55038F60,.text,func,ibuffer,"virtual void ibuffer::pause(unsigned char,float)",?pause@ibuffer@@UAEXEM@Z,0,
+1342,0x39B50,0x55039B50,.text,func,ibuffer,"virtual void ibuffer::read(struct t_netpacket *,float)",?read@ibuffer@@UAEXPAUt_netpacket@@M@Z,0,
+1641,0x39AC0,0x55039AC0,.text,func,ibuffer,virtual void ibuffer::write(struct t_netpacket *),?write@ibuffer@@UAEXPAUt_netpacket@@@Z,0,
+167,0x3B70,0x55003B70,.text,func,t_ambientbox,class t_ambientbox & t_ambientbox::operator=(class t_ambientbox const &),??4t_ambientbox@@QAEAAV0@ABV0@@Z,0,
+250,0x8E708,0x5508E708,.rdata,vftable,t_ambientbox,const t_ambientbox::`vftable',??_7t_ambientbox@@6B@,0,
+425,0x44330,0x55044330,.text,func,t_ambientbox,static struct en_varinfo * t_ambientbox::GetInitClassInfo(int &),?GetInitClassInfo@t_ambientbox@@SAPAUen_varinfo@@AAH@Z,0,
+7,0x3A90,0x55003A90,.text,func,t_ambientbox,t_ambientbox::t_ambientbox(class t_ambientbox const &),??0t_ambientbox@@QAE@ABV0@@Z,0,
+16,0x44310,0x55044310,.text,func,t_ambientbox,t_ambientbox::t_ambientbox(void),??0t_ambientbox@@QAE@XZ,0,
+125,0x44320,0x55044320,.text,func,t_ambientbox,virtual t_ambientbox::~t_ambientbox(void),??1t_ambientbox@@UAE@XZ,0,
+1343,0x44340,0x55044340,.text,func,t_ambientbox,"virtual void t_ambientbox::read(int,unsigned char *)",?read@t_ambientbox@@UAEXHPAE@Z,0,
+168,0x49C0,0x550049C0,.text,func,t_animbtn,class t_animbtn & t_animbtn::operator=(class t_animbtn const &),??4t_animbtn@@QAEAAV0@ABV0@@Z,0,
+251,0x8E910,0x5508E910,.rdata,vftable,t_animbtn,const t_animbtn::`vftable',??_7t_animbtn@@6B@,0,
+427,0x59C50,0x55059C50,.text,func,t_animbtn,static struct en_varinfo * t_animbtn::GetInitClassInfo(int &),?GetInitClassInfo@t_animbtn@@SAPAUen_varinfo@@AAH@Z,0,
+17,0x4900,0x55004900,.text,func,t_animbtn,t_animbtn::t_animbtn(class t_animbtn const &),??0t_animbtn@@QAE@ABV0@@Z,0,
+18,0x593D0,0x550593D0,.text,func,t_animbtn,t_animbtn::t_animbtn(int),??0t_animbtn@@QAE@H@Z,0,
+455,0x59800,0x55059800,.text,func,t_animbtn,virtual struct t_nvtitem * t_animbtn::GetNetClassInfo(void),?GetNetClassInfo@t_animbtn@@UAEPAUt_nvtitem@@XZ,0,
+126,0x59440,0x55059440,.text,func,t_animbtn,virtual t_animbtn::~t_animbtn(void),??1t_animbtn@@UAE@XZ,0,
+1086,0x59FB0,0x55059FB0,.text,func,t_animbtn,virtual unsigned char * t_animbtn::load(unsigned char *),?load@t_animbtn@@UAEPAEPAE@Z,0,
+1382,0x59EE0,0x55059EE0,.text,func,t_animbtn,virtual unsigned char * t_animbtn::save(unsigned char *),?save@t_animbtn@@UAEPAEPAE@Z,0,
+379,0x59470,0x55059470,.text,func,t_animbtn,"virtual unsigned char t_animbtn::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_animbtn@@UAEEQAM0PAUtMorphParams@@HPAE@Z,0,
+333,0x59E30,0x55059E30,.text,func,t_animbtn,"virtual void t_animbtn::CreateRigidBody(int,float,float,float,float,float)",?CreateRigidBody@t_animbtn@@UAEXHMMMMM@Z,0,
+547,0x59560,0x55059560,.text,func,t_animbtn,virtual void t_animbtn::LinkToQueue(void),?LinkToQueue@t_animbtn@@UAEXXZ,1,
+693,0x595B0,0x550595B0,.text,func,t_animbtn,virtual void t_animbtn::UnlinkFromQueue(void),?UnlinkFromQueue@t_animbtn@@UAEXXZ,1,
+722,0x59810,0x55059810,.text,func,t_animbtn,virtual void t_animbtn::UpdateNetTable(void),?UpdateNetTable@t_animbtn@@UAEXXZ,0,
+957,0x60650,0x55060650,.text,func,t_animbtn,"virtual void t_animbtn::feedback(int,short,struct t_netpacket *)",?feedback@t_animbtn@@UAEXHFPAUt_netpacket@@@Z,3,
+1344,0x59C60,0x55059C60,.text,func,t_animbtn,"virtual void t_animbtn::read(int,unsigned char *)",?read@t_animbtn@@UAEXHPAE@Z,0,
+1365,0x59990,0x55059990,.text,func,t_animbtn,"virtual void t_animbtn::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_animbtn@@UAEXEPAUt_netpacket@@@Z,0,
+1566,0x59600,0x55059600,.text,func,t_animbtn,"virtual void t_animbtn::svRcvMsg(int,void *,void *)",?svRcvMsg@t_animbtn@@UAEXHPAX0@Z,0,
+1580,0x59DA0,0x55059DA0,.text,func,t_animbtn,"virtual void t_animbtn::svSignal(unsigned char,int)",?svSignal@t_animbtn@@UAEXEH@Z,0,
+1642,0x59D90,0x55059D90,.text,func,t_animbtn,virtual void t_animbtn::write(unsigned char *),?write@t_animbtn@@UAEXPAE@Z,0,
+1654,0x59890,0x55059890,.text,func,t_animbtn,virtual void t_animbtn::writemsg(unsigned char),?writemsg@t_animbtn@@UAEXE@Z,0,
+1563,0x59E10,0x55059E10,.text,func,t_animbtn,void t_animbtn::svLockState(void),?svLockState@t_animbtn@@QAEXXZ,0,
+1583,0x59E20,0x55059E20,.text,func,t_animbtn,void t_animbtn::svUnlockState(void),?svUnlockState@t_animbtn@@QAEXXZ,0,
+169,0x4720,0x55004720,.text,func,t_animdoor,class t_animdoor & t_animdoor::operator=(class t_animdoor const &),??4t_animdoor@@QAEAAV0@ABV0@@Z,0,
+252,0x8EC78,0x5508EC78,.rdata,vftable,t_animdoor,const t_animdoor::`vftable',??_7t_animdoor@@6B@,0,
+428,0x5B130,0x5505B130,.text,func,t_animdoor,static struct en_varinfo * t_animdoor::GetInitClassInfo(int &),?GetInitClassInfo@t_animdoor@@SAPAUen_varinfo@@AAH@Z,0,
+19,0x45D0,0x550045D0,.text,func,t_animdoor,t_animdoor::t_animdoor(class t_animdoor const &),??0t_animdoor@@QAE@ABV0@@Z,0,
+20,0x5A070,0x5505A070,.text,func,t_animdoor,t_animdoor::t_animdoor(int),??0t_animdoor@@QAE@H@Z,0,yes
+308,0x5B8E0,0x5505B8E0,.text,func,t_animdoor,virtual int t_animdoor::BreakDoor(void),?BreakDoor@t_animdoor@@UAEHXZ,0,yes
+479,0x5BAC0,0x5505BAC0,.text,func,t_animdoor,"virtual int t_animdoor::GetRBBoxDebugInfo(struct t_debugrbinfo *,int *,int)",?GetRBBoxDebugInfo@t_animdoor@@UAEHPAUt_debugrbinfo@@PAHH@Z,0,yes
+456,0x5ABC0,0x5505ABC0,.text,func,t_animdoor,virtual struct t_nvtitem * t_animdoor::GetNetClassInfo(void),?GetNetClassInfo@t_animdoor@@UAEPAUt_nvtitem@@XZ,0,yes
+127,0x5A100,0x5505A100,.text,func,t_animdoor,virtual t_animdoor::~t_animdoor(void),??1t_animdoor@@UAE@XZ,0,yes
+1087,0x5BCC0,0x5505BCC0,.text,func,t_animdoor,virtual unsigned char * t_animdoor::load(unsigned char *),?load@t_animdoor@@UAEPAEPAE@Z,0,yes
+1383,0x5BB80,0x5505BB80,.text,func,t_animdoor,virtual unsigned char * t_animdoor::save(unsigned char *),?save@t_animdoor@@UAEPAEPAE@Z,0,yes
+375,0x5BE30,0x5505BE30,.text,func,t_animdoor,virtual unsigned char t_animdoor::GetActionID(void),?GetActionID@t_animdoor@@UAEEXZ,0,yes
+380,0x5A1B0,0x5505A1B0,.text,func,t_animdoor,"virtual unsigned char t_animdoor::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_animdoor@@UAEEQAM0PAUtMorphParams@@HPAE@Z,0,yes
+548,0x5C040,0x5505C040,.text,func,t_animdoor,virtual void t_animdoor::LinkToQueue(void),?LinkToQueue@t_animdoor@@UAEXXZ,1,yes
+694,0x5A2A0,0x5505A2A0,.text,func,t_animdoor,virtual void t_animdoor::UnlinkFromQueue(void),?UnlinkFromQueue@t_animdoor@@UAEXXZ,2,yes
+723,0x5ABD0,0x5505ABD0,.text,func,t_animdoor,virtual void t_animdoor::UpdateNetTable(void),?UpdateNetTable@t_animdoor@@UAEXXZ,0,yes
+917,0x5C0B0,0x5505C0B0,.text,func,t_animdoor,"virtual void t_animdoor::clRcvMsg(int,void *,void *)",?clRcvMsg@t_animdoor@@UAEXHPAX0@Z,1,yes
+958,0x5E510,0x5505E510,.text,func,t_animdoor,"virtual void t_animdoor::feedback(int,short,struct t_netpacket *)",?feedback@t_animdoor@@UAEXHFPAUt_netpacket@@@Z,3,yes
+1107,0x5BDF0,0x5505BDF0,.text,func,t_animdoor,virtual void t_animdoor::loadUpdate(void),?loadUpdate@t_animdoor@@UAEXXZ,0,yes
+1345,0x5B140,0x5505B140,.text,func,t_animdoor,"virtual void t_animdoor::read(int,unsigned char *)",?read@t_animdoor@@UAEXHPAE@Z,0,yes
+1366,0x5AE80,0x5505AE80,.text,func,t_animdoor,"virtual void t_animdoor::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_animdoor@@UAEXEPAUt_netpacket@@@Z,0,yes
+1567,0x5A300,0x5505A300,.text,func,t_animdoor,"virtual void t_animdoor::svRcvMsg(int,void *,void *)",?svRcvMsg@t_animdoor@@UAEXHPAX0@Z,0,yes
+1581,0x5B800,0x5505B800,.text,func,t_animdoor,"virtual void t_animdoor::svSignal(unsigned char,int,int)",?svSignal@t_animdoor@@UAEXEHH@Z,0,yes
+1643,0x5B7F0,0x5505B7F0,.text,func,t_animdoor,virtual void t_animdoor::write(unsigned char *),?write@t_animdoor@@UAEXPAE@Z,1,yes
+1655,0x5AC80,0x5505AC80,.text,func,t_animdoor,virtual void t_animdoor::writemsg(unsigned char),?writemsg@t_animdoor@@UAEXE@Z,0,yes
+1564,0x5B8C0,0x5505B8C0,.text,func,t_animdoor,void t_animdoor::svLockState(void),?svLockState@t_animdoor@@QAEXXZ,0,
+1584,0x5B8D0,0x5505B8D0,.text,func,t_animdoor,void t_animdoor::svUnlockState(void),?svUnlockState@t_animdoor@@QAEXXZ,0,
+170,0x1050,0x55001050,.text,func,t_bigmatrix,class t_bigmatrix & t_bigmatrix::operator=(class t_bigmatrix const &),??4t_bigmatrix@@QAEAAV0@ABV0@@Z,0,
+970,0x6A580,0x5506A580,.text,func,t_bigmatrix,"float t_bigmatrix::get(int,int)",?get@t_bigmatrix@@QAEMHH@Z,0,
+27,0x6A440,0x5506A440,.text,func,t_bigmatrix,"t_bigmatrix::t_bigmatrix(int,int)",??0t_bigmatrix@@QAE@HH@Z,0,yes
+128,0x6A360,0x5506A360,.text,func,t_bigmatrix,t_bigmatrix::~t_bigmatrix(void),??1t_bigmatrix@@QAE@XZ,1,yes
+322,0x6A4C0,0x5506A4C0,.text,func,t_bigmatrix,void t_bigmatrix::ClearUpperTriangle(void),?ClearUpperTriangle@t_bigmatrix@@QAEXXZ,0,
+368,0x6A480,0x5506A480,.text,func,t_bigmatrix,void t_bigmatrix::FillRandom(float),?FillRandom@t_bigmatrix@@QAEXM@Z,0,
+661,0x6A5F0,0x5506A5F0,.text,func,t_bigmatrix,void t_bigmatrix::SetDataPtr(float *),?SetDataPtr@t_bigmatrix@@QAEXPAM@Z,0,
+934,0x6A620,0x5506A620,.text,func,t_bigmatrix,void t_bigmatrix::copy(class t_bigmatrix &),?copy@t_bigmatrix@@QAEXAAV1@@Z,0,
+1379,0x6A5A0,0x5506A5A0,.text,func,t_bigmatrix,"void t_bigmatrix::resize(int,int)",?resize@t_bigmatrix@@QAEXHH@Z,0,
+1403,0x6A560,0x5506A560,.text,func,t_bigmatrix,"void t_bigmatrix::set(int,int,float)",?set@t_bigmatrix@@QAEXHHM@Z,0,yes
+1666,0x6A500,0x5506A500,.text,func,t_bigmatrix,void t_bigmatrix::zero(void),?zero@t_bigmatrix@@QAEXXZ,0,
+171,0x1000,0x55001000,.text,func,t_bigvector,class t_bigvector & t_bigvector::operator=(class t_bigvector const &),??4t_bigvector@@QAEAAV0@ABV0@@Z,1,
+971,0x6A390,0x5506A390,.text,func,t_bigvector,float t_bigvector::get(int),?get@t_bigvector@@QAEMH@Z,0,yes
+28,0x6A330,0x5506A330,.text,func,t_bigvector,t_bigvector::t_bigvector(int),??0t_bigvector@@QAE@H@Z,0,yes
+129,0x6A360,0x5506A360,.text,func,t_bigvector,t_bigvector::~t_bigvector(void),??1t_bigvector@@QAE@XZ,1,yes
+369,0x6A400,0x5506A400,.text,func,t_bigvector,void t_bigvector::FillRandom(float),?FillRandom@t_bigvector@@QAEXM@Z,0,
+1380,0x6A3A0,0x5506A3A0,.text,func,t_bigvector,void t_bigvector::resize(int),?resize@t_bigvector@@QAEXH@Z,0,
+1404,0x6A370,0x5506A370,.text,func,t_bigvector,"void t_bigvector::set(int,float)",?set@t_bigvector@@QAEXHM@Z,0,yes
+1667,0x6A3E0,0x5506A3E0,.text,func,t_bigvector,void t_bigvector::zero(void),?zero@t_bigvector@@QAEXXZ,0,
+172,0x22F0,0x550022F0,.text,func,t_body,class t_body & t_body::operator=(class t_body const &),??4t_body@@QAEAAV0@ABV0@@Z,0,
+253,0x8EA90,0x5508EA90,.rdata,vftable,t_body,const t_body::`vftable',??_7t_body@@6B@,0,
+429,0x5C6B0,0x5505C6B0,.text,func,t_body,static struct en_varinfo * t_body::GetInitClassInfo(int &),?GetInitClassInfo@t_body@@SAPAUen_varinfo@@AAH@Z,0,yes
+32,0x2240,0x55002240,.text,func,t_body,t_body::t_body(class t_body const &),??0t_body@@QAE@ABV0@@Z,0,
+36,0x5BE40,0x5505BE40,.text,func,t_body,t_body::t_body(int),??0t_body@@QAE@H@Z,0,yes
+480,0x5CAA0,0x5505CAA0,.text,func,t_body,"virtual int t_body::GetRBBoxDebugInfo(struct t_debugrbinfo *,int *,int)",?GetRBBoxDebugInfo@t_body@@UAEHPAUt_debugrbinfo@@PAHH@Z,0,yes
+457,0x5C200,0x5505C200,.text,func,t_body,virtual struct t_nvtitem * t_body::GetNetClassInfo(void),?GetNetClassInfo@t_body@@UAEPAUt_nvtitem@@XZ,0,yes
+130,0x5BED0,0x5505BED0,.text,func,t_body,virtual t_body::~t_body(void),??1t_body@@UAE@XZ,0,yes
+1088,0x5C780,0x5505C780,.text,func,t_body,virtual unsigned char * t_body::load(unsigned char *),?load@t_body@@UAEPAEPAE@Z,0,yes
+1384,0x5C6C0,0x5505C6C0,.text,func,t_body,virtual unsigned char * t_body::save(unsigned char *),?save@t_body@@UAEPAEPAE@Z,0,yes
+381,0x5BF30,0x5505BF30,.text,func,t_body,"virtual unsigned char t_body::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_body@@UAEEQAM0PAUtMorphParams@@HPAE@Z,1,yes
+296,0x5C6A0,0x5505C6A0,.text,func,t_body,virtual void t_body::AdjustNewParams(void),?AdjustNewParams@t_body@@UAEXXZ,0,yes
+334,0x5C850,0x5505C850,.text,func,t_body,"virtual void t_body::CreateRigidBody(int,float,float,float,float,float)",?CreateRigidBody@t_body@@UAEXHMMMMM@Z,0,yes
+520,0x5BFE0,0x5505BFE0,.text,func,t_body,"virtual void t_body::GetViewParams(float * const,float * const)",?GetViewParams@t_body@@UAEXQAM0@Z,0,yes
+549,0x5C040,0x5505C040,.text,func,t_body,virtual void t_body::LinkToQueue(void),?LinkToQueue@t_body@@UAEXXZ,1,yes
+695,0x5A2A0,0x5505A2A0,.text,func,t_body,virtual void t_body::UnlinkFromQueue(void),?UnlinkFromQueue@t_body@@UAEXXZ,2,yes
+724,0x60200,0x55060200,.text,func,t_body,virtual void t_body::UpdateNetTable(void),?UpdateNetTable@t_body@@UAEXXZ,1,yes
+901,0x5BFF0,0x5505BFF0,.text,func,t_body,virtual void t_body::clAdjustEarParams(void),?clAdjustEarParams@t_body@@UAEXXZ,0,yes
+918,0x5C0B0,0x5505C0B0,.text,func,t_body,"virtual void t_body::clRcvMsg(int,void *,void *)",?clRcvMsg@t_body@@UAEXHPAX0@Z,1,yes
+959,0x60650,0x55060650,.text,func,t_body,"virtual void t_body::feedback(int,short,struct t_netpacket *)",?feedback@t_body@@UAEXHFPAUt_netpacket@@@Z,3,yes
+1108,0x5C830,0x5505C830,.text,func,t_body,virtual void t_body::loadUpdate(void),?loadUpdate@t_body@@UAEXXZ,0,yes
+1346,0x5C970,0x5505C970,.text,func,t_body,"virtual void t_body::read(int,unsigned char *)",?read@t_body@@UAEXHPAE@Z,0,yes
+1367,0x5C400,0x5505C400,.text,func,t_body,"virtual void t_body::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_body@@UAEXEPAUt_netpacket@@@Z,0,yes
+1568,0x5C150,0x5505C150,.text,func,t_body,"virtual void t_body::svRcvMsg(int,void *,void *)",?svRcvMsg@t_body@@UAEXHPAX0@Z,0,yes
+1644,0x5B7F0,0x5505B7F0,.text,func,t_body,virtual void t_body::write(unsigned char *),?write@t_body@@UAEXPAE@Z,1,yes
+1656,0x5C210,0x5505C210,.text,func,t_body,virtual void t_body::writemsg(unsigned char),?writemsg@t_body@@UAEXE@Z,0,yes
+173,0x1420,0x55001420,.text,func,t_entity,class t_entity & t_entity::operator=(class t_entity const &),??4t_entity@@QAEAAV0@ABV0@@Z,0,
+254,0x8EA18,0x5508EA18,.rdata,vftable,t_entity,const t_entity::`vftable',??_7t_entity@@6B@,0,
+430,0x5D0A0,0x5505D0A0,.text,func,t_entity,static struct en_varinfo * t_entity::GetInitClassInfo(int &),?GetInitClassInfo@t_entity@@SAPAUen_varinfo@@AAH@Z,0,
+37,0x1290,0x55001290,.text,func,t_entity,t_entity::t_entity(class t_entity const &),??0t_entity@@QAE@ABV0@@Z,0,
+43,0x5CB30,0x5505CB30,.text,func,t_entity,t_entity::t_entity(int),??0t_entity@@QAE@H@Z,0,yes
+399,0x5D0B0,0x5505D0B0,.text,func,t_entity,virtual float t_entity::GetCurServerTime(void),?GetCurServerTime@t_entity@@UAEMXZ,0,yes
+466,0x5D5B0,0x5505D5B0,.text,func,t_entity,virtual float t_entity::GetNetK(void),?GetNetK@t_entity@@UAEMXZ,0,yes
+484,0x5CE00,0x5505CE00,.text,func,t_entity,virtual int t_entity::GetRID(int),?GetRID@t_entity@@UAEHH@Z,0,yes
+496,0x64450,0x55064450,.text,func,t_entity,virtual int t_entity::GetState(void),?GetState@t_entity@@UAEHXZ,4,yes
+525,0x5D5A0,0x5505D5A0,.text,func,t_entity,virtual int t_entity::IfEntityOpen(void),?IfEntityOpen@t_entity@@UAEHXZ,0,yes
+458,0x64450,0x55064450,.text,func,t_entity,virtual struct t_nvtitem * t_entity::GetNetClassInfo(void),?GetNetClassInfo@t_entity@@UAEPAUt_nvtitem@@XZ,4,
+131,0x5CBF0,0x5505CBF0,.text,func,t_entity,virtual t_entity::~t_entity(void),??1t_entity@@UAE@XZ,0,yes
+1089,0x5D3F0,0x5505D3F0,.text,func,t_entity,virtual unsigned char * t_entity::load(unsigned char *),?load@t_entity@@UAEPAEPAE@Z,0,yes
+1385,0x5D250,0x5505D250,.text,func,t_entity,virtual unsigned char * t_entity::save(unsigned char *),?save@t_entity@@UAEPAEPAE@Z,0,yes
+297,0x5D980,0x5505D980,.text,func,t_entity,virtual void t_entity::AdjustNewParams(void),?AdjustNewParams@t_entity@@UAEXXZ,18,yes
+320,0x5CC00,0x5505CC00,.text,func,t_entity,virtual void t_entity::ClearRoomInfo(void),?ClearRoomInfo@t_entity@@UAEXXZ,0,yes
+404,0x5D670,0x5505D670,.text,func,t_entity,virtual void t_entity::GetDemoAngle(float * const),?GetDemoAngle@t_entity@@UAEXQAM@Z,0,yes
+521,0x5D000,0x5505D000,.text,func,t_entity,"virtual void t_entity::GetViewParams(float * const,float * const)",?GetViewParams@t_entity@@UAEXQAM0@Z,0,yes
+550,0x5CC30,0x5505CC30,.text,func,t_entity,virtual void t_entity::LinkToQueue(void),?LinkToQueue@t_entity@@UAEXXZ,0,yes
+662,0x5D690,0x5505D690,.text,func,t_entity,virtual void t_entity::SetDemoAngle(float * const),?SetDemoAngle@t_entity@@UAEXQAM@Z,0,yes
+678,0x5D080,0x5505D080,.text,func,t_entity,virtual void t_entity::SetState(int),?SetState@t_entity@@UAEXH@Z,6,yes
+696,0x5CC70,0x5505CC70,.text,func,t_entity,virtual void t_entity::UnlinkFromQueue(void),?UnlinkFromQueue@t_entity@@UAEXXZ,0,yes
+725,0x5D980,0x5505D980,.text,func,t_entity,virtual void t_entity::UpdateNetTable(void),?UpdateNetTable@t_entity@@UAEXXZ,18,
+902,0x5D050,0x5505D050,.text,func,t_entity,virtual void t_entity::clAdjustEarParams(void),?clAdjustEarParams@t_entity@@UAEXXZ,0,yes
+919,0x190E0,0x550190E0,.text,func,t_entity,"virtual void t_entity::clRcvMsg(int,void *,void *)",?clRcvMsg@t_entity@@UAEXHPAX0@Z,4,yes
+960,0x5E510,0x5505E510,.text,func,t_entity,"virtual void t_entity::feedback(int,short,struct t_netpacket *)",?feedback@t_entity@@UAEXHFPAUt_netpacket@@@Z,3,
+1109,0x5D980,0x5505D980,.text,func,t_entity,virtual void t_entity::loadUpdate(void),?loadUpdate@t_entity@@UAEXXZ,18,yes
+1347,0x5D0E0,0x5505D0E0,.text,func,t_entity,"virtual void t_entity::read(int,unsigned char *)",?read@t_entity@@UAEXHPAE@Z,0,yes
+1364,0x5CD70,0x5505CD70,.text,func,t_entity,virtual void t_entity::readLinkto(struct t_netpacket *),?readLinkto@t_entity@@UAEXPAUt_netpacket@@@Z,0,yes
+1368,0x5D090,0x5505D090,.text,func,t_entity,"virtual void t_entity::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_entity@@UAEXEPAUt_netpacket@@@Z,0,
+1569,0x190E0,0x550190E0,.text,func,t_entity,"virtual void t_entity::svRcvMsg(int,void *,void *)",?svRcvMsg@t_entity@@UAEXHPAX0@Z,4,
+1645,0x5D230,0x5505D230,.text,func,t_entity,virtual void t_entity::write(unsigned char *),?write@t_entity@@UAEXPAE@Z,0,yes
+1653,0x5CCB0,0x5505CCB0,.text,func,t_entity,virtual void t_entity::writeLinkto(void),?writeLinkto@t_entity@@UAEXXZ,0,yes
+1657,0x5D080,0x5505D080,.text,func,t_entity,virtual void t_entity::writemsg(unsigned char),?writemsg@t_entity@@UAEXE@Z,6,
+420,0x5CE90,0x5505CE90,.text,func,t_entity,"void t_entity::GetFeedBackOrigin(struct t_bitptr *,int,short)",?GetFeedBackOrigin@t_entity@@QAEXPAUt_bitptr@@HF@Z,0,yes
+421,0x5CF80,0x5505CF80,.text,func,t_entity,"void t_entity::GetFeedBackVectorOrigin(struct t_bitptr *,int,short)",?GetFeedBackVectorOrigin@t_entity@@QAEXPAUt_bitptr@@HF@Z,0,
+174,0x3780,0x55003780,.text,func,t_eventbox,class t_eventbox & t_eventbox::operator=(class t_eventbox const &),??4t_eventbox@@QAEAAV0@ABV0@@Z,0,
+255,0x8EB20,0x5508EB20,.rdata,vftable,t_eventbox,const t_eventbox::`vftable',??_7t_eventbox@@6B@,0,
+431,0x44CA0,0x55044CA0,.text,func,t_eventbox,static struct en_varinfo * t_eventbox::GetInitClassInfo(int &),?GetInitClassInfo@t_eventbox@@SAPAUen_varinfo@@AAH@Z,0,
+44,0x3690,0x55003690,.text,func,t_eventbox,t_eventbox::t_eventbox(class t_eventbox const &),??0t_eventbox@@QAE@ABV0@@Z,0,
+45,0x44620,0x55044620,.text,func,t_eventbox,t_eventbox::t_eventbox(void),??0t_eventbox@@QAE@XZ,0,
+132,0x44650,0x55044650,.text,func,t_eventbox,virtual t_eventbox::~t_eventbox(void),??1t_eventbox@@UAE@XZ,0,
+551,0x459A0,0x550459A0,.text,func,t_eventbox,virtual void t_eventbox::LinkToQueue(void),?LinkToQueue@t_eventbox@@UAEXXZ,1,
+642,0x44680,0x55044680,.text,func,t_eventbox,"virtual void t_eventbox::RcvMsg(int,void *,void *)",?RcvMsg@t_eventbox@@UAEXHPAX0@Z,0,
+697,0x459D0,0x550459D0,.text,func,t_eventbox,virtual void t_eventbox::UnlinkFromQueue(void),?UnlinkFromQueue@t_eventbox@@UAEXXZ,1,
+1348,0x44CB0,0x55044CB0,.text,func,t_eventbox,"virtual void t_eventbox::read(int,unsigned char *)",?read@t_eventbox@@UAEXHPAE@Z,0,
+175,0x4410,0x55004410,.text,func,t_extcamera,class t_extcamera & t_extcamera::operator=(class t_extcamera const &),??4t_extcamera@@QAEAAV0@ABV0@@Z,0,
+256,0x8E7A8,0x5508E7A8,.rdata,vftable,t_extcamera,const t_extcamera::`vftable',??_7t_extcamera@@6B@,0,
+668,0x5D9B0,0x5505D9B0,.text,func,t_extcamera,"float t_extcamera::SetFocusParams(float * const,float,float)",?SetFocusParams@t_extcamera@@QAEMQAMMM@Z,0,
+432,0x5D740,0x5505D740,.text,func,t_extcamera,static struct en_varinfo * t_extcamera::GetInitClassInfo(int &),?GetInitClassInfo@t_extcamera@@SAPAUen_varinfo@@AAH@Z,0,
+46,0x4390,0x55004390,.text,func,t_extcamera,t_extcamera::t_extcamera(class t_extcamera const &),??0t_extcamera@@QAE@ABV0@@Z,0,
+49,0x5D6B0,0x5505D6B0,.text,func,t_extcamera,t_extcamera::t_extcamera(int),??0t_extcamera@@QAE@H@Z,0,
+459,0x5D750,0x5505D750,.text,func,t_extcamera,virtual struct t_nvtitem * t_extcamera::GetNetClassInfo(void),?GetNetClassInfo@t_extcamera@@UAEPAUt_nvtitem@@XZ,0,
+133,0x5D730,0x5505D730,.text,func,t_extcamera,virtual t_extcamera::~t_extcamera(void),??1t_extcamera@@UAE@XZ,0,
+1090,0x63590,0x55063590,.text,func,t_extcamera,virtual unsigned char * t_extcamera::load(unsigned char *),?load@t_extcamera@@UAEPAEPAE@Z,3,
+1386,0x63590,0x55063590,.text,func,t_extcamera,virtual unsigned char * t_extcamera::save(unsigned char *),?save@t_extcamera@@UAEPAEPAE@Z,3,
+522,0x5D760,0x5505D760,.text,func,t_extcamera,"virtual void t_extcamera::GetViewParams(float * const,float * const)",?GetViewParams@t_extcamera@@UAEXQAM0@Z,0,
+726,0x5D980,0x5505D980,.text,func,t_extcamera,virtual void t_extcamera::UpdateNetTable(void),?UpdateNetTable@t_extcamera@@UAEXXZ,18,
+961,0x5E510,0x5505E510,.text,func,t_extcamera,"virtual void t_extcamera::feedback(int,short,struct t_netpacket *)",?feedback@t_extcamera@@UAEXHFPAUt_netpacket@@@Z,3,
+1110,0x5D980,0x5505D980,.text,func,t_extcamera,virtual void t_extcamera::loadUpdate(void),?loadUpdate@t_extcamera@@UAEXXZ,18,
+1349,0x5D920,0x5505D920,.text,func,t_extcamera,"virtual void t_extcamera::read(int,unsigned char *)",?read@t_extcamera@@UAEXHPAE@Z,0,
+1369,0x5D8A0,0x5505D8A0,.text,func,t_extcamera,"virtual void t_extcamera::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_extcamera@@UAEXEPAUt_netpacket@@@Z,0,
+1646,0x5D960,0x5505D960,.text,func,t_extcamera,virtual void t_extcamera::write(unsigned char *),?write@t_extcamera@@UAEXPAE@Z,0,
+1658,0x5D810,0x5505D810,.text,func,t_extcamera,virtual void t_extcamera::writemsg(unsigned char),?writemsg@t_extcamera@@UAEXE@Z,0,
+666,0x5D990,0x5505D990,.text,func,t_extcamera,"void t_extcamera::SetFocusObject(short,float)",?SetFocusObject@t_extcamera@@QAEXFM@Z,0,
+176,0x35E0,0x550035E0,.text,func,t_flagpoint,class t_flagpoint & t_flagpoint::operator=(class t_flagpoint const &),??4t_flagpoint@@QAEAAV0@ABV0@@Z,0,
+257,0x8E8D4,0x5508E8D4,.rdata,vftable,t_flagpoint,const t_flagpoint::`vftable',??_7t_flagpoint@@6B@,0,
+433,0x44FF0,0x55044FF0,.text,func,t_flagpoint,static struct en_varinfo * t_flagpoint::GetInitClassInfo(int &),?GetInitClassInfo@t_flagpoint@@SAPAUen_varinfo@@AAH@Z,0,
+50,0x3570,0x55003570,.text,func,t_flagpoint,t_flagpoint::t_flagpoint(class t_flagpoint const &),??0t_flagpoint@@QAE@ABV0@@Z,0,
+51,0x44FD0,0x55044FD0,.text,func,t_flagpoint,t_flagpoint::t_flagpoint(void),??0t_flagpoint@@QAE@XZ,0,
+134,0x44FE0,0x55044FE0,.text,func,t_flagpoint,virtual t_flagpoint::~t_flagpoint(void),??1t_flagpoint@@UAE@XZ,0,
+1350,0x45000,0x55045000,.text,func,t_flagpoint,"virtual void t_flagpoint::read(int,unsigned char *)",?read@t_flagpoint@@UAEXHPAE@Z,0,
+177,0x33B0,0x550033B0,.text,func,t_flare,class t_flare & t_flare::operator=(class t_flare const &),??4t_flare@@QAEAAV0@ABV0@@Z,0,
+258,0x8EDF0,0x5508EDF0,.rdata,vftable,t_flare,const t_flare::`vftable',??_7t_flare@@6B@,0,
+434,0x5DFD0,0x5505DFD0,.text,func,t_flare,static struct en_varinfo * t_flare::GetInitClassInfo(int &),?GetInitClassInfo@t_flare@@SAPAUen_varinfo@@AAH@Z,0,
+52,0x3320,0x55003320,.text,func,t_flare,t_flare::t_flare(class t_flare const &),??0t_flare@@QAE@ABV0@@Z,0,
+53,0x5DF70,0x5505DF70,.text,func,t_flare,t_flare::t_flare(int),??0t_flare@@QAE@H@Z,0,
+460,0x5DFE0,0x5505DFE0,.text,func,t_flare,virtual struct t_nvtitem * t_flare::GetNetClassInfo(void),?GetNetClassInfo@t_flare@@UAEPAUt_nvtitem@@XZ,0,
+135,0x5DFC0,0x5505DFC0,.text,func,t_flare,virtual t_flare::~t_flare(void),??1t_flare@@UAE@XZ,0,
+1091,0x5E770,0x5505E770,.text,func,t_flare,virtual unsigned char * t_flare::load(unsigned char *),?load@t_flare@@UAEPAEPAE@Z,0,
+1387,0x5E6F0,0x5505E6F0,.text,func,t_flare,virtual unsigned char * t_flare::save(unsigned char *),?save@t_flare@@UAEPAEPAE@Z,0,
+468,0x5DFF0,0x5505DFF0,.text,func,t_flare,"virtual void t_flare::GetObjectParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetObjectParams@t_flare@@UAEXQAM0PAUtMorphParams@@HPAE@Z,0,
+727,0x5E230,0x5505E230,.text,func,t_flare,virtual void t_flare::UpdateNetTable(void),?UpdateNetTable@t_flare@@UAEXXZ,0,
+962,0x5E510,0x5505E510,.text,func,t_flare,"virtual void t_flare::feedback(int,short,struct t_netpacket *)",?feedback@t_flare@@UAEXHFPAUt_netpacket@@@Z,3,
+1111,0x5E7F0,0x5505E7F0,.text,func,t_flare,virtual void t_flare::loadUpdate(void),?loadUpdate@t_flare@@UAEXXZ,1,
+1351,0x5E570,0x5505E570,.text,func,t_flare,"virtual void t_flare::read(int,unsigned char *)",?read@t_flare@@UAEXHPAE@Z,0,
+1370,0x5E3E0,0x5505E3E0,.text,func,t_flare,"virtual void t_flare::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_flare@@UAEXEPAUt_netpacket@@@Z,0,
+1647,0x5E620,0x5505E620,.text,func,t_flare,virtual void t_flare::write(unsigned char *),?write@t_flare@@UAEXPAE@Z,0,
+1659,0x5E2A0,0x5505E2A0,.text,func,t_flare,virtual void t_flare::writemsg(unsigned char),?writemsg@t_flare@@UAEXE@Z,0,
+178,0x1000,0x55001000,.text,func,t_iterator,class t_iterator & t_iterator::operator=(class t_iterator const &),??4t_iterator@@QAEAAV0@ABV0@@Z,1,
+54,0x55BD0,0x55055BD0,.text,func,t_iterator,t_iterator::t_iterator(struct struct_list *),??0t_iterator@@QAE@PAUstruct_list@@@Z,0,
+63,0x55BA0,0x55055BA0,.text,func,t_iterator,t_iterator::t_iterator(void),??0t_iterator@@QAE@XZ,0,yes
+136,0x55C00,0x55055C00,.text,func,t_iterator,t_iterator::~t_iterator(void),??1t_iterator@@QAE@XZ,0,yes
+1056,0x55CD0,0x55055CD0,.text,func,t_iterator,void t_iterator::kill(void),?kill@t_iterator@@QAEXXZ,0,
+1243,0x55C70,0x55055C70,.text,func,t_iterator,void t_iterator::next(void),?next@t_iterator@@QAEXXZ,0,yes
+1330,0x55CA0,0x55055CA0,.text,func,t_iterator,void t_iterator::prev(void),?prev@t_iterator@@QAEXXZ,0,
+1405,0x55C50,0x55055C50,.text,func,t_iterator,void t_iterator::set(struct struct_list *),?set@t_iterator@@QAEXPAUstruct_list@@@Z,0,yes
+179,0x5120,0x55005120,.text,func,t_joint_limot,class t_joint_limot & t_joint_limot::operator=(class t_joint_limot const &),??4t_joint_limot@@QAEAAV0@ABV0@@Z,0,
+972,0x37530,0x55037530,.text,func,t_joint_limot,float t_joint_limot::get(int),?get@t_joint_limot@@QAEMH@Z,0,
+314,0x375B0,0x550375B0,.text,func,t_joint_limot,int t_joint_limot::CheckRotationalLimit(float),?CheckRotationalLimit@t_joint_limot@@QAEHM@Z,0,
+370,0x37600,0x55037600,.text,func,t_joint_limot,"int t_joint_limot::FillRow(struct t_joint_basic *,int,float * const,int,float)",?FillRow@t_joint_limot@@QAEHPAUt_joint_basic@@HQAMHM@Z,0,
+1092,0x37A70,0x55037A70,.text,func,t_joint_limot,unsigned char * t_joint_limot::load(unsigned char *),?load@t_joint_limot@@QAEPAEPAE@Z,0,
+1388,0x379F0,0x550379F0,.text,func,t_joint_limot,unsigned char * t_joint_limot::save(unsigned char *),?save@t_joint_limot@@QAEPAEPAE@Z,0,
+1039,0x373E0,0x550373E0,.text,func,t_joint_limot,void t_joint_limot::init(void),?init@t_joint_limot@@QAEXXZ,0,
+1406,0x37440,0x55037440,.text,func,t_joint_limot,"void t_joint_limot::set(int,float)",?set@t_joint_limot@@QAEXHM@Z,0,
+180,0x42E0,0x550042E0,.text,func,t_lensflare,class t_lensflare & t_lensflare::operator=(class t_lensflare const &),??4t_lensflare@@QAEAAV0@ABV0@@Z,2,
+259,0x8EDA4,0x5508EDA4,.rdata,vftable,t_lensflare,const t_lensflare::`vftable',??_7t_lensflare@@6B@,0,
+435,0x45050,0x55045050,.text,func,t_lensflare,static struct en_varinfo * t_lensflare::GetInitClassInfo(int &),?GetInitClassInfo@t_lensflare@@SAPAUen_varinfo@@AAH@Z,0,
+64,0x4270,0x55004270,.text,func,t_lensflare,t_lensflare::t_lensflare(class t_lensflare const &),??0t_lensflare@@QAE@ABV0@@Z,0,
+65,0x45030,0x55045030,.text,func,t_lensflare,t_lensflare::t_lensflare(void),??0t_lensflare@@QAE@XZ,0,
+137,0x45040,0x55045040,.text,func,t_lensflare,virtual t_lensflare::~t_lensflare(void),??1t_lensflare@@UAE@XZ,0,
+181,0x4C10,0x55004C10,.text,func,t_level,class t_level & t_level::operator=(class t_level const &),??4t_level@@QAEAAV0@ABV0@@Z,0,
+407,0x2F480,0x5502F480,.text,func,t_level,"float t_level::GetDistanceBetweenPortals(int,int,int,int,int *,int)",?GetDistanceBetweenPortals@t_level@@QAEMHHHHPAHH@Z,0,
+658,0x2E9B0,0x5502E9B0,.text,func,t_level,"float t_level::RoomGetR2RDistance(float * const,short,float * const,short)",?RoomGetR2RDistance@t_level@@QAEMQAMF0F@Z,0,
+1311,0x2E7F0,0x5502E7F0,.text,func,t_level,float t_level::pmGetWaterYStep(float * const),?pmGetWaterYStep@t_level@@QAEMQAM@Z,0,
+307,0x2F060,0x5502F060,.text,func,t_level,"int t_level::AreTrgNeighbours(int,int)",?AreTrgNeighbours@t_level@@QAEHHH@Z,0,
+331,0x26460,0x55026460,.text,func,t_level,int t_level::CreateNewArea(void),?CreateNewArea@t_level@@QAEHXZ,0,
+409,0x2F7E0,0x5502F7E0,.text,func,t_level,int t_level::GetEntityCount(void),?GetEntityCount@t_level@@QAEHXZ,0,yes
+419,0x2F760,0x5502F760,.text,func,t_level,int t_level::GetEntityType(int),?GetEntityType@t_level@@QAEHH@Z,0,
+574,0x26FB0,0x55026FB0,.text,func,t_level,int t_level::LoadCollisionTables(void),?LoadCollisionTables@t_level@@QAEHXZ,0,
+656,0x2EF80,0x5502EF80,.text,func,t_level,int t_level::RoomGetByName(char *),?RoomGetByName@t_level@@QAEHPAD@Z,0,
+657,0x2F040,0x5502F040,.text,func,t_level,int t_level::RoomGetCount(void),?RoomGetCount@t_level@@QAEHXZ,0,
+1299,0x285B0,0x550285B0,.text,func,t_level,"int t_level::pmCheckForCD(int,float * const,float * const)",?pmCheckForCD@t_level@@QAEHHQAM0@Z,0,
+1313,0x2D2D0,0x5502D2D0,.text,func,t_level,"int t_level::pmIsValid(int,int)",?pmIsValid@t_level@@QAEHHH@Z,0,
+1314,0x2D3C0,0x5502D3C0,.text,func,t_level,"int t_level::pmIsValid(int,int,float)",?pmIsValid@t_level@@QAEHHHM@Z,0,
+1318,0x2BEA0,0x5502BEA0,.text,func,t_level,int t_level::pmLocatePoint(float * const),?pmLocatePoint@t_level@@QAEHQAM@Z,0,yes
+1319,0x2CB50,0x5502CB50,.text,func,t_level,int t_level::pmLocatePointRaw(float * const),?pmLocatePointRaw@t_level@@QAEHQAM@Z,0,yes
+1327,0x285A0,0x550285A0,.text,func,t_level,"int t_level::pmPreTraceSegmet(struct t_netnode_info *,unsigned short,unsigned short)",?pmPreTraceSegmet@t_level@@QAEHPAUt_netnode_info@@GG@Z,0,
+1328,0x28330,0x55028330,.text,func,t_level,"int t_level::pmTraceSegment(float * const,float,float * const,float)",?pmTraceSegment@t_level@@QAEHQAMM0M@Z,0,
+1329,0x283E0,0x550283E0,.text,func,t_level,"int t_level::pmTraceSegmentCountTransp(float * const,float,float * const,float)",?pmTraceSegmentCountTransp@t_level@@QAEHQAMM0M@Z,0,
+1310,0x2BA90,0x5502BA90,.text,func,t_level,"long t_level::pmGetProp(class t_rigidbody_plr *,float * const,float * const,int,int)",?pmGetProp@t_level@@QAEJPAVt_rigidbody_plr@@QAM1HH@Z,0,
+475,0x265E0,0x550265E0,.text,func,t_level,"struct struct_list * t_level::GetPortalList(float * const,float * const)",?GetPortalList@t_level@@QAEPAUstruct_list@@QAM0@Z,0,
+492,0x26540,0x55026540,.text,func,t_level,"struct struct_list * t_level::GetSPIDList(float * const,float * const)",?GetSPIDList@t_level@@QAEPAUstruct_list@@QAM0@Z,0,
+498,0x26870,0x55026870,.text,func,t_level,"struct struct_list * t_level::GetTriagList(float * const,float * const)",?GetTriagList@t_level@@QAEPAUstruct_list@@QAM0@Z,0,
+66,0x24A10,0x55024A10,.text,func,t_level,t_level::t_level(void),??0t_level@@QAE@XZ,0,
+138,0x5D980,0x5505D980,.text,func,t_level,t_level::~t_level(void),??1t_level@@QAE@XZ,18,
+330,0x2F7A0,0x5502F7A0,.text,func,t_level,unsigned char * t_level::CreateEntityBuffer(int),?CreateEntityBuffer@t_level@@QAEPAEH@Z,0,yes
+1315,0x2CDF0,0x5502CDF0,.text,func,t_level,"unsigned char t_level::pmIsVisible(unsigned short,unsigned short)",?pmIsVisible@t_level@@QAEEGG@Z,0,yes
+393,0x64450,0x55064450,.text,func,t_level,unsigned long t_level::GetChksum(void),?GetChksum@t_level@@QAEKXZ,4,
+366,0x26D10,0x55026D10,.text,func,t_level,unsigned short t_level::FetchArea(float * const),?FetchArea@t_level@@QAEGQAM@Z,0,
+1324,0x2BA20,0x5502BA20,.text,func,t_level,"unsigned short t_level::pmNumberBSP(struct s_smallbsp *,unsigned short)",?pmNumberBSP@t_level@@QAEGPAUs_smallbsp@@G@Z,0,
+329,0x252C0,0x550252C0,.text,func,t_level,"void t_level::CreateBsp(struct s_smallbsp * &,float * const,float * const,int,unsigned long,struct struct_list * &)",?CreateBsp@t_level@@QAEXAAPAUs_smallbsp@@QAM1HKAAPAUstruct_list@@@Z,0,
+332,0x258C0,0x550258C0,.text,func,t_level,void t_level::CreatePackedBsp(struct s_smallbsp *),?CreatePackedBsp@t_level@@QAEXPAUs_smallbsp@@@Z,0,
+374,0x264F0,0x550264F0,.text,func,t_level,void t_level::FreeAreaBSP(struct s_smallbsp *),?FreeAreaBSP@t_level@@QAEXPAUs_smallbsp@@@Z,0,
+386,0x26DF0,0x55026DF0,.text,func,t_level,"void t_level::GetAreaInfo(unsigned short,float * const,float * const,int *,int &,int,int *,int &,int)",?GetAreaInfo@t_level@@QAEXGQAM0PAHAAHH12H@Z,0,yes
+387,0x26B50,0x55026B50,.text,func,t_level,"void t_level::GetAreas(struct t_packedbsp *,float * const,float * const,struct struct_list * &)",?GetAreas@t_level@@QAEXPAUt_packedbsp@@QAM1AAPAUstruct_list@@@Z,0,
+388,0x26B70,0x55026B70,.text,func,t_level,"void t_level::GetAreasLo(struct t_packedbsp *,float * const,float * const,struct struct_list * &)",?GetAreasLo@t_level@@QAEXPAUt_packedbsp@@QAM1AAPAUstruct_list@@@Z,0,
+477,0x26610,0x55026610,.text,func,t_level,"void t_level::GetPortalListLo(struct t_packedbsp *,float * const,float * const,struct struct_list * &)",?GetPortalListLo@t_level@@QAEXPAUt_packedbsp@@QAM1AAPAUstruct_list@@@Z,0,
+500,0x268A0,0x550268A0,.text,func,t_level,"void t_level::GetTriagListLo(struct t_packedbsp *,float * const,float * const,struct struct_list * &)",?GetTriagListLo@t_level@@QAEXPAUt_packedbsp@@QAM1AAPAUstruct_list@@@Z,0,
+541,0x24BB0,0x55024BB0,.text,func,t_level,void t_level::LevelClose(int),?LevelClose@t_level@@QAEXH@Z,0,
+542,0x24BE0,0x55024BE0,.text,func,t_level,void t_level::LevelCloseTriags(void),?LevelCloseTriags@t_level@@QAEXXZ,0,
+543,0x24B00,0x55024B00,.text,func,t_level,"void t_level::LevelLoad(class t_staticmesh *,char *)",?LevelLoad@t_level@@QAEXPAVt_staticmesh@@PAD@Z,0,
+544,0x24D60,0x55024D60,.text,func,t_level,void t_level::LevelLoadTriags(void),?LevelLoadTriags@t_level@@QAEXXZ,0,
+560,0x25F60,0x55025F60,.text,func,t_level,"void t_level::LinkTriagToAreas(struct s_smallbsp *,int)",?LinkTriagToAreas@t_level@@QAEXPAUs_smallbsp@@H@Z,0,
+561,0x26160,0x55026160,.text,func,t_level,"void t_level::LinkTriagToAreasLo(struct s_smallbsp *,struct t_trgobj *,float * const,float * const,float * const,float * const)",?LinkTriagToAreasLo@t_level@@QAEXPAUs_smallbsp@@PAUt_trgobj@@QAM222@Z,0,
+631,0x25AB0,0x55025AB0,.text,func,t_level,void t_level::PackBsp(struct s_smallbsp *),?PackBsp@t_level@@QAEXPAUs_smallbsp@@@Z,0,
+632,0x259B0,0x550259B0,.text,func,t_level,"void t_level::PackBspMem(struct s_smallbsp *,int *,int)",?PackBspMem@t_level@@QAEXPAUs_smallbsp@@PAHH@Z,0,
+653,0x2F0E0,0x5502F0E0,.text,func,t_level,void t_level::RoomBuildAudialPoints(void),?RoomBuildAudialPoints@t_level@@QAEXXZ,0,
+654,0x2EC10,0x5502EC10,.text,func,t_level,void t_level::RoomBuildFromTriags(void),?RoomBuildFromTriags@t_level@@QAEXXZ,0,
+655,0x2E940,0x5502E940,.text,func,t_level,void t_level::RoomCreateEmpty(int),?RoomCreateEmpty@t_level@@QAEXH@Z,0,
+659,0x2F620,0x5502F620,.text,func,t_level,"void t_level::RoomSetParams(int,int,float * const,float,float,float * const,char *,int,float,int,float)",?RoomSetParams@t_level@@QAEXHHQAMMM0PADHMHM@Z,0,
+660,0x27400,0x55027400,.text,func,t_level,void t_level::SaveCollisionTables(void),?SaveCollisionTables@t_level@@QAEXXZ,0,
+1293,0x2AA40,0x5502AA40,.text,func,t_level,"void t_level::pmBspAddConstToID(struct s_smallbsp *,int)",?pmBspAddConstToID@t_level@@QAEXPAUs_smallbsp@@H@Z,0,
+1294,0x279C0,0x550279C0,.text,func,t_level,"void t_level::pmBuildBSP(float * const,float * const,int,struct s_smallbsp * &,struct t_netnode_info *,int,struct struct_list *)",?pmBuildBSP@t_level@@QAEXQAM0HAAPAUs_smallbsp@@PAUt_netnode_info@@HPAUstruct_list@@@Z,0,
+1295,0x2AA90,0x5502AA90,.text,func,t_level,"void t_level::pmBuildNet(class t_staticmesh *,struct t_netnode_info * &,struct s_smallbsp * &,int &)",?pmBuildNet@t_level@@QAEXPAVt_staticmesh@@AAPAUt_netnode_info@@AAPAUs_smallbsp@@AAH@Z,0,
+1296,0x28700,0x55028700,.text,func,t_level,"void t_level::pmBuildNetLo(class t_rigidbody_plr *,float * const,float * const,struct t_netnode_info * &,int &,struct s_smallbsp * &,int)",?pmBuildNetLo@t_level@@QAEXPAVt_rigidbody_plr@@QAM1AAPAUt_netnode_info@@AAHAAPAUs_smallbsp@@H@Z,0,
+1297,0x2DC90,0x5502DC90,.text,func,t_level,void t_level::pmBuildPlanesFor(struct t_netarea *),?pmBuildPlanesFor@t_level@@QAEXPAUt_netarea@@@Z,0,
+1298,0x281E0,0x550281E0,.text,func,t_level,"void t_level::pmBuildPointFlags(class t_rigidbody_plr *,struct t_netnode_info *)",?pmBuildPointFlags@t_level@@QAEXPAVt_rigidbody_plr@@PAUt_netnode_info@@@Z,0,
+1300,0x27920,0x55027920,.text,func,t_level,void t_level::pmClose(void),?pmClose@t_level@@QAEXXZ,0,
+1301,0x2E880,0x5502E880,.text,func,t_level,void t_level::pmEditStart(void),?pmEditStart@t_level@@QAEXXZ,0,
+1303,0x28060,0x55028060,.text,func,t_level,"void t_level::pmFillBSP(struct s_smallbsp *,struct s_smallbsp *,unsigned short,unsigned char *,int)",?pmFillBSP@t_level@@QAEXPAUs_smallbsp@@0GPAEH@Z,0,
+1304,0x5D080,0x5505D080,.text,func,t_level,void t_level::pmFillFastIndex(struct s_smallbsp *),?pmFillFastIndex@t_level@@QAEXPAUs_smallbsp@@@Z,6,
+1305,0x2D060,0x5502D060,.text,func,t_level,"void t_level::pmFillNodeLst(struct struct_list * &,float * const,float * const)",?pmFillNodeLst@t_level@@QAEXAAPAUstruct_list@@QAM1@Z,0,
+1306,0x2D090,0x5502D090,.text,func,t_level,"void t_level::pmFillNodeLstLo(struct struct_list * &,float * const,float * const,struct s_smallbsp *)",?pmFillNodeLstLo@t_level@@QAEXAAPAUstruct_list@@QAM1PAUs_smallbsp@@@Z,0,
+1307,0x2D540,0x5502D540,.text,func,t_level,void t_level::pmGetNetAreas(void),?pmGetNetAreas@t_level@@QAEXXZ,0,
+1308,0x2E920,0x5502E920,.text,func,t_level,"void t_level::pmGetNetPositions(struct t_netnode_info * *,int *)",?pmGetNetPositions@t_level@@QAEXPAPAUt_netnode_info@@PAH@Z,0,
+1309,0x2E6D0,0x5502E6D0,.text,func,t_level,"void t_level::pmGetNodeBox(unsigned short,float * const,float * const)",?pmGetNodeBox@t_level@@QAEXGQAM0@Z,0,
+1312,0x27660,0x55027660,.text,func,t_level,void t_level::pmInit(class t_staticmesh *),?pmInit@t_level@@QAEXPAVt_staticmesh@@@Z,0,
+1316,0x27F90,0x55027F90,.text,func,t_level,"void t_level::pmLeafAddID(struct t_pmBspLeaf *,unsigned short,unsigned char)",?pmLeafAddID@t_level@@QAEXPAUt_pmBspLeaf@@GE@Z,0,
+1320,0x2DA80,0x5502DA80,.text,func,t_level,"void t_level::pmMarkAddNode(unsigned short *,unsigned short &,unsigned short)",?pmMarkAddNode@t_level@@QAEXPAGAAGG@Z,0,
+1321,0x2D9A0,0x5502D9A0,.text,func,t_level,void t_level::pmMarkNetIndoorArea(void),?pmMarkNetIndoorArea@t_level@@QAEXXZ,0,
+1322,0x2DAC0,0x5502DAC0,.text,func,t_level,"void t_level::pmMarkNetRegion(unsigned short,int)",?pmMarkNetRegion@t_level@@QAEXGH@Z,0,
+1323,0x2DBF0,0x5502DBF0,.text,func,t_level,void t_level::pmMarkNetRegions(void),?pmMarkNetRegions@t_level@@QAEXXZ,0,
+1325,0x2B840,0x5502B840,.text,func,t_level,"void t_level::pmOptimizeFill(struct s_smallbsp *,struct s_smallbsp *,unsigned short *,unsigned char *,int,unsigned short *,unsigned char *,int &)",?pmOptimizeFill@t_level@@QAEXPAUs_smallbsp@@0PAGPAEH12AAH@Z,0,
+1326,0x2B780,0x5502B780,.text,func,t_level,"void t_level::pmOptimizeNode(struct s_smallbsp *,struct s_smallbsp *)",?pmOptimizeNode@t_level@@QAEXPAUs_smallbsp@@0@Z,0,
+182,0x2BD0,0x55002BD0,.text,func,t_light,class t_light & t_light::operator=(class t_light const &),??4t_light@@QAEAAV0@ABV0@@Z,0,
+260,0x8E638,0x5508E638,.rdata,vftable,t_light,const t_light::`vftable',??_7t_light@@6B@,0,
+436,0x5EA90,0x5505EA90,.text,func,t_light,static struct en_varinfo * t_light::GetInitClassInfo(int &),?GetInitClassInfo@t_light@@SAPAUen_varinfo@@AAH@Z,0,
+67,0x2A30,0x55002A30,.text,func,t_light,t_light::t_light(class t_light const &),??0t_light@@QAE@ABV0@@Z,0,
+68,0x5E800,0x5505E800,.text,func,t_light,t_light::t_light(int),??0t_light@@QAE@H@Z,0,
+493,0x5E970,0x5505E970,.text,func,t_light,virtual float t_light::GetSinI(void),?GetSinI@t_light@@UAEMXZ,0,
+424,0x5E950,0x5505E950,.text,func,t_light,virtual int t_light::GetInfo(void),?GetInfo@t_light@@UAEHXZ,0,
+461,0x5EDF0,0x5505EDF0,.text,func,t_light,virtual struct t_nvtitem * t_light::GetNetClassInfo(void),?GetNetClassInfo@t_light@@UAEPAUt_nvtitem@@XZ,0,
+139,0x5E870,0x5505E870,.text,func,t_light,virtual t_light::~t_light(void),??1t_light@@UAE@XZ,0,
+1093,0x5F6D0,0x5505F6D0,.text,func,t_light,virtual unsigned char * t_light::load(unsigned char *),?load@t_light@@UAEPAEPAE@Z,0,
+1389,0x5F560,0x5505F560,.text,func,t_light,virtual unsigned char * t_light::save(unsigned char *),?save@t_light@@UAEPAEPAE@Z,0,
+295,0x5E9F0,0x5505E9F0,.text,func,t_light,virtual void t_light::AdjustNewAngles(void),?AdjustNewAngles@t_light@@UAEXXZ,0,
+298,0x5E9D0,0x5505E9D0,.text,func,t_light,virtual void t_light::AdjustNewParams(void),?AdjustNewParams@t_light@@UAEXXZ,0,
+451,0x5E8D0,0x5505E8D0,.text,func,t_light,virtual void t_light::GetLightInfo(struct LightInfoStruct *),?GetLightInfo@t_light@@UAEXPAULightInfoStruct@@@Z,0,
+552,0x5FBA0,0x5505FBA0,.text,func,t_light,virtual void t_light::LinkToQueue(void),?LinkToQueue@t_light@@UAEXXZ,0,
+698,0x5FBF0,0x5505FBF0,.text,func,t_light,virtual void t_light::UnlinkFromQueue(void),?UnlinkFromQueue@t_light@@UAEXXZ,0,
+728,0x5EE00,0x5505EE00,.text,func,t_light,virtual void t_light::UpdateNetTable(void),?UpdateNetTable@t_light@@UAEXXZ,0,
+920,0x5F850,0x5505F850,.text,func,t_light,"virtual void t_light::clRcvMsg(int,void *,void *)",?clRcvMsg@t_light@@UAEXHPAX0@Z,0,
+963,0x5F440,0x5505F440,.text,func,t_light,"virtual void t_light::feedback(int,short,struct t_netpacket *)",?feedback@t_light@@UAEXHFPAUt_netpacket@@@Z,0,
+1112,0x5F840,0x5505F840,.text,func,t_light,virtual void t_light::loadUpdate(void),?loadUpdate@t_light@@UAEXXZ,0,
+1352,0x5EAA0,0x5505EAA0,.text,func,t_light,"virtual void t_light::read(int,unsigned char *)",?read@t_light@@UAEXHPAE@Z,0,
+1371,0x5F100,0x5505F100,.text,func,t_light,"virtual void t_light::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_light@@UAEXEPAUt_netpacket@@@Z,0,
+1570,0x5FC40,0x5505FC40,.text,func,t_light,"virtual void t_light::svRcvMsg(int,void *,void *)",?svRcvMsg@t_light@@UAEXHPAX0@Z,0,
+1648,0x5F500,0x5505F500,.text,func,t_light,virtual void t_light::write(unsigned char *),?write@t_light@@UAEXPAE@Z,0,
+1660,0x5EF40,0x5505EF40,.text,func,t_light,virtual void t_light::writemsg(unsigned char),?writemsg@t_light@@UAEXE@Z,0,
+183,0x41F0,0x550041F0,.text,func,t_lodmesh,class t_lodmesh & t_lodmesh::operator=(class t_lodmesh const &),??4t_lodmesh@@QAEAAV0@ABV0@@Z,0,
+261,0x8E6E8,0x5508E6E8,.rdata,vftable,t_lodmesh,const t_lodmesh::`vftable',??_7t_lodmesh@@6B@,0,
+69,0x41D0,0x550041D0,.text,func,t_lodmesh,t_lodmesh::t_lodmesh(class t_lodmesh const &),??0t_lodmesh@@QAE@ABV0@@Z,0,
+72,0x45060,0x55045060,.text,func,t_lodmesh,t_lodmesh::t_lodmesh(void),??0t_lodmesh@@QAE@XZ,0,
+140,0x45070,0x55045070,.text,func,t_lodmesh,virtual t_lodmesh::~t_lodmesh(void),??1t_lodmesh@@UAE@XZ,0,
+184,0x2980,0x55002980,.text,func,t_mark,class t_mark & t_mark::operator=(class t_mark const &),??4t_mark@@QAEAAV0@ABV0@@Z,1,
+262,0x8E9F8,0x5508E9F8,.rdata,vftable,t_mark,const t_mark::`vftable',??_7t_mark@@6B@,0,
+437,0x450A0,0x550450A0,.text,func,t_mark,static struct en_varinfo * t_mark::GetInitClassInfo(int &),?GetInitClassInfo@t_mark@@SAPAUen_varinfo@@AAH@Z,0,
+73,0x34A0,0x550034A0,.text,func,t_mark,t_mark::t_mark(class t_mark const &),??0t_mark@@QAE@ABV0@@Z,0,
+74,0x45080,0x55045080,.text,func,t_mark,t_mark::t_mark(void),??0t_mark@@QAE@XZ,0,
+141,0x45090,0x55045090,.text,func,t_mark,virtual t_mark::~t_mark(void),??1t_mark@@UAE@XZ,0,
+1353,0x450B0,0x550450B0,.text,func,t_mark,"virtual void t_mark::read(int,unsigned char *)",?read@t_mark@@UAEXHPAE@Z,0,
+185,0x3990,0x55003990,.text,func,t_markarea,class t_markarea & t_markarea::operator=(class t_markarea const &),??4t_markarea@@QAEAAV0@ABV0@@Z,0,
+263,0x8E8F0,0x5508E8F0,.rdata,vftable,t_markarea,const t_markarea::`vftable',??_7t_markarea@@6B@,0,
+438,0x45100,0x55045100,.text,func,t_markarea,static struct en_varinfo * t_markarea::GetInitClassInfo(int &),?GetInitClassInfo@t_markarea@@SAPAUen_varinfo@@AAH@Z,0,
+75,0x38C0,0x550038C0,.text,func,t_markarea,t_markarea::t_markarea(class t_markarea const &),??0t_markarea@@QAE@ABV0@@Z,0,
+76,0x450E0,0x550450E0,.text,func,t_markarea,t_markarea::t_markarea(void),??0t_markarea@@QAE@XZ,0,
+142,0x450F0,0x550450F0,.text,func,t_markarea,virtual t_markarea::~t_markarea(void),??1t_markarea@@UAE@XZ,0,
+1354,0x45110,0x55045110,.text,func,t_markarea,"virtual void t_markarea::read(int,unsigned char *)",?read@t_markarea@@UAEXHPAE@Z,0,
+186,0x20A0,0x550020A0,.text,func,t_model,class t_model & t_model::operator=(class t_model const &),??4t_model@@QAEAAV0@ABV0@@Z,0,
+264,0x8ED18,0x5508ED18,.rdata,vftable,t_model,const t_model::`vftable',??_7t_model@@6B@,0,
+439,0x5FDE0,0x5505FDE0,.text,func,t_model,static struct en_varinfo * t_model::GetInitClassInfo(int &),?GetInitClassInfo@t_model@@SAPAUen_varinfo@@AAH@Z,0,yes
+77,0x1F70,0x55001F70,.text,func,t_model,t_model::t_model(class t_model const &),??0t_model@@QAE@ABV0@@Z,0,
+78,0x5FC80,0x5505FC80,.text,func,t_model,t_model::t_model(int),??0t_model@@QAE@H@Z,0,yes
+481,0x60860,0x55060860,.text,func,t_model,"virtual int t_model::GetRBBoxDebugInfo(struct t_debugrbinfo *,int *,int)",?GetRBBoxDebugInfo@t_model@@UAEHPAUt_debugrbinfo@@PAHH@Z,0,yes
+485,0x5FD30,0x5505FD30,.text,func,t_model,virtual int t_model::GetRID(int),?GetRID@t_model@@UAEHH@Z,0,yes
+905,0x60A90,0x55060A90,.text,func,t_model,"virtual int t_model::clGetAbsBoneData(char *,float * const,float * const)",?clGetAbsBoneData@t_model@@UAEHPADQAM1@Z,0,yes
+906,0x60880,0x55060880,.text,func,t_model,"virtual int t_model::clGetBoneData(char *,float * const,float * const)",?clGetBoneData@t_model@@UAEHPADQAM1@Z,0,yes
+462,0x601F0,0x550601F0,.text,func,t_model,virtual struct t_nvtitem * t_model::GetNetClassInfo(void),?GetNetClassInfo@t_model@@UAEPAUt_nvtitem@@XZ,0,
+143,0x5FD00,0x5505FD00,.text,func,t_model,virtual t_model::~t_model(void),??1t_model@@UAE@XZ,0,yes
+1094,0x5FEE0,0x5505FEE0,.text,func,t_model,virtual unsigned char * t_model::load(unsigned char *),?load@t_model@@UAEPAEPAE@Z,0,yes
+1390,0x5FDF0,0x5505FDF0,.text,func,t_model,virtual unsigned char * t_model::save(unsigned char *),?save@t_model@@UAEPAEPAE@Z,0,yes
+376,0x60800,0x55060800,.text,func,t_model,virtual unsigned char t_model::GetActionID(void),?GetActionID@t_model@@UAEEXZ,0,yes
+382,0x5BF30,0x5505BF30,.text,func,t_model,"virtual unsigned char t_model::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_model@@UAEEQAM0PAUtMorphParams@@HPAE@Z,1,
+453,0x5FDA0,0x5505FDA0,.text,func,t_model,"virtual void t_model::GetModelParams(float * const,float * const)",?GetModelParams@t_model@@UAEXQAM0@Z,0,yes
+553,0x60740,0x55060740,.text,func,t_model,virtual void t_model::LinkToQueue(void),?LinkToQueue@t_model@@UAEXXZ,0,yes
+699,0x607A0,0x550607A0,.text,func,t_model,virtual void t_model::UnlinkFromQueue(void),?UnlinkFromQueue@t_model@@UAEXXZ,0,yes
+729,0x60200,0x55060200,.text,func,t_model,virtual void t_model::UpdateNetTable(void),?UpdateNetTable@t_model@@UAEXXZ,1,
+964,0x60650,0x55060650,.text,func,t_model,"virtual void t_model::feedback(int,short,struct t_netpacket *)",?feedback@t_model@@UAEXHFPAUt_netpacket@@@Z,3,yes
+1113,0x5FFD0,0x5505FFD0,.text,func,t_model,virtual void t_model::loadUpdate(void),?loadUpdate@t_model@@UAEXXZ,0,yes
+1355,0x5FFE0,0x5505FFE0,.text,func,t_model,"virtual void t_model::read(int,unsigned char *)",?read@t_model@@UAEXHPAE@Z,0,yes
+1372,0x60410,0x55060410,.text,func,t_model,"virtual void t_model::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_model@@UAEXEPAUt_netpacket@@@Z,0,
+1571,0x606D0,0x550606D0,.text,func,t_model,"virtual void t_model::svRcvMsg(int,void *,void *)",?svRcvMsg@t_model@@UAEXHPAX0@Z,0,yes
+1649,0x60140,0x55060140,.text,func,t_model,virtual void t_model::write(unsigned char *),?write@t_model@@UAEXPAE@Z,0,yes
+1661,0x60280,0x55060280,.text,func,t_model,virtual void t_model::writemsg(unsigned char),?writemsg@t_model@@UAEXE@Z,0,
+187,0x3F50,0x55003F50,.text,func,t_netbox,class t_netbox & t_netbox::operator=(class t_netbox const &),??4t_netbox@@QAEAAV0@ABV0@@Z,0,
+265,0x8E9DC,0x5508E9DC,.rdata,vftable,t_netbox,const t_netbox::`vftable',??_7t_netbox@@6B@,0,
+440,0x45400,0x55045400,.text,func,t_netbox,static struct en_varinfo * t_netbox::GetInitClassInfo(int &),?GetInitClassInfo@t_netbox@@SAPAUen_varinfo@@AAH@Z,0,
+79,0x3EC0,0x55003EC0,.text,func,t_netbox,t_netbox::t_netbox(class t_netbox const &),??0t_netbox@@QAE@ABV0@@Z,0,
+80,0x453E0,0x550453E0,.text,func,t_netbox,t_netbox::t_netbox(void),??0t_netbox@@QAE@XZ,0,
+144,0x453F0,0x550453F0,.text,func,t_netbox,virtual t_netbox::~t_netbox(void),??1t_netbox@@UAE@XZ,0,
+554,0x5D980,0x5505D980,.text,func,t_netbox,virtual void t_netbox::LinkToQueue(void),?LinkToQueue@t_netbox@@UAEXXZ,18,
+709,0x5D980,0x5505D980,.text,func,t_netbox,virtual void t_netbox::UnlinkFromQueue(void),?UnlinkFromQueue@t_netbox@@UAEXXZ,18,
+1356,0x45410,0x55045410,.text,func,t_netbox,"virtual void t_netbox::read(int,unsigned char *)",?read@t_netbox@@UAEXHPAE@Z,0,
+188,0x1650,0x55001650,.text,func,t_odesolver,class t_odesolver & t_odesolver::operator=(class t_odesolver const &),??4t_odesolver@@QAEAAV0@ABV0@@Z,0,
+266,0x8ED0C,0x5508ED0C,.rdata,vftable,t_odesolver,const t_odesolver::`vftable',??_7t_odesolver@@6B@,0,
+81,0x1640,0x55001640,.text,func,t_odesolver,t_odesolver::t_odesolver(class t_odesolver const &),??0t_odesolver@@QAE@ABV0@@Z,0,
+82,0x11A00,0x55011A00,.text,func,t_odesolver,t_odesolver::t_odesolver(void),??0t_odesolver@@QAE@XZ,0,
+145,0x11A10,0x55011A10,.text,func,t_odesolver,t_odesolver::~t_odesolver(void),??1t_odesolver@@QAE@XZ,0,
+1497,0x11C40,0x55011C40,.text,func,t_odesolver,"virtual void t_odesolver::solve(float *,int,float,float,float *)",?solve@t_odesolver@@UAEXPAMHMM0@Z,0,
+861,0x11A20,0x55011A20,.text,func,t_odesolver,"void t_odesolver::assistant(float *,int,float,float,float *,float *,float)",?assistant@t_odesolver@@IAEXPAMHMM00M@Z,0,
+189,0x5050,0x55005050,.text,func,t_particle,class t_particle & t_particle::operator=(class t_particle const &),??4t_particle@@QAEAAV0@ABV0@@Z,0,
+267,0x8EDC0,0x5508EDC0,.rdata,vftable,t_particle,const t_particle::`vftable',??_7t_particle@@6B@,0,
+83,0x4F80,0x55004F80,.text,func,t_particle,t_particle::t_particle(class t_particle const &),??0t_particle@@QAE@ABV0@@Z,0,
+84,0x11F60,0x55011F60,.text,func,t_particle,"t_particle::t_particle(int,float,float,float,float * const)",??0t_particle@@QAE@HMMMQAM@Z,0,yes
+85,0x12050,0x55012050,.text,func,t_particle,t_particle::t_particle(void),??0t_particle@@QAE@XZ,0,
+146,0x120A0,0x550120A0,.text,func,t_particle,t_particle::~t_particle(void),??1t_particle@@QAE@XZ,0,yes
+1095,0x12A20,0x55012A20,.text,func,t_particle,virtual unsigned char * t_particle::load(unsigned char *),?load@t_particle@@UAEPAEPAE@Z,0,
+1391,0x12970,0x55012970,.text,func,t_particle,virtual unsigned char * t_particle::save(unsigned char *),?save@t_particle@@UAEPAEPAE@Z,0,
+950,0x121A0,0x550121A0,.text,func,t_particle,"virtual void t_particle::dydt(float,float *,float *,float)",?dydt@t_particle@@UAEXMPAM0M@Z,0,
+285,0x12180,0x55012180,.text,func,t_particle,void t_particle::AddDenyPID(int),?AddDenyPID@t_particle@@QAEXH@Z,0,yes
+287,0x12150,0x55012150,.text,func,t_particle,"void t_particle::AddForce(float * const,float)",?AddForce@t_particle@@QAEXQAMM@Z,0,
+288,0x12100,0x55012100,.text,func,t_particle,"void t_particle::AddForce(float * const,float,float)",?AddForce@t_particle@@QAEXQAMMM@Z,0,
+324,0x12910,0x55012910,.text,func,t_particle,void t_particle::ComputeForceAndTorque(float),?ComputeForceAndTorque@t_particle@@QAEXM@Z,0,
+596,0x12290,0x55012290,.text,func,t_particle,void t_particle::NewFrame(float),?NewFrame@t_particle@@QAEXM@Z,0,
+647,0x128B0,0x550128B0,.text,func,t_particle,void t_particle::ReadState(float *),?ReadState@t_particle@@QAEXPAM@Z,0,
+778,0x128E0,0x550128E0,.text,func,t_particle,void t_particle::WriteState(float *),?WriteState@t_particle@@QAEXPAM@Z,0,
+190,0x1020,0x55001020,.text,func,t_pidlist,class t_pidlist & t_pidlist::operator=(class t_pidlist const &),??4t_pidlist@@QAEAAV0@ABV0@@Z,0,
+1055,0x534E0,0x550534E0,.text,func,t_pidlist,"int t_pidlist::inlist(short,short)",?inlist@t_pidlist@@QAEHFF@Z,0,
+973,0x53520,0x55053520,.text,func,t_pidlist,struct t_queue * t_pidlist::get(short),?get@t_pidlist@@QAEPAUt_queue@@F@Z,0,yes
+86,0x53320,0x55053320,.text,func,t_pidlist,t_pidlist::t_pidlist(int),??0t_pidlist@@QAE@H@Z,0,
+147,0x53390,0x55053390,.text,func,t_pidlist,t_pidlist::~t_pidlist(void),??1t_pidlist@@QAE@XZ,0,
+1096,0x53620,0x55053620,.text,func,t_pidlist,unsigned char * t_pidlist::load(unsigned char *),?load@t_pidlist@@QAEPAEPAE@Z,0,
+1392,0x535C0,0x550535C0,.text,func,t_pidlist,unsigned char * t_pidlist::save(unsigned char *),?save@t_pidlist@@QAEPAEPAE@Z,0,
+284,0x1040,0x55001040,.text,func,t_pidlist,void t_pidlist::`default constructor closure'(void),??_Ft_pidlist@@QAEXXZ,0,
+811,0x53450,0x55053450,.text,func,t_pidlist,"void t_pidlist::add(short,short)",?add@t_pidlist@@QAEXFF@Z,0,yes
+899,0x53530,0x55053530,.text,func,t_pidlist,void t_pidlist::check(short),?check@t_pidlist@@QAEXF@Z,0,
+927,0x533C0,0x550533C0,.text,func,t_pidlist,void t_pidlist::clear(short),?clear@t_pidlist@@QAEXF@Z,0,
+928,0x533F0,0x550533F0,.text,func,t_pidlist,void t_pidlist::clear(void),?clear@t_pidlist@@QAEXXZ,0,
+1376,0x534B0,0x550534B0,.text,func,t_pidlist,"void t_pidlist::remove(short,short)",?remove@t_pidlist@@QAEXFF@Z,0,yes
+191,0x1A00,0x55001A00,.text,func,t_rigidbody,class t_rigidbody & t_rigidbody::operator=(class t_rigidbody const &),??4t_rigidbody@@QAEAAV0@ABV0@@Z,0,
+268,0x8E9A4,0x5508E9A4,.rdata,vftable,t_rigidbody,const t_rigidbody::`vftable',??_7t_rigidbody@@6B@,0,
+408,0x19010,0x55019010,.text,func,t_rigidbody,"float t_rigidbody::GetEnergy(float * const,float * const)",?GetEnergy@t_rigidbody@@QAEMQAM0@Z,0,
+87,0x1660,0x55001660,.text,func,t_rigidbody,t_rigidbody::t_rigidbody(class t_rigidbody const &),??0t_rigidbody@@QAE@ABV0@@Z,0,
+88,0x165C0,0x550165C0,.text,func,t_rigidbody,"t_rigidbody::t_rigidbody(short,int,float,float * const,float * const,float,float,float,float * const,float * const,float * const)",??0t_rigidbody@@QAE@FHMQAM0MMM000@Z,0,
+89,0x16570,0x55016570,.text,func,t_rigidbody,t_rigidbody::t_rigidbody(void),??0t_rigidbody@@QAE@XZ,0,
+148,0x16E30,0x55016E30,.text,func,t_rigidbody,t_rigidbody::~t_rigidbody(void),??1t_rigidbody@@QAE@XZ,0,yes
+1097,0x18CF0,0x55018CF0,.text,func,t_rigidbody,virtual unsigned char * t_rigidbody::load(unsigned char *),?load@t_rigidbody@@UAEPAEPAE@Z,0,
+1393,0x18AE0,0x55018AE0,.text,func,t_rigidbody,virtual unsigned char * t_rigidbody::save(unsigned char *),?save@t_rigidbody@@UAEPAEPAE@Z,0,
+315,0x190E0,0x550190E0,.text,func,t_rigidbody,"virtual void t_rigidbody::CheckStall(float,struct t_contact *,int)",?CheckStall@t_rigidbody@@UAEXMPAUt_contact@@H@Z,4,
+362,0x1ABA0,0x5501ABA0,.text,func,t_rigidbody,"virtual void t_rigidbody::Event(int,void *,void *)",?Event@t_rigidbody@@UAEXHPAX0@Z,1,
+395,0x190E0,0x550190E0,.text,func,t_rigidbody,"virtual void t_rigidbody::GetContacts(struct t_contact *,short &,int)",?GetContacts@t_rigidbody@@UAEXPAUt_contact@@AAFH@Z,4,
+597,0x5D080,0x5505D080,.text,func,t_rigidbody,virtual void t_rigidbody::NewFrame(float),?NewFrame@t_rigidbody@@UAEXM@Z,6,
+951,0x19620,0x55019620,.text,func,t_rigidbody,"virtual void t_rigidbody::dydt(float,float *,float *,float)",?dydt@t_rigidbody@@UAEXMPAM0M@Z,0,
+289,0x17340,0x55017340,.text,func,t_rigidbody,"void t_rigidbody::AddForce(unsigned char,float * const,float * const,float)",?AddForce@t_rigidbody@@QAEXEQAM0M@Z,0,yes
+290,0x16F10,0x55016F10,.text,func,t_rigidbody,"void t_rigidbody::AddForce(unsigned char,float * const,float * const,float,float)",?AddForce@t_rigidbody@@QAEXEQAM0MM@Z,0,yes
+291,0x18F40,0x55018F40,.text,func,t_rigidbody,"void t_rigidbody::AddImpulse(float * const,float * const)",?AddImpulse@t_rigidbody@@QAEXQAM0@Z,0,yes
+310,0x175C0,0x550175C0,.text,func,t_rigidbody,"void t_rigidbody::BuildBBoxEx(float * const,float * const,float * const)",?BuildBBoxEx@t_rigidbody@@QAEXQAM00@Z,0,
+321,0x17370,0x55017370,.text,func,t_rigidbody,void t_rigidbody::ClearStallFlag(void),?ClearStallFlag@t_rigidbody@@QAEXXZ,0,yes
+325,0x18120,0x55018120,.text,func,t_rigidbody,void t_rigidbody::ComputeForceAndTorque(float),?ComputeForceAndTorque@t_rigidbody@@QAEXM@Z,0,
+454,0x17390,0x55017390,.text,func,t_rigidbody,"void t_rigidbody::GetMotionBox(float * const,float * const,float,float * const,float * const)",?GetMotionBox@t_rigidbody@@QAEXQAM0M00@Z,0,
+478,0x174C0,0x550174C0,.text,func,t_rigidbody,"void t_rigidbody::GetQueryBox(float * const,float * const,float * const,float * const)",?GetQueryBox@t_rigidbody@@QAEXQAM000@Z,0,yes
+509,0x17A00,0x55017A00,.text,func,t_rigidbody,void t_rigidbody::GetTriags(struct t_trgobj *),?GetTriags@t_rigidbody@@QAEXPAUt_trgobj@@@Z,0,
+538,0x16EA0,0x55016EA0,.text,func,t_rigidbody,void t_rigidbody::KillForceKind(unsigned char),?KillForceKind@t_rigidbody@@QAEXE@Z,0,yes
+649,0x17630,0x55017630,.text,func,t_rigidbody,void t_rigidbody::Relink(void),?Relink@t_rigidbody@@QAEXXZ,0,yes
+689,0x190F0,0x550190F0,.text,func,t_rigidbody,void t_rigidbody::TranslateCM(float * const),?TranslateCM@t_rigidbody@@QAEXQAM@Z,0,yes
+721,0x17650,0x55017650,.text,func,t_rigidbody,void t_rigidbody::UpdateDependentVars(void),?UpdateDependentVars@t_rigidbody@@QAEXXZ,0,yes
+192,0x19C90,0x55019C90,.text,func,t_rigidbody_box,class t_rigidbody_box & t_rigidbody_box::operator=(class t_rigidbody_box const &),??4t_rigidbody_box@@QAEAAV0@ABV0@@Z,0,
+269,0x92F74,0x55092F74,.rdata,vftable,t_rigidbody_box,const t_rigidbody_box::`vftable',??_7t_rigidbody_box@@6B@,0,
+90,0x19C60,0x55019C60,.text,func,t_rigidbody_box,t_rigidbody_box::t_rigidbody_box(class t_rigidbody_box const &),??0t_rigidbody_box@@QAE@ABV0@@Z,0,
+91,0x19CF0,0x55019CF0,.text,func,t_rigidbody_box,"t_rigidbody_box::t_rigidbody_box(short,int,float,float * const,float * const,float,float,float,float * const,float * const,float * const)",??0t_rigidbody_box@@QAE@FHMQAM0MMM000@Z,0,yes
+92,0x19CC0,0x55019CC0,.text,func,t_rigidbody_box,t_rigidbody_box::t_rigidbody_box(void),??0t_rigidbody_box@@QAE@XZ,0,
+149,0x19DA0,0x55019DA0,.text,func,t_rigidbody_box,t_rigidbody_box::~t_rigidbody_box(void),??1t_rigidbody_box@@QAE@XZ,0,
+316,0x19DB0,0x55019DB0,.text,func,t_rigidbody_box,"virtual void t_rigidbody_box::CheckStall(float,struct t_contact *,int)",?CheckStall@t_rigidbody_box@@UAEXMPAUt_contact@@H@Z,0,
+363,0x1ABA0,0x5501ABA0,.text,func,t_rigidbody_box,"virtual void t_rigidbody_box::Event(int,void *,void *)",?Event@t_rigidbody_box@@UAEXHPAX0@Z,1,
+396,0x1A290,0x5501A290,.text,func,t_rigidbody_box,"virtual void t_rigidbody_box::GetContacts(struct t_contact *,short &,int)",?GetContacts@t_rigidbody_box@@UAEXPAUt_contact@@AAFH@Z,0,
+598,0x5D080,0x5505D080,.text,func,t_rigidbody_box,virtual void t_rigidbody_box::NewFrame(float),?NewFrame@t_rigidbody_box@@UAEXM@Z,6,
+193,0x1ADF0,0x5501ADF0,.text,func,t_rigidbody_car,class t_rigidbody_car & t_rigidbody_car::operator=(class t_rigidbody_car const &),??4t_rigidbody_car@@QAEAAV0@ABV0@@Z,0,
+270,0x92F90,0x55092F90,.rdata,vftable,t_rigidbody_car,const t_rigidbody_car::`vftable',??_7t_rigidbody_car@@6B@,0,
+93,0x1ABE0,0x5501ABE0,.text,func,t_rigidbody_car,t_rigidbody_car::t_rigidbody_car(class t_rigidbody_car const &),??0t_rigidbody_car@@QAE@ABV0@@Z,0,
+94,0x1B0A0,0x5501B0A0,.text,func,t_rigidbody_car,"t_rigidbody_car::t_rigidbody_car(short,int,float,float * const,float * const,float,float,float,float * const,float * const,float * const)",??0t_rigidbody_car@@QAE@FHMQAM0MMM000@Z,0,yes
+95,0x1B070,0x5501B070,.text,func,t_rigidbody_car,t_rigidbody_car::t_rigidbody_car(void),??0t_rigidbody_car@@QAE@XZ,0,
+150,0x1B280,0x5501B280,.text,func,t_rigidbody_car,t_rigidbody_car::~t_rigidbody_car(void),??1t_rigidbody_car@@QAE@XZ,0,
+1098,0x1DB40,0x5501DB40,.text,func,t_rigidbody_car,virtual unsigned char * t_rigidbody_car::load(unsigned char *),?load@t_rigidbody_car@@UAEPAEPAE@Z,0,
+1394,0x1D980,0x5501D980,.text,func,t_rigidbody_car,virtual unsigned char * t_rigidbody_car::save(unsigned char *),?save@t_rigidbody_car@@UAEPAEPAE@Z,0,
+397,0x1B290,0x5501B290,.text,func,t_rigidbody_car,"virtual void t_rigidbody_car::GetContacts(struct t_contact *,short &,int)",?GetContacts@t_rigidbody_car@@UAEXPAUt_contact@@AAFH@Z,0,
+599,0x1BE50,0x5501BE50,.text,func,t_rigidbody_car,virtual void t_rigidbody_car::NewFrame(float),?NewFrame@t_rigidbody_car@@UAEXM@Z,0,
+674,0x1D360,0x5501D360,.text,func,t_rigidbody_car,"virtual void t_rigidbody_car::SetParams(float,float,int)",?SetParams@t_rigidbody_car@@UAEXMMH@Z,0,
+672,0x1D3C0,0x5501D3C0,.text,func,t_rigidbody_car,"virtual void t_rigidbody_car::SetParams2(float *,float * const,float,float,float,float,float,float,float,float,float)",?SetParams2@t_rigidbody_car@@UAEXPAMQAMMMMMMMMMM@Z,0,
+733,0x1D610,0x5501D610,.text,func,t_rigidbody_car,"virtual void t_rigidbody_car::UpdateTractionForce(float,float)",?UpdateTractionForce@t_rigidbody_car@@UAEXMM@Z,0,
+734,0x1D4D0,0x5501D4D0,.text,func,t_rigidbody_car,"virtual void t_rigidbody_car::UpdateWheelAngle(float,float)",?UpdateWheelAngle@t_rigidbody_car@@UAEXMM@Z,0,
+194,0x2490,0x55002490,.text,func,t_rigidbody_plr,class t_rigidbody_plr & t_rigidbody_plr::operator=(class t_rigidbody_plr const &),??4t_rigidbody_plr@@QAEAAV0@ABV0@@Z,0,
+271,0x8E6BC,0x5508E6BC,.rdata,vftable,t_rigidbody_plr,const t_rigidbody_plr::`vftable'{for `t_odesolver'},??_7t_rigidbody_plr@@6Bt_odesolver@@@,0,
+272,0x8E6C4,0x5508E6C4,.rdata,vftable,t_rigidbody_plr,const t_rigidbody_plr::`vftable'{for `t_rigidbody'},??_7t_rigidbody_plr@@6Bt_rigidbody@@@,0,
+96,0x2410,0x55002410,.text,func,t_rigidbody_plr,t_rigidbody_plr::t_rigidbody_plr(class t_rigidbody_plr const &),??0t_rigidbody_plr@@QAE@ABV0@@Z,0,
+97,0x1DD30,0x5501DD30,.text,func,t_rigidbody_plr,"t_rigidbody_plr::t_rigidbody_plr(short,int,float,float * const,float * const,float,float,float,float * const,float * const,float * const)",??0t_rigidbody_plr@@QAE@FHMQAM0MMM000@Z,0,yes
+98,0x1DD00,0x5501DD00,.text,func,t_rigidbody_plr,t_rigidbody_plr::t_rigidbody_plr(void),??0t_rigidbody_plr@@QAE@XZ,0,
+151,0x1DE10,0x5501DE10,.text,func,t_rigidbody_plr,t_rigidbody_plr::~t_rigidbody_plr(void),??1t_rigidbody_plr@@QAE@XZ,0,
+1099,0x1FF60,0x5501FF60,.text,func,t_rigidbody_plr,virtual unsigned char * t_rigidbody_plr::load(unsigned char *),?load@t_rigidbody_plr@@UAEPAEPAE@Z,0,
+1395,0x1FF10,0x5501FF10,.text,func,t_rigidbody_plr,virtual unsigned char * t_rigidbody_plr::save(unsigned char *),?save@t_rigidbody_plr@@UAEPAEPAE@Z,0,
+625,0x1DE30,0x5501DE30,.text,func,t_rigidbody_plr,virtual void t_rigidbody_plr::NewFrame(float),?NewFrame@t_rigidbody_plr@@UAEXM@Z,0,
+648,0x1FE10,0x5501FE10,.text,func,t_rigidbody_plr,virtual void t_rigidbody_plr::ReadState(float *),?ReadState@t_rigidbody_plr@@UAEXPAM@Z,0,
+779,0x1FE90,0x5501FE90,.text,func,t_rigidbody_plr,virtual void t_rigidbody_plr::WriteState(float *),?WriteState@t_rigidbody_plr@@UAEXPAM@Z,0,
+952,0x1E850,0x5501E850,.text,func,t_rigidbody_plr,"virtual void t_rigidbody_plr::dydt(float,float *,float *,float)",?dydt@t_rigidbody_plr@@UAEXMPAM0M@Z,0,
+633,0x1F2A0,0x5501F2A0,.text,func,t_rigidbody_plr,"void t_rigidbody_plr::PlayerFlyMove(float * const,float * const,float * const)",?PlayerFlyMove@t_rigidbody_plr@@QAEXQAM00@Z,0,
+634,0x1EE40,0x5501EE40,.text,func,t_rigidbody_plr,"void t_rigidbody_plr::PlayerStepUpMove(float * const,float * const,struct t_trace *)",?PlayerStepUpMove@t_rigidbody_plr@@QAEXQAM0PAUt_trace@@@Z,0,
+635,0x1F870,0x5501F870,.text,func,t_rigidbody_plr,"void t_rigidbody_plr::PlayerWalkMoveLo(float * const,float * const,float * const)",?PlayerWalkMoveLo@t_rigidbody_plr@@QAEXQAM00@Z,0,
+195,0x20080,0x55020080,.text,func,t_rigidbody_tank,class t_rigidbody_tank & t_rigidbody_tank::operator=(class t_rigidbody_tank const &),??4t_rigidbody_tank@@QAEAAV0@ABV0@@Z,0,
+273,0x92FBC,0x55092FBC,.rdata,vftable,t_rigidbody_tank,const t_rigidbody_tank::`vftable',??_7t_rigidbody_tank@@6B@,0,
+99,0x1FFB0,0x5501FFB0,.text,func,t_rigidbody_tank,t_rigidbody_tank::t_rigidbody_tank(class t_rigidbody_tank const &),??0t_rigidbody_tank@@QAE@ABV0@@Z,0,
+100,0x201A0,0x550201A0,.text,func,t_rigidbody_tank,"t_rigidbody_tank::t_rigidbody_tank(short,int,float,float * const,float * const,float,float,float,float * const,float * const,float * const)",??0t_rigidbody_tank@@QAE@FHMQAM0MMM000@Z,0,yes
+101,0x20180,0x55020180,.text,func,t_rigidbody_tank,t_rigidbody_tank::t_rigidbody_tank(void),??0t_rigidbody_tank@@QAE@XZ,0,
+152,0x20280,0x55020280,.text,func,t_rigidbody_tank,t_rigidbody_tank::~t_rigidbody_tank(void),??1t_rigidbody_tank@@QAE@XZ,0,
+1100,0x21CA0,0x55021CA0,.text,func,t_rigidbody_tank,virtual unsigned char * t_rigidbody_tank::load(unsigned char *),?load@t_rigidbody_tank@@UAEPAEPAE@Z,0,
+1396,0x21BE0,0x55021BE0,.text,func,t_rigidbody_tank,virtual unsigned char * t_rigidbody_tank::save(unsigned char *),?save@t_rigidbody_tank@@UAEPAEPAE@Z,0,
+398,0x20290,0x55020290,.text,func,t_rigidbody_tank,"virtual void t_rigidbody_tank::GetContacts(struct t_contact *,short &,int)",?GetContacts@t_rigidbody_tank@@UAEXPAUt_contact@@AAFH@Z,0,
+626,0x20D10,0x55020D10,.text,func,t_rigidbody_tank,virtual void t_rigidbody_tank::NewFrame(float),?NewFrame@t_rigidbody_tank@@UAEXM@Z,0,
+675,0x21B00,0x55021B00,.text,func,t_rigidbody_tank,"virtual void t_rigidbody_tank::SetParams(float,float,int,int)",?SetParams@t_rigidbody_tank@@UAEXMMHH@Z,0,
+673,0x21B40,0x55021B40,.text,func,t_rigidbody_tank,"virtual void t_rigidbody_tank::SetParams2(float,float * const,float,float,float,float)",?SetParams2@t_rigidbody_tank@@UAEXMQAMMMMM@Z,0,
+196,0x40E0,0x550040E0,.text,func,t_smeshentity,class t_smeshentity & t_smeshentity::operator=(class t_smeshentity const &),??4t_smeshentity@@QAEAAV0@ABV0@@Z,0,
+274,0x8E81C,0x5508E81C,.rdata,vftable,t_smeshentity,const t_smeshentity::`vftable',??_7t_smeshentity@@6B@,0,
+441,0x457C0,0x550457C0,.text,func,t_smeshentity,static struct en_varinfo * t_smeshentity::GetInitClassInfo(int &),?GetInitClassInfo@t_smeshentity@@SAPAUen_varinfo@@AAH@Z,0,
+102,0x4030,0x55004030,.text,func,t_smeshentity,t_smeshentity::t_smeshentity(class t_smeshentity const &),??0t_smeshentity@@QAE@ABV0@@Z,0,
+103,0x454A0,0x550454A0,.text,func,t_smeshentity,t_smeshentity::t_smeshentity(void),??0t_smeshentity@@QAE@XZ,0,
+153,0x454C0,0x550454C0,.text,func,t_smeshentity,virtual t_smeshentity::~t_smeshentity(void),??1t_smeshentity@@UAE@XZ,0,
+299,0x454D0,0x550454D0,.text,func,t_smeshentity,virtual void t_smeshentity::AdjustNewParams(void),?AdjustNewParams@t_smeshentity@@UAEXXZ,0,
+389,0x45750,0x55045750,.text,func,t_smeshentity,"virtual void t_smeshentity::GetBBox(float * const,float * const)",?GetBBox@t_smeshentity@@UAEXQAM0@Z,0,
+1357,0x45780,0x55045780,.text,func,t_smeshentity,"virtual void t_smeshentity::read(int,unsigned char *)",?read@t_smeshentity@@UAEXHPAE@Z,0,
+197,0x2F00,0x55002F00,.text,func,t_sound,class t_sound & t_sound::operator=(class t_sound const &),??4t_sound@@QAEAAV0@ABV0@@Z,0,
+275,0x8EB58,0x5508EB58,.rdata,vftable,t_sound,const t_sound::`vftable',??_7t_sound@@6B@,0,
+442,0x61950,0x55061950,.text,func,t_sound,static struct en_varinfo * t_sound::GetInitClassInfo(int &),?GetInitClassInfo@t_sound@@SAPAUen_varinfo@@AAH@Z,0,
+104,0x2DF0,0x55002DF0,.text,func,t_sound,t_sound::t_sound(class t_sound const &),??0t_sound@@QAE@ABV0@@Z,0,
+105,0x60D80,0x55060D80,.text,func,t_sound,t_sound::t_sound(int),??0t_sound@@QAE@H@Z,0,
+463,0x618A0,0x550618A0,.text,func,t_sound,virtual struct t_nvtitem * t_sound::GetNetClassInfo(void),?GetNetClassInfo@t_sound@@UAEPAUt_nvtitem@@XZ,0,
+154,0x60DD0,0x55060DD0,.text,func,t_sound,virtual t_sound::~t_sound(void),??1t_sound@@UAE@XZ,0,
+1101,0x61C60,0x55061C60,.text,func,t_sound,virtual unsigned char * t_sound::load(unsigned char *),?load@t_sound@@UAEPAEPAE@Z,0,
+1397,0x61B50,0x55061B50,.text,func,t_sound,virtual unsigned char * t_sound::save(unsigned char *),?save@t_sound@@UAEPAEPAE@Z,0,
+300,0x5D980,0x5505D980,.text,func,t_sound,virtual void t_sound::AdjustNewParams(void),?AdjustNewParams@t_sound@@UAEXXZ,18,
+555,0x60E30,0x55060E30,.text,func,t_sound,virtual void t_sound::LinkToQueue(void),?LinkToQueue@t_sound@@UAEXXZ,0,
+679,0x61850,0x55061850,.text,func,t_sound,virtual void t_sound::SetVolume(float),?SetVolume@t_sound@@UAEXM@Z,0,
+710,0x5A2A0,0x5505A2A0,.text,func,t_sound,virtual void t_sound::UnlinkFromQueue(void),?UnlinkFromQueue@t_sound@@UAEXXZ,2,
+730,0x618B0,0x550618B0,.text,func,t_sound,virtual void t_sound::UpdateNetTable(void),?UpdateNetTable@t_sound@@UAEXXZ,0,
+904,0x61780,0x55061780,.text,func,t_sound,virtual void t_sound::clAdjustSoundParams(void),?clAdjustSoundParams@t_sound@@UAEXXZ,0,
+921,0x60EE0,0x55060EE0,.text,func,t_sound,"virtual void t_sound::clRcvMsg(int,void *,void *)",?clRcvMsg@t_sound@@UAEXHPAX0@Z,0,
+965,0x61700,0x55061700,.text,func,t_sound,"virtual void t_sound::feedback(int,short,struct t_netpacket *)",?feedback@t_sound@@UAEXHFPAUt_netpacket@@@Z,0,
+1114,0x5D980,0x5505D980,.text,func,t_sound,virtual void t_sound::loadUpdate(void),?loadUpdate@t_sound@@UAEXXZ,18,
+1291,0x61880,0x55061880,.text,func,t_sound,virtual void t_sound::play(void),?play@t_sound@@UAEXXZ,0,
+1358,0x61960,0x55061960,.text,func,t_sound,"virtual void t_sound::read(int,unsigned char *)",?read@t_sound@@UAEXHPAE@Z,0,
+1373,0x611C0,0x550611C0,.text,func,t_sound,"virtual void t_sound::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_sound@@UAEXEPAUt_netpacket@@@Z,0,
+1528,0x61890,0x55061890,.text,func,t_sound,virtual void t_sound::stop(void),?stop@t_sound@@UAEXXZ,0,
+1572,0x60E90,0x55060E90,.text,func,t_sound,"virtual void t_sound::svRcvMsg(int,void *,void *)",?svRcvMsg@t_sound@@UAEXHPAX0@Z,0,
+1650,0x61B30,0x55061B30,.text,func,t_sound,virtual void t_sound::write(unsigned char *),?write@t_sound@@UAEXPAE@Z,0,
+1662,0x60F90,0x55060F90,.text,func,t_sound,virtual void t_sound::writemsg(unsigned char),?writemsg@t_sound@@UAEXE@Z,0,
+198,0x3190,0x55003190,.text,func,t_sprite,class t_sprite & t_sprite::operator=(class t_sprite const &),??4t_sprite@@QAEAAV0@ABV0@@Z,0,
+276,0x8E848,0x5508E848,.rdata,vftable,t_sprite,const t_sprite::`vftable',??_7t_sprite@@6B@,0,
+443,0x620B0,0x550620B0,.text,func,t_sprite,static struct en_varinfo * t_sprite::GetInitClassInfo(int &),?GetInitClassInfo@t_sprite@@SAPAUen_varinfo@@AAH@Z,0,
+106,0x3070,0x55003070,.text,func,t_sprite,t_sprite::t_sprite(class t_sprite const &),??0t_sprite@@QAE@ABV0@@Z,0,
+107,0x61D70,0x55061D70,.text,func,t_sprite,t_sprite::t_sprite(int),??0t_sprite@@QAE@H@Z,0,
+464,0x62320,0x55062320,.text,func,t_sprite,virtual struct t_nvtitem * t_sprite::GetNetClassInfo(void),?GetNetClassInfo@t_sprite@@UAEPAUt_nvtitem@@XZ,0,
+155,0x61DA0,0x55061DA0,.text,func,t_sprite,virtual t_sprite::~t_sprite(void),??1t_sprite@@UAE@XZ,0,
+1102,0x62AB0,0x55062AB0,.text,func,t_sprite,virtual unsigned char * t_sprite::load(unsigned char *),?load@t_sprite@@UAEPAEPAE@Z,0,
+1398,0x629B0,0x550629B0,.text,func,t_sprite,virtual unsigned char * t_sprite::save(unsigned char *),?save@t_sprite@@UAEPAEPAE@Z,0,
+383,0x61DC0,0x55061DC0,.text,func,t_sprite,"virtual unsigned char t_sprite::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_sprite@@UAEEQAM0PAUtMorphParams@@HPAE@Z,0,
+301,0x61DB0,0x55061DB0,.text,func,t_sprite,virtual void t_sprite::AdjustNewParams(void),?AdjustNewParams@t_sprite@@UAEXXZ,0,
+556,0x62000,0x55062000,.text,func,t_sprite,virtual void t_sprite::LinkToQueue(void),?LinkToQueue@t_sprite@@UAEXXZ,0,
+711,0x62030,0x55062030,.text,func,t_sprite,virtual void t_sprite::UnlinkFromQueue(void),?UnlinkFromQueue@t_sprite@@UAEXXZ,0,
+731,0x62330,0x55062330,.text,func,t_sprite,virtual void t_sprite::UpdateNetTable(void),?UpdateNetTable@t_sprite@@UAEXXZ,0,
+966,0x627B0,0x550627B0,.text,func,t_sprite,"virtual void t_sprite::feedback(int,short,struct t_netpacket *)",?feedback@t_sprite@@UAEXHFPAUt_netpacket@@@Z,0,
+1115,0x5E7F0,0x5505E7F0,.text,func,t_sprite,virtual void t_sprite::loadUpdate(void),?loadUpdate@t_sprite@@UAEXXZ,1,
+1359,0x620C0,0x550620C0,.text,func,t_sprite,"virtual void t_sprite::read(int,unsigned char *)",?read@t_sprite@@UAEXHPAE@Z,0,
+1374,0x625A0,0x550625A0,.text,func,t_sprite,"virtual void t_sprite::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_sprite@@UAEXEPAUt_netpacket@@@Z,0,
+1573,0x62060,0x55062060,.text,func,t_sprite,"virtual void t_sprite::svRcvMsg(int,void *,void *)",?svRcvMsg@t_sprite@@UAEXHPAX0@Z,0,
+1651,0x62860,0x55062860,.text,func,t_sprite,virtual void t_sprite::write(unsigned char *),?write@t_sprite@@UAEXPAE@Z,0,
+1663,0x623B0,0x550623B0,.text,func,t_sprite,virtual void t_sprite::writemsg(unsigned char),?writemsg@t_sprite@@UAEXE@Z,0,
+199,0x42E0,0x550042E0,.text,func,t_staticentity,class t_staticentity & t_staticentity::operator=(class t_staticentity const &),??4t_staticentity@@QAEAAV0@ABV0@@Z,2,
+277,0x8E9C0,0x5508E9C0,.rdata,vftable,t_staticentity,const t_staticentity::`vftable',??_7t_staticentity@@6B@,0,
+444,0x45850,0x55045850,.text,func,t_staticentity,static struct en_varinfo * t_staticentity::GetInitClassInfo(int &),?GetInitClassInfo@t_staticentity@@SAPAUen_varinfo@@AAH@Z,0,
+108,0x2850,0x55002850,.text,func,t_staticentity,t_staticentity::t_staticentity(class t_staticentity const &),??0t_staticentity@@QAE@ABV0@@Z,0,
+109,0x457D0,0x550457D0,.text,func,t_staticentity,t_staticentity::t_staticentity(void),??0t_staticentity@@QAE@XZ,0,yes
+156,0x457E0,0x550457E0,.text,func,t_staticentity,virtual t_staticentity::~t_staticentity(void),??1t_staticentity@@UAE@XZ,0,yes
+384,0x458C0,0x550458C0,.text,func,t_staticentity,"virtual unsigned char t_staticentity::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_staticentity@@UAEEQAM0PAUtMorphParams@@HPAE@Z,0,yes
+302,0x5D980,0x5505D980,.text,func,t_staticentity,virtual void t_staticentity::AdjustNewParams(void),?AdjustNewParams@t_staticentity@@UAEXXZ,18,yes
+557,0x457F0,0x550457F0,.text,func,t_staticentity,virtual void t_staticentity::LinkToQueue(void),?LinkToQueue@t_staticentity@@UAEXXZ,0,yes
+643,0x190E0,0x550190E0,.text,func,t_staticentity,"virtual void t_staticentity::RcvMsg(int,void *,void *)",?RcvMsg@t_staticentity@@UAEXHPAX0@Z,4,yes
+712,0x45820,0x55045820,.text,func,t_staticentity,virtual void t_staticentity::UnlinkFromQueue(void),?UnlinkFromQueue@t_staticentity@@UAEXXZ,0,yes
+1360,0x45860,0x55045860,.text,func,t_staticentity,"virtual void t_staticentity::read(int,unsigned char *)",?read@t_staticentity@@UAEXHPAE@Z,0,yes
+200,0x42E0,0x550042E0,.text,func,t_staticlight,class t_staticlight & t_staticlight::operator=(class t_staticlight const &),??4t_staticlight@@QAEAAV0@ABV0@@Z,2,
+278,0x8EDD0,0x5508EDD0,.rdata,vftable,t_staticlight,const t_staticlight::`vftable',??_7t_staticlight@@6B@,0,
+445,0x458F0,0x550458F0,.text,func,t_staticlight,static struct en_varinfo * t_staticlight::GetInitClassInfo(int &),?GetInitClassInfo@t_staticlight@@SAPAUen_varinfo@@AAH@Z,0,
+110,0x4500,0x55004500,.text,func,t_staticlight,t_staticlight::t_staticlight(class t_staticlight const &),??0t_staticlight@@QAE@ABV0@@Z,0,
+111,0x458D0,0x550458D0,.text,func,t_staticlight,t_staticlight::t_staticlight(void),??0t_staticlight@@QAE@XZ,0,
+157,0x458E0,0x550458E0,.text,func,t_staticlight,virtual t_staticlight::~t_staticlight(void),??1t_staticlight@@UAE@XZ,0,
+201,0x4D70,0x55004D70,.text,func,t_staticmesh,class t_staticmesh & t_staticmesh::operator=(class t_staticmesh const &),??4t_staticmesh@@QAEAAV0@ABV0@@Z,0,
+279,0x8E83C,0x5508E83C,.rdata,vftable,t_staticmesh,const t_staticmesh::`vftable',??_7t_staticmesh@@6B@,0,
+688,0x23090,0x55023090,.text,func,t_staticmesh,"int t_staticmesh::TraceSegment(float * const,float * const,float,struct t_trace *,short *,int,int *,int,int,int)",?TraceSegment@t_staticmesh@@QAEHQAM0MPAUt_trace@@PAFHPAHHHH@Z,0,
+476,0x24740,0x55024740,.text,func,t_staticmesh,"struct struct_list * t_staticmesh::GetPortalList(float * const,float * const)",?GetPortalList@t_staticmesh@@QAEPAUstruct_list@@QAM0@Z,0,
+483,0x23000,0x55023000,.text,func,t_staticmesh,"struct struct_list * t_staticmesh::GetRBList(float * const,float * const)",?GetRBList@t_staticmesh@@QAEPAUstruct_list@@QAM0@Z,0,
+499,0x24700,0x55024700,.text,func,t_staticmesh,"struct struct_list * t_staticmesh::GetTriagList(float * const,float * const)",?GetTriagList@t_staticmesh@@QAEPAUstruct_list@@QAM0@Z,0,
+112,0x4C30,0x55004C30,.text,func,t_staticmesh,t_staticmesh::t_staticmesh(class t_staticmesh const &),??0t_staticmesh@@QAE@ABV0@@Z,0,
+113,0x21D60,0x55021D60,.text,func,t_staticmesh,"t_staticmesh::t_staticmesh(int,unsigned char,unsigned char,char *)",??0t_staticmesh@@QAE@HEEPAD@Z,0,yes
+158,0x21FB0,0x55021FB0,.text,func,t_staticmesh,t_staticmesh::~t_staticmesh(void),??1t_staticmesh@@QAE@XZ,0,yes
+1103,0x24860,0x55024860,.text,func,t_staticmesh,virtual unsigned char * t_staticmesh::load(unsigned char *),?load@t_staticmesh@@UAEPAEPAE@Z,0,
+1399,0x24780,0x55024780,.text,func,t_staticmesh,virtual unsigned char * t_staticmesh::save(unsigned char *),?save@t_staticmesh@@UAEPAEPAE@Z,0,
+293,0x221B0,0x550221B0,.text,func,t_staticmesh,void t_staticmesh::AddStaticEntity(class t_staticentity *),?AddStaticEntity@t_staticmesh@@QAEXPAVt_staticentity@@@Z,0,yes
+304,0x22240,0x55022240,.text,func,t_staticmesh,void t_staticmesh::AllObjectsLoaded(void),?AllObjectsLoaded@t_staticmesh@@QAEXXZ,0,yes
+305,0x23F80,0x55023F80,.text,func,t_staticmesh,void t_staticmesh::AllocAndClearSmNet(void),?AllocAndClearSmNet@t_staticmesh@@QAEXXZ,0,
+364,0x5D080,0x5505D080,.text,func,t_staticmesh,void t_staticmesh::EventSmLoaded(int),?EventSmLoaded@t_staticmesh@@QAEXH@Z,6,
+365,0x5D080,0x5505D080,.text,func,t_staticmesh,void t_staticmesh::EventSmUnloaded(int),?EventSmUnloaded@t_staticmesh@@QAEXH@Z,6,
+372,0x22180,0x55022180,.text,func,t_staticmesh,void t_staticmesh::FinishCreation(void),?FinishCreation@t_staticmesh@@QAEXXZ,0,yes
+545,0x22E70,0x55022E70,.text,func,t_staticmesh,void t_staticmesh::LinkRBID(int),?LinkRBID@t_staticmesh@@QAEXH@Z,0,
+546,0x24090,0x55024090,.text,func,t_staticmesh,void t_staticmesh::LinkSPID(int),?LinkSPID@t_staticmesh@@QAEXH@Z,0,
+575,0x244E0,0x550244E0,.text,func,t_staticmesh,"void t_staticmesh::LocalToWindowAngle(float * const,float * const)",?LocalToWindowAngle@t_staticmesh@@QAEXQAM0@Z,0,yes
+576,0x24680,0x55024680,.text,func,t_staticmesh,"void t_staticmesh::LocalToWindowNormal(float * const,float * const)",?LocalToWindowNormal@t_staticmesh@@QAEXQAM0@Z,0,yes
+578,0x24520,0x55024520,.text,func,t_staticmesh,"void t_staticmesh::LocalToWindowOrigin(float * const,float * const)",?LocalToWindowOrigin@t_staticmesh@@QAEXQAM0@Z,0,yes
+577,0x245D0,0x550245D0,.text,func,t_staticmesh,"void t_staticmesh::LocalToWindowOrigin2D(float * const,float * const)",?LocalToWindowOrigin2D@t_staticmesh@@QAEXQAM0@Z,0,
+627,0x22390,0x55022390,.text,func,t_staticmesh,void t_staticmesh::NewFrame(void),?NewFrame@t_staticmesh@@QAEXXZ,0,
+651,0x22200,0x55022200,.text,func,t_staticmesh,void t_staticmesh::RemoveStaticEntity(class t_staticentity *),?RemoveStaticEntity@t_staticmesh@@QAEXPAVt_staticentity@@@Z,0,
+715,0x22F60,0x55022F60,.text,func,t_staticmesh,void t_staticmesh::UnlinkRBID(int),?UnlinkRBID@t_staticmesh@@QAEXH@Z,0,
+716,0x24230,0x55024230,.text,func,t_staticmesh,void t_staticmesh::UnlinkSPID(int),?UnlinkSPID@t_staticmesh@@QAEXH@Z,0,
+772,0x24460,0x55024460,.text,func,t_staticmesh,"void t_staticmesh::WindowToLocalNormal(float * const,float * const)",?WindowToLocalNormal@t_staticmesh@@QAEXQAM0@Z,0,
+774,0x242F0,0x550242F0,.text,func,t_staticmesh,"void t_staticmesh::WindowToLocalOrigin(float * const,float * const)",?WindowToLocalOrigin@t_staticmesh@@QAEXQAM0@Z,0,yes
+773,0x243B0,0x550243B0,.text,func,t_staticmesh,"void t_staticmesh::WindowToLocalOrigin2D(float * const,float * const)",?WindowToLocalOrigin2D@t_staticmesh@@QAEXQAM0@Z,0,
+1302,0x223F0,0x550223F0,.text,func,t_staticmesh,void t_staticmesh::pmExactLinkRBID(int),?pmExactLinkRBID@t_staticmesh@@QAEXH@Z,0,
+1317,0x22940,0x55022940,.text,func,t_staticmesh,void t_staticmesh::pmLinkRBID(int),?pmLinkRBID@t_staticmesh@@QAEXH@Z,0,
+202,0x3D90,0x55003D90,.text,func,t_staticsound,class t_staticsound & t_staticsound::operator=(class t_staticsound const &),??4t_staticsound@@QAEAAV0@ABV0@@Z,0,
+280,0x8EB3C,0x5508EB3C,.rdata,vftable,t_staticsound,const t_staticsound::`vftable',??_7t_staticsound@@6B@,0,
+446,0x45AB0,0x55045AB0,.text,func,t_staticsound,static struct en_varinfo * t_staticsound::GetInitClassInfo(int &),?GetInitClassInfo@t_staticsound@@SAPAUen_varinfo@@AAH@Z,0,
+114,0x3CA0,0x55003CA0,.text,func,t_staticsound,t_staticsound::t_staticsound(class t_staticsound const &),??0t_staticsound@@QAE@ABV0@@Z,0,
+115,0x45900,0x55045900,.text,func,t_staticsound,t_staticsound::t_staticsound(void),??0t_staticsound@@QAE@XZ,0,
+159,0x45930,0x55045930,.text,func,t_staticsound,virtual t_staticsound::~t_staticsound(void),??1t_staticsound@@UAE@XZ,0,
+558,0x459A0,0x550459A0,.text,func,t_staticsound,virtual void t_staticsound::LinkToQueue(void),?LinkToQueue@t_staticsound@@UAEXXZ,1,
+644,0x45A00,0x55045A00,.text,func,t_staticsound,"virtual void t_staticsound::RcvMsg(int,void *,void *)",?RcvMsg@t_staticsound@@UAEXHPAX0@Z,0,
+713,0x459D0,0x550459D0,.text,func,t_staticsound,virtual void t_staticsound::UnlinkFromQueue(void),?UnlinkFromQueue@t_staticsound@@UAEXXZ,1,
+1361,0x45AC0,0x55045AC0,.text,func,t_staticsound,"virtual void t_staticsound::read(int,unsigned char *)",?read@t_staticsound@@UAEXHPAE@Z,0,
+203,0x2980,0x55002980,.text,func,t_stencil,class t_stencil & t_stencil::operator=(class t_stencil const &),??4t_stencil@@QAEAAV0@ABV0@@Z,1,
+281,0x8E784,0x5508E784,.rdata,vftable,t_stencil,const t_stencil::`vftable',??_7t_stencil@@6B@,0,
+116,0x2910,0x55002910,.text,func,t_stencil,t_stencil::t_stencil(class t_stencil const &),??0t_stencil@@QAE@ABV0@@Z,0,
+117,0x45D60,0x55045D60,.text,func,t_stencil,t_stencil::t_stencil(void),??0t_stencil@@QAE@XZ,0,
+160,0x45D80,0x55045D80,.text,func,t_stencil,virtual t_stencil::~t_stencil(void),??1t_stencil@@UAE@XZ,0,
+328,0x45DF0,0x55045DF0,.text,func,t_stencil,virtual void t_stencil::Create(int),?Create@t_stencil@@UAEXH@Z,0,
+1048,0x45DB0,0x55045DB0,.text,func,t_stencil,"virtual void t_stencil::init(int,unsigned char *)",?init@t_stencil@@UAEXHPAE@Z,0,
+204,0x2F800,0x5502F800,.text,func,t_verletmesh,class t_verletmesh & t_verletmesh::operator=(class t_verletmesh const &),??4t_verletmesh@@QAEAAV0@ABV0@@Z,0,
+292,0x2F8F0,0x5502F8F0,.text,func,t_verletmesh,"int t_verletmesh::AddParticle(float,float * const,unsigned char)",?AddParticle@t_verletmesh@@QAEHMQAME@Z,0,
+676,0x2F880,0x5502F880,.text,func,t_verletmesh,"int t_verletmesh::SetParticle(int,float,float * const,unsigned char)",?SetParticle@t_verletmesh@@QAEHHMQAME@Z,0,yes
+118,0x2F820,0x5502F820,.text,func,t_verletmesh,"t_verletmesh::t_verletmesh(int,float)",??0t_verletmesh@@QAE@HM@Z,0,yes
+161,0x5D980,0x5505D980,.text,func,t_verletmesh,t_verletmesh::~t_verletmesh(void),??1t_verletmesh@@QAE@XZ,18,yes
+1104,0x2FED0,0x5502FED0,.text,func,t_verletmesh,unsigned char * t_verletmesh::load(unsigned char *),?load@t_verletmesh@@QAEPAEPAE@Z,0,yes
+1400,0x2FE60,0x5502FE60,.text,func,t_verletmesh,unsigned char * t_verletmesh::save(unsigned char *),?save@t_verletmesh@@QAEPAEPAE@Z,0,yes
+286,0x2F9A0,0x5502F9A0,.text,func,t_verletmesh,"void t_verletmesh::AddDistConstrain(int,int,float)",?AddDistConstrain@t_verletmesh@@QAEXHHM@Z,0,yes
+628,0x2FA20,0x5502FA20,.text,func,t_verletmesh,void t_verletmesh::NewFrame(float),?NewFrame@t_verletmesh@@QAEXM@Z,0,yes
+677,0x2F860,0x5502F860,.text,func,t_verletmesh,void t_verletmesh::SetParticleCount(int),?SetParticleCount@t_verletmesh@@QAEXH@Z,0,yes
+224,0x2660,0x55002660,.text,func,t_walkbody,class t_walkbody & t_walkbody::operator=(class t_walkbody const &),??4t_walkbody@@QAEAAV0@ABV0@@Z,0,
+282,0x8EBE0,0x5508EBE0,.rdata,vftable,t_walkbody,const t_walkbody::`vftable',??_7t_walkbody@@6B@,0,
+447,0x633D0,0x550633D0,.text,func,t_walkbody,static struct en_varinfo * t_walkbody::GetInitClassInfo(int &),?GetInitClassInfo@t_walkbody@@SAPAUen_varinfo@@AAH@Z,0,
+119,0x24F0,0x550024F0,.text,func,t_walkbody,t_walkbody::t_walkbody(class t_walkbody const &),??0t_walkbody@@QAE@ABV0@@Z,0,
+120,0x62BB0,0x55062BB0,.text,func,t_walkbody,t_walkbody::t_walkbody(int),??0t_walkbody@@QAE@H@Z,0,
+465,0x62CE0,0x55062CE0,.text,func,t_walkbody,virtual struct t_nvtitem * t_walkbody::GetNetClassInfo(void),?GetNetClassInfo@t_walkbody@@UAEPAUt_nvtitem@@XZ,0,
+162,0x62C80,0x55062C80,.text,func,t_walkbody,virtual t_walkbody::~t_walkbody(void),??1t_walkbody@@UAE@XZ,0,
+1105,0x63590,0x55063590,.text,func,t_walkbody,virtual unsigned char * t_walkbody::load(unsigned char *),?load@t_walkbody@@UAEPAEPAE@Z,3,
+1401,0x63590,0x55063590,.text,func,t_walkbody,virtual unsigned char * t_walkbody::save(unsigned char *),?save@t_walkbody@@UAEPAEPAE@Z,3,
+385,0x63060,0x55063060,.text,func,t_walkbody,"virtual unsigned char t_walkbody::GetAnimParams(float * const,float * const,struct tMorphParams *,int,unsigned char *)",?GetAnimParams@t_walkbody@@UAEEQAM0PAUtMorphParams@@HPAE@Z,0,
+303,0x62CD0,0x55062CD0,.text,func,t_walkbody,virtual void t_walkbody::AdjustNewParams(void),?AdjustNewParams@t_walkbody@@UAEXXZ,0,
+335,0x64200,0x55064200,.text,func,t_walkbody,"virtual void t_walkbody::CreateRigidBody(int,float,float,float,float,float)",?CreateRigidBody@t_walkbody@@UAEXHMMMMM@Z,0,
+523,0x631A0,0x550631A0,.text,func,t_walkbody,"virtual void t_walkbody::GetViewParams(float * const,float * const)",?GetViewParams@t_walkbody@@UAEXQAM0@Z,0,
+559,0x59560,0x55059560,.text,func,t_walkbody,virtual void t_walkbody::LinkToQueue(void),?LinkToQueue@t_walkbody@@UAEXXZ,1,
+714,0x595B0,0x550595B0,.text,func,t_walkbody,virtual void t_walkbody::UnlinkFromQueue(void),?UnlinkFromQueue@t_walkbody@@UAEXXZ,1,
+732,0x62CF0,0x55062CF0,.text,func,t_walkbody,virtual void t_walkbody::UpdateNetTable(void),?UpdateNetTable@t_walkbody@@UAEXXZ,0,
+903,0x63010,0x55063010,.text,func,t_walkbody,virtual void t_walkbody::clAdjustEarParams(void),?clAdjustEarParams@t_walkbody@@UAEXXZ,0,
+922,0x635B0,0x550635B0,.text,func,t_walkbody,"virtual void t_walkbody::clRcvMsg(int,void *,void *)",?clRcvMsg@t_walkbody@@UAEXHPAX0@Z,0,
+956,0x62C90,0x55062C90,.text,func,t_walkbody,virtual void t_walkbody::fall(float),?fall@t_walkbody@@UAEXM@Z,0,
+967,0x60650,0x55060650,.text,func,t_walkbody,"virtual void t_walkbody::feedback(int,short,struct t_netpacket *)",?feedback@t_walkbody@@UAEXHFPAUt_netpacket@@@Z,3,
+1116,0x635A0,0x550635A0,.text,func,t_walkbody,virtual void t_walkbody::loadUpdate(void),?loadUpdate@t_walkbody@@UAEXXZ,0,
+1362,0x633E0,0x550633E0,.text,func,t_walkbody,"virtual void t_walkbody::read(int,unsigned char *)",?read@t_walkbody@@UAEXHPAE@Z,0,
+1375,0x62E70,0x55062E70,.text,func,t_walkbody,"virtual void t_walkbody::readmsg(unsigned char,struct t_netpacket *)",?readmsg@t_walkbody@@UAEXEPAUt_netpacket@@@Z,0,
+1574,0x63830,0x55063830,.text,func,t_walkbody,"virtual void t_walkbody::svRcvMsg(int,void *,void *)",?svRcvMsg@t_walkbody@@UAEXHPAX0@Z,0,
+1652,0x63550,0x55063550,.text,func,t_walkbody,virtual void t_walkbody::write(unsigned char *),?write@t_walkbody@@UAEXPAE@Z,0,
+1664,0x62D70,0x55062D70,.text,func,t_walkbody,virtual void t_walkbody::writemsg(unsigned char),?writemsg@t_walkbody@@UAEXE@Z,0,
+225,0x39F90,0x55039F90,.text,func,t_walksound,class t_walksound & t_walksound::operator=(class t_walksound const &),??4t_walksound@@QAEAAV0@ABV0@@Z,0,
+367,0x3A330,0x5503A330,.text,func,t_walksound,struct t_walkslot * t_walksound::FetchSlot(int),?FetchSlot@t_walksound@@QAEPAUt_walkslot@@H@Z,0,
+121,0x39FB0,0x55039FB0,.text,func,t_walksound,t_walksound::t_walksound(void),??0t_walksound@@QAE@XZ,0,yes
+163,0x39FE0,0x55039FE0,.text,func,t_walksound,t_walksound::~t_walksound(void),??1t_walksound@@QAE@XZ,0,yes
+1106,0x3A860,0x5503A860,.text,func,t_walksound,unsigned char * t_walksound::load(unsigned char *),?load@t_walksound@@QAEPAEPAE@Z,0,yes
+1402,0x3A7C0,0x5503A7C0,.text,func,t_walksound,unsigned char * t_walksound::save(unsigned char *),?save@t_walksound@@QAEPAEPAE@Z,0,yes
+294,0x3A2C0,0x5503A2C0,.text,func,t_walksound,"void t_walksound::AddStepSound(int,char *)",?AddStepSound@t_walksound@@QAEXHPAD@Z,0,
+312,0x3A3C0,0x5503A3C0,.text,func,t_walksound,void t_walksound::CacheSlot(struct t_walkslot *),?CacheSlot@t_walksound@@QAEXPAUt_walkslot@@@Z,0,
+319,0x3A370,0x5503A370,.text,func,t_walksound,void t_walksound::ClearCache(void),?ClearCache@t_walksound@@QAEXXZ,0,yes
+336,0x3A260,0x5503A260,.text,func,t_walksound,"void t_walksound::CreateSurface(int,int,float,float,float,int)",?CreateSurface@t_walksound@@QAEXHHMMMH@Z,0,
+337,0x3A080,0x5503A080,.text,func,t_walksound,"void t_walksound::CreateSurfaces(int,int)",?CreateSurfaces@t_walksound@@QAEXHH@Z,0,yes
+467,0x3A700,0x5503A700,.text,func,t_walksound,"void t_walksound::GetNextSound(char *,float &,float &)",?GetNextSound@t_walksound@@QAEXPADAAM1@Z,0,
+585,0x3A480,0x5503A480,.text,func,t_walksound,"void t_walksound::MakeStep(float * const,int,float)",?MakeStep@t_walksound@@QAEXQAMHM@Z,0,yes
+900,0x3A450,0x5503A450,.text,func,t_walksound,void t_walksound::check(void),?check@t_walksound@@QAEXXZ,0,
+1049,0x3A050,0x5503A050,.text,func,t_walksound,"void t_walksound::init(int,float,float)",?init@t_walksound@@QAEXHMM@Z,0,yes
+226,0x4B20,0x55004B20,.text,func,t_waypoint,class t_waypoint & t_waypoint::operator=(class t_waypoint const &),??4t_waypoint@@QAEAAV0@ABV0@@Z,0,
+283,0x8E61C,0x5508E61C,.rdata,vftable,t_waypoint,const t_waypoint::`vftable',??_7t_waypoint@@6B@,0,
+448,0x45F80,0x55045F80,.text,func,t_waypoint,static struct en_varinfo * t_waypoint::GetInitClassInfo(int &),?GetInitClassInfo@t_waypoint@@SAPAUen_varinfo@@AAH@Z,0,
+122,0x4AE0,0x55004AE0,.text,func,t_waypoint,t_waypoint::t_waypoint(class t_waypoint const &),??0t_waypoint@@QAE@ABV0@@Z,0,
+123,0x45F40,0x55045F40,.text,func,t_waypoint,t_waypoint::t_waypoint(void),??0t_waypoint@@QAE@XZ,0,
+164,0x45F50,0x55045F50,.text,func,t_waypoint,virtual t_waypoint::~t_waypoint(void),??1t_waypoint@@UAE@XZ,0,
+1363,0x45F90,0x55045F90,.text,func,t_waypoint,"virtual void t_waypoint::read(int,unsigned char *)",?read@t_waypoint@@UAEXHPAE@Z,0,
+1052,0x6BE50,0x5506BE50,.text,func,,CalcFFT,CalcFFT,0,
+800,0x68930,0x55068930,.text,func,,ClipSegmentByRect,ClipSegmentByRect,0,
+29,0x58B90,0x55058B90,.text,func,,EN_GetFreePID,EN_GetFreePID,0,
+1063,0x58DF0,0x55058DF0,.text,func,,EN_GetInitPID,EN_GetInitPID,0,
+405,0x58E30,0x55058E30,.text,func,,EN_HideEntity,EN_HideEntity,0,
+426,0x58EC0,0x55058EC0,.text,func,,EN_MuteSoundSystem,EN_MuteSoundSystem,0,
+401,0x58AA0,0x55058AA0,.text,func,,EN_RemoveFromScene,EN_RemoveFromScene,0,
+402,0x58E80,0x55058E80,.text,func,,EN_UnhideEntity,EN_UnhideEntity,0,
+1053,0x66E30,0x55066E30,.text,func,,GetCurTime,GetCurTime,0,
+702,0x54020,0x55054020,.text,func,,RES_CloseFile,RES_CloseFile,0,
+700,0x53FC0,0x55053FC0,.text,func,,RES_CreateFile,RES_CreateFile,0,
+708,0x54180,0x55054180,.text,func,,RES_DeleteResource,RES_DeleteResource,0,
+707,0x54100,0x55054100,.text,func,,RES_EnumResources,RES_EnumResources,0,
+706,0x540F0,0x550540F0,.text,func,,RES_FreeResource,RES_FreeResource,1,
+703,0x54030,0x55054030,.text,func,,RES_LoadResource,RES_LoadResource,0,
+704,0x54080,0x55054080,.text,func,,RES_LoadResourceBuf,RES_LoadResourceBuf,0,
+701,0x53FE0,0x55053FE0,.text,func,,RES_OpenFile,RES_OpenFile,0,
+705,0x540C0,0x550540C0,.text,func,,RES_SaveResource,RES_SaveResource,0,
+418,0x60B0,0x550060B0,.text,func,,cdGetCurTrack,cdGetCurTrack,0,
+415,0x6050,0x55006050,.text,func,,cdGetLength,cdGetLength,0,
+414,0x5FB0,0x55005FB0,.text,func,,cdGetPosition,cdGetPosition,0,
+416,0x5E40,0x55005E40,.text,func,,cdPlay,cdPlay,0,
+417,0x5F80,0x55005F80,.text,func,,cdStop,cdStop,0,
+807,0x65A00,0x55065A00,.text,func,,"char * ZSStrStr(char *,char *,int)",?ZSStrStr@@YAPADPAD0H@Z,0,
+808,0x65AB0,0x55065AB0,.text,func,,"char * ZSStrStrAnyCase(char *,char *,int)",?ZSStrStrAnyCase@@YAPADPAD0H@Z,0,
+910,0x43EC0,0x55043EC0,.text,func,,char * clGetString(unsigned long),?clGetString@@YAPADK@Z,0,
+1135,0x528B0,0x550528B0,.text,func,,char * mdlGetName(int),?mdlGetName@@YAPADH@Z,0,yes
+1501,0x43130,0x55043130,.text,func,,char * stGetGamePath(void),?stGetGamePath@@YAPADXZ,0,yes
+1554,0x43B60,0x55043B60,.text,func,,"char * strGetFileString(char *,char *)",?strGetFileString@@YAPADPAD0@Z,0,
+1562,0x43D50,0x55043D50,.text,func,,char * svGetString(unsigned long),?svGetString@@YAPADK@Z,0,yes
+1588,0xAD3FF0,0x55AD3FF0,.data,data,,char ** sv_str,?sv_str@@3PAPADA,0,
+935,0x43E6959,0x593E6959,.data,data,,char cur_rclient,?cur_rclient@@3DA,0,
+936,0x43E6958,0x593E6958,.data,data,,char cur_wclient,?cur_wclient@@3DA,0,yes
+1204,0x3EE30,0x5503EE30,.text,func,,char netReadChar(struct t_netpacket *),?netReadChar@@YADPAUt_netpacket@@@Z,0,
+1253,0x3E060,0x5503E060,.text,func,,"char nvtGetChar(unsigned char *,int)",?nvtGetChar@@YADPAEH@Z,2,
+1260,0x3E060,0x5503E060,.text,func,,"char nvtGetSByte(unsigned char *,int)",?nvtGetSByte@@YADPAEH@Z,2,
+13,0x3AB10,0x5503AB10,.text,func,,clDrawFrameEnd,clDrawFrameEnd,0,
+14,0x3AAE0,0x5503AAE0,.text,func,,clDrawFrameStart,clDrawFrameStart,0,
+35,0x64450,0x55064450,.text,func,,clGetEntitiesParticleInRoom,clGetEntitiesParticleInRoom,4,
+227,0x3C330,0x5503C330,.text,func,,clGetEntityHideInfo,clGetEntityHideInfo,0,
+33,0x3C310,0x5503C310,.text,func,,clGetEntityRID,clGetEntityRID,0,
+5,0x3BFB0,0x5503BFB0,.text,func,,clGetEntityViewParams,clGetEntityViewParams,0,
+15,0x3AA70,0x5503AA70,.text,func,,clGetFocus,clGetFocus,0,
+30,0x3BF30,0x5503BF30,.text,func,,clGetLightFlags,clGetLightFlags,0,
+22,0x3BF70,0x5503BF70,.text,func,,clGetLightInfo,clGetLightInfo,0,
+34,0x3BF20,0x5503BF20,.text,func,,clGetRoomEntities,clGetRoomEntities,0,
+228,0x3C370,0x5503C370,.text,func,,clIfEntityOpen,clIfEntityOpen,0,
+31,0x3BF50,0x5503BF50,.text,func,,clSetLightFlags,clSetLightFlags,0,
+360,0x57FB0,0x55057FB0,.text,func,,"class t_entity * EN_New(int,int)",?EN_New@@YAPAVt_entity@@HH@Z,0,yes
+924,0x43EA960,0x593EA960,.data,data,,class t_entity ** cl_ent,?cl_ent@@3PAPAVt_entity@@A,0,yes
+1586,0x43E6960,0x593E6960,.data,data,,class t_entity ** sv_ent,?sv_ent@@3PAPAVt_entity@@A,0,yes
+630,0x58EB10,0x5558EB10,.data,data,,class t_particle ** PaPtr,?PaPtr@@3PAPAVt_particle@@A,0,yes
+926,0x440DBBC,0x5940DBBC,.data,data,,class t_pidlist cl_pidlist,?cl_pidlist@@3Vt_pidlist@@A,0,yes
+1587,0x440DB88,0x5940DB88,.data,data,,class t_pidlist sv_pidlist,?sv_pidlist@@3Vt_pidlist@@A,0,yes
+641,0x912DE0,0x55912DE0,.data,data,,class t_rigidbody ** RbPtr,?RbPtr@@3PAPAVt_rigidbody@@A,0,yes
+361,0x57DD0,0x55057DD0,.text,func,,class t_staticentity * EN_NewStatic(int),?EN_NewStatic@@YAPAVt_staticentity@@H@Z,0,yes
+497,0x58840,0x55058840,.text,func,,class t_staticentity * GetStaticEntPtr(int),?GetStaticEntPtr@@YAPAVt_staticentity@@H@Z,0,yes
+682,0x59ED20,0x5559ED20,.data,data,,class t_staticmesh ** SmPtr,?SmPtr@@3PAPAVt_staticmesh@@A,0,yes
+650,0x49340,0x55049340,.text,func,,conParseCmd,conParseCmd,0,
+2,0x440C0,0x550440C0,.text,func,,directClose,directClose,0,
+71,0x44150,0x55044150,.text,func,,directCloseOnFly,directCloseOnFly,0,
+1,0x43FD0,0x55043FD0,.text,func,,directInit,directInit,0,
+70,0x440D0,0x550440D0,.text,func,,directInitOnFly,directInitOnFly,0,
+403,0x66E60,0x55066E60,.text,func,,double GetCurTimeRaw(void),?GetCurTimeRaw@@YANXZ,0,yes
+787,0x65D40,0x55065D40,.text,func,,"double ZSGetParamDbl(char *,unsigned int,char)",?ZSGetParamDbl@@YANPADID@Z,0,yes
+1466,0x9080,0x55009080,.text,func,,double sndGetLength(char *),?sndGetLength@@YANPAD@Z,0,yes
+1465,0x9060,0x55009060,.text,func,,double sndGetLength(unsigned long),?sndGetLength@@YANK@Z,0,
+244,0x5D980,0x5505D980,.text,func,,ebsClose,ebsClose,18,
+243,0x56E70,0x55056E70,.text,func,,ebsInit,ebsInit,0,
+925,0x9446B0,0x559446B0,.data,data,,float (*)[3073][3] cl_origin,?cl_origin@@3PAY1MAB@2MA,0,
+686,0xB18C8,0x550B18C8,.data,data,,float (*)[3] StdNormal,?StdNormal@@3PAY02MA,0,
+844,0x3C9C858,0x58C9C858,.data,data,,float (*)[3] ai_SearchVParam,?ai_SearchVParam@@3PAY02MA,0,yes
+768,0x59ED10,0x5559ED10,.data,data,,float * WindowMax,?WindowMax@@3PAMA,0,
+769,0xC9F48,0x550C9F48,.data,data,,float * WindowMin,?WindowMin@@3PAMA,0,
+770,0xC9F54,0x550C9F54,.data,data,,float * WindowOrigin,?WindowOrigin@@3PAMA,0,yes
+777,0xAD050,0x550AD050,.data,data,,float * WorldG,?WorldG@@3PAMA,0,yes
+845,0xB19848,0x55B19848,.data,data,,float * ai_search_g,?ai_search_g@@3PAMA,0,yes
+846,0xADB048,0x55ADB048,.data,data,,float * ai_search_h,?ai_search_h@@3PAMA,0,
+318,0x69A20,0x55069A20,.text,func,,float ClampAngle(float),?ClampAngle@@YAMM@Z,0,yes
+349,0x6A7F0,0x5506A7F0,.text,func,,"float DotProduct(class t_bigvector &,class t_bigvector &)",?DotProduct@@YAMAAVt_bigvector@@0@Z,0,
+347,0x67390,0x55067390,.text,func,,"float DotProduct2D(float * const,float * const)",?DotProduct2D@@YAMQAM0@Z,0,
+348,0x677C0,0x550677C0,.text,func,,"float DotProduct2DI(int,float * const,float * const)",?DotProduct2DI@@YAMHQAM0@Z,0,
+350,0x440DA00,0x5940DA00,.data,data,,float DrawFrameTime,?DrawFrameTime@@3MA,0,yes
+378,0x68510,0x55068510,.text,func,,"float GetAngleFromCosSin(float,float)",?GetAngleFromCosSin@@YAMMM@Z,0,yes
+406,0x699E0,0x550699E0,.text,func,,"float GetDistance(float * const,float * const)",?GetDistance@@YAMQAM0@Z,0,
+471,0x696A0,0x550696A0,.text,func,,"float GetPointToLineDistance(float * const,float * const,float * const)",?GetPointToLineDistance@@YAMQAM00@Z,0,
+473,0x697C0,0x550697C0,.text,func,,"float GetPointToSegmentDistance(float * const,float * const,float * const)",?GetPointToSegmentDistance@@YAMQAM00@Z,0,yes
+472,0x69900,0x55069900,.text,func,,"float GetPointToSegmentDistance2D(float * const,float * const,float * const)",?GetPointToSegmentDistance2D@@YAMQAM00@Z,0,
+474,0x6B8F0,0x5506B8F0,.text,func,,"float GetPointToTriagDistance(float * const,float (* const)[3],float * const)",?GetPointToTriagDistance@@YAMQAMQAY02M0@Z,0,yes
+487,0x69A80,0x55069A80,.text,func,,"float GetRayToRayDistance(float * const,float * const,float * const,float * const)",?GetRayToRayDistance@@YAMQAM000@Z,0,
+488,0x69DA0,0x55069DA0,.text,func,,"float GetRayToSegmentDistance(float * const,float * const,float * const,float * const)",?GetRayToSegmentDistance@@YAMQAM000@Z,0,
+590,0x6B580,0x5506B580,.text,func,,"float MatrixDet(class t_bigmatrix &,int)",?MatrixDet@@YAMAAVt_bigmatrix@@H@Z,0,
+637,0x682C0,0x550682C0,.text,func,,"float QuatLinearSpeed(float * const,float * const,float,float * const)",?QuatLinearSpeed@@YAMQAM0M0@Z,0,yes
+718,0x68EF0,0x55068EF0,.text,func,,float UnwindVector2D(float * const),?UnwindVector2D@@YAMQAM@Z,0,
+751,0x6A840,0x5506A840,.text,func,,float VectorLength(class t_bigvector &),?VectorLength@@YAMAAVt_bigvector@@@Z,0,
+749,0x673B0,0x550673B0,.text,func,,float VectorLength2D(float * const),?VectorLength2D@@YAMQAM@Z,0,
+750,0x67820,0x55067820,.text,func,,"float VectorLength2DI(int,float * const)",?VectorLength2DI@@YAMHQAM@Z,0,
+754,0x6A860,0x5506A860,.text,func,,float VectorNormalize(class t_bigvector &),?VectorNormalize@@YAMAAVt_bigvector@@@Z,0,
+755,0x67060,0x55067060,.text,func,,float VectorNormalize(float * const),?VectorNormalize@@YAMQAM@Z,0,yes
+752,0x673D0,0x550673D0,.text,func,,float VectorNormalize2D(float * const),?VectorNormalize2D@@YAMQAM@Z,0,
+753,0x67890,0x55067890,.text,func,,"float VectorNormalize2DI(int,float * const)",?VectorNormalize2DI@@YAMHQAM@Z,0,
+771,0xAD04C,0x550AD04C,.data,data,,float WindowSize,?WindowSize@@3MA,0,
+775,0x43EB08,0x5543EB08,.data,data,,float WldCellH,?WldCellH@@3MA,0,yes
+776,0xAD05C,0x550AD05C,.data,data,,float WldCellSize,?WldCellSize@@3MA,0,
+831,0x46B30,0x55046B30,.text,func,,"float aiPathGetLength(struct t_wpath *,float * const)",?aiPathGetLength@@YAMPAUt_wpath@@QAM@Z,0,
+854,0x5AB0,0x55005AB0,.text,func,,float ambientGetVolume(void),?ambientGetVolume@@YAMXZ,0,
+870,0x65560,0x55065560,.text,func,,float bpReadAngle(struct t_bitptr *),?bpReadAngle@@YAMPAUt_bitptr@@@Z,0,
+937,0xA4F89C,0x55A4F89C,.data,data,,float dFrameTime,?dFrameTime@@3MA,0,yes
+968,0x66EC0,0x55066EC0,.text,func,,float frand(void),?frand@@YAMXZ,0,yes
+1076,0x505C0,0x550505C0,.text,func,,"float kmGetKeyState(int,int)",?kmGetKeyState@@YAMHH@Z,0,yes
+1077,0x50640,0x55050640,.text,func,,"float kmGetKeyStateNZ(int,int)",?kmGetKeyStateNZ@@YAMHH@Z,0,
+1079,0x51220,0x55051220,.text,func,,float kmGetSensivity(int),?kmGetSensivity@@YAMH@Z,0,
+1128,0x643C0,0x550643C0,.text,func,,"float managerGetParamValueFloat(int,int)",?managerGetParamValueFloat@@YAMHH@Z,0,
+1141,0x52510,0x55052510,.text,func,,"float mdlGetTimeLen(int,int)",?mdlGetTimeLen@@YAMHH@Z,0,yes
+1142,0x529C0,0x550529C0,.text,func,,"float mdlGetVarFloat(int,int)",?mdlGetVarFloat@@YAMHH@Z,0,yes
+1193,0x3F720,0x5503F720,.text,func,,float netGetMaxByteRate(void),?netGetMaxByteRate@@YAMXZ,0,
+1195,0x3E640,0x5503E640,.text,func,,float netGetRcvSpeed(short),?netGetRcvSpeed@@YAMF@Z,0,
+1198,0x3EE60,0x5503EE60,.text,func,,float netReadAngle(struct t_netpacket *),?netReadAngle@@YAMPAUt_netpacket@@@Z,0,yes
+1205,0x3EFB0,0x5503EFB0,.text,func,,"float netReadCord(struct t_netpacket *,int)",?netReadCord@@YAMPAUt_netpacket@@H@Z,0,
+1206,0x3EF50,0x5503EF50,.text,func,,float netReadFloat(struct t_netpacket *),?netReadFloat@@YAMPAUt_netpacket@@@Z,0,yes
+1250,0x3E430,0x5503E430,.text,func,,"float nvtGetAngle(unsigned char *,int)",?nvtGetAngle@@YAMPAEH@Z,0,yes
+1254,0x3DEE0,0x5503DEE0,.text,func,,"float nvtGetCord(unsigned char *,int,int)",?nvtGetCord@@YAMPAEHH@Z,0,
+1255,0x3DB90,0x5503DB90,.text,func,,"float nvtGetFloat(unsigned char *,int)",?nvtGetFloat@@YAMPAEH@Z,0,
+1411,0x54FA0,0x55054FA0,.text,func,,float sidGetMass(int),?sidGetMass@@YAMH@Z,0,yes
+1416,0x54750,0x55054750,.text,func,,"float sidGetParamValue(int,int)",?sidGetParamValue@@YAMHH@Z,0,
+1417,0x55090,0x55055090,.text,func,,"float sidGetParamValueByName(int,char *)",?sidGetParamValueByName@@YAMHPAD@Z,0,yes
+1418,0x55130,0x55055130,.text,func,,"float sidGetParamValueByNameLo(int,char *)",?sidGetParamValueByNameLo@@YAMHPAD@Z,0,yes
+1471,0xB6D0,0x5500B6D0,.text,func,,float sndGetSystemVolume(void),?sndGetSystemVolume@@YAMXZ,0,yes
+1479,0xAEB0,0x5500AEB0,.text,func,,float sndNormalizeDirection(float * const),?sndNormalizeDirection@@YAMQAM@Z,0,yes
+1504,0x4EBD0,0x5504EBD0,.text,func,,float stGetRemainMass(short),?stGetRemainMass@@YAMF@Z,0,yes
+1612,0x380E0,0x550380E0,.text,func,,float wldGetUnderwaterDepth(float * const),?wldGetUnderwaterDepth@@YAMQAM@Z,0,yes
+1069,0x4AC80,0x5504AC80,.text,func,,gamemanModelGetParamName,gamemanModelGetParamName,0,
+610,0x4C550,0x5504C550,.text,func,,gfBuild,gfBuild,0,
+623,0x4B860,0x5504B860,.text,func,,gfCacheFile,gfCacheFile,0,
+603,0x4BF10,0x5504BF10,.text,func,,gfClose,gfClose,0,
+602,0x4BE00,0x5504BE00,.text,func,,gfCreate,gfCreate,0,
+619,0x4DB50,0x5504DB50,.text,func,,gfDeleteFile,gfDeleteFile,0,
+622,0x4B6D0,0x5504B6D0,.text,func,,gfFetch,gfFetch,0,
+1071,0x4D2C0,0x5504D2C0,.text,func,,gfFillFileListGrp,gfFillFileListGrp,0,
+614,0x5D980,0x5505D980,.text,func,,gfFindClose,gfFindClose,18,
+612,0x4CBA0,0x5504CBA0,.text,func,,gfFindFirst,gfFindFirst,0,
+613,0x4CC50,0x5504CC50,.text,func,,gfFindNext,gfFindNext,0,
+604,0x4C1E0,0x5504C1E0,.text,func,,gfFlush,gfFlush,0,
+615,0x4C180,0x5504C180,.text,func,,gfGetLastWriteTime,gfGetLastWriteTime,0,
+620,0x4C1B0,0x5504C1B0,.text,func,,gfGetLastWriteTimeEx,gfGetLastWriteTimeEx,0,
+618,0x4D8C0,0x5504D8C0,.text,func,,gfInsertFileVoid,gfInsertFileVoid,0,
+1070,0x4C2D0,0x5504C2D0,.text,func,,gfLoadMajor,gfLoadMajor,0,
+601,0x4BC70,0x5504BC70,.text,func,,gfOpen,gfOpen,0,
+608,0x4C110,0x5504C110,.text,func,,gfRead,gfRead,0,
+617,0x4D270,0x5504D270,.text,func,,gfReadCompleted,gfReadCompleted,0,
+609,0x4C1F0,0x5504C1F0,.text,func,,gfReadLN,gfReadLN,0,
+616,0x4D190,0x5504D190,.text,func,,gfReadStart,gfReadStart,0,
+605,0x4BF90,0x5504BF90,.text,func,,gfSeek,gfSeek,0,
+611,0x4C000,0x5504C000,.text,func,,gfSize,gfSize,0,
+621,0x4C010,0x5504C010,.text,func,,gfSizeEx,gfSizeEx,0,
+600,0x4AD30,0x5504AD30,.text,func,,gfStart,gfStart,0,
+606,0x4BFF0,0x5504BFF0,.text,func,,gfTell,gfTell,0,
+624,0x4BB20,0x5504BB20,.text,func,,gfUncacheAllFiles,gfUncacheAllFiles,0,
+607,0x4C040,0x5504C040,.text,func,,gfWrite,gfWrite,0,
+687,0xB1958,0x550B1958,.data,data,,int * StdNormalAxis,?StdNormalAxis@@3PAHA,0,
+842,0xADB00C,0x55ADB00C,.data,data,,int * ai_SearchParam,?ai_SearchParam@@3PAHA,0,yes
+323,0x68570,0x55068570,.text,func,,"int ClipSegmentByLine(float * const,float * const,float * const,float * const)",?ClipSegmentByLine@@YAHQAM000@Z,0,
+341,0x49B60,0x55049B60,.text,func,,int DebugKeyPressed(int),?DebugKeyPressed@@YAHH@Z,0,
+352,0x58F20,0x55058F20,.text,func,,int EN_AllocPlayer(int),?EN_AllocPlayer@@YAHH@Z,0,
+353,0x58EE0,0x55058EE0,.text,func,,"int EN_AllocPlayer(int,int)",?EN_AllocPlayer@@YAHHH@Z,0,
+358,0x58D20,0x55058D20,.text,func,,int EN_GetPidByInitPid(int),?EN_GetPidByInitPid@@YAHH@Z,0,
+359,0x58D80,0x55058D80,.text,func,,"int EN_GetPidByInitPid(int,int)",?EN_GetPidByInitPid@@YAHHH@Z,0,yes
+449,0x30A50,0x55030A50,.text,func,,int GetLRIDfromRID(int),?GetLRIDfromRID@@YAHH@Z,0,
+450,0x30A20,0x55030A20,.text,func,,int GetLTIDfromTID(int),?GetLTIDfromTID@@YAHH@Z,0,
+469,0x68C40,0x55068C40,.text,func,,"int GetPlaneSegmentIntersection(float * const,float,float * const,float * const,float * const)",?GetPlaneSegmentIntersection@@YAHQAMM000@Z,0,
+482,0x309E0,0x550309E0,.text,func,,int GetRBIDfromTID(int),?GetRBIDfromTID@@YAHH@Z,0,yes
+486,0x6B7D0,0x5506B7D0,.text,func,,"int GetRayPlaneIntersection(float * const,float * const,float (* const)[3],float * const,float * const,float *)",?GetRayPlaneIntersection@@YAHQAM0QAY02M00PAM@Z,0,
+489,0x6BA30,0x5506BA30,.text,func,,"int GetRayTriagIntersection(float * const,float * const,float (* const)[3],float * const,float * const,float *)",?GetRayTriagIntersection@@YAHQAM0QAY02M00PAM@Z,0,yes
+490,0x30A60,0x55030A60,.text,func,,int GetSMIDfromRID(int),?GetSMIDfromRID@@YAHH@Z,0,
+491,0x30A00,0x55030A00,.text,func,,int GetSMIDfromTID(int),?GetSMIDfromTID@@YAHH@Z,0,yes
+524,0x50410,0x55050410,.text,func,,int GetVirtualKeyState(int),?GetVirtualKeyState@@YAHH@Z,0,
+526,0x68BE0,0x55068BE0,.text,func,,"int IfPointInsideBox(float * const,float * const,float * const)",?IfPointInsideBox@@YAHQAM00@Z,0,yes
+527,0x6A100,0x5506A100,.text,func,,"int IfPointIsInsideTriag(float * const,float (* const)[3],float * const)",?IfPointIsInsideTriag@@YAHQAMQAY02M0@Z,0,
+528,0x6A190,0x5506A190,.text,func,,"int IfPointIsInsideTriag(float * const,float (* const)[3],float * const,int)",?IfPointIsInsideTriag@@YAHQAMQAY02M0H@Z,0,
+532,0x657D0,0x550657D0,.text,func,,int IsDblDelim(char *),?IsDblDelim@@YAHPAD@Z,0,
+533,0x65810,0x55065810,.text,func,,int IsDelim(char),?IsDelim@@YAHD@Z,0,
+535,0x657B0,0x550657B0,.text,func,,int IsWhite(char),?IsWhite@@YAHD@Z,0,
+568,0x55800,0x55055800,.text,func,,int List_Count(struct struct_list *),?List_Count@@YAHPAUstruct_list@@@Z,0,yes
+581,0x6BBD0,0x5506BBD0,.text,func,,"int MakeLineFrom2DPoints(float * const,float * const,double *,double *,double *)",?MakeLineFrom2DPoints@@YAHQAM0PAN11@Z,0,
+582,0x6BB40,0x5506BB40,.text,func,,"int MakeLineFrom2DPointsNew(float * const,float * const,double *,double *,double *)",?MakeLineFrom2DPointsNew@@YAHQAM0PAN11@Z,0,
+583,0x6BCA0,0x5506BCA0,.text,func,,"int MakeLineFrom3DPoints(float * const,float * const,double *,double *,double *)",?MakeLineFrom3DPoints@@YAHQAM0PAN11@Z,0,
+584,0x30A40,0x55030A40,.text,func,,"int MakeRIDfromSMID(int,int)",?MakeRIDfromSMID@@YAHHH@Z,0,
+586,0x309A0,0x550309A0,.text,func,,int MakeTIDfromRBID(int),?MakeTIDfromRBID@@YAHH@Z,0,
+587,0x309B0,0x550309B0,.text,func,,"int MakeTIDfromRBID(int,int)",?MakeTIDfromRBID@@YAHHH@Z,0,yes
+588,0x309C0,0x550309C0,.text,func,,"int MakeTIDfromSMID(int,int)",?MakeTIDfromSMID@@YAHHH@Z,0,yes
+652,0x6BE20,0x5506BE20,.text,func,,"int ReverseBits(int,int)",?ReverseBits@@YAHHH@Z,0,
+683,0x6B1C0,0x5506B1C0,.text,func,,"int SolveEquation(class t_bigmatrix &,class t_bigvector &,class t_bigvector &)",?SolveEquation@@YAHAAVt_bigmatrix@@AAVt_bigvector@@1@Z,0,yes
+685,0x440D9C8,0x5940D9C8,.data,data,,int StaticMeshLoadingPriority,?StaticMeshLoadingPriority@@3HA,0,yes
+785,0x66500,0x55066500,.text,func,,"int ZSGetCParamStr(char *,int,char *,char)",?ZSGetCParamStr@@YAHPADH0D@Z,0,
+788,0x65C90,0x55065C90,.text,func,,"int ZSGetParamExist(char *,unsigned int,char)",?ZSGetParamExist@@YAHPADID@Z,0,
+789,0x65CE0,0x55065CE0,.text,func,,"int ZSGetParamInt(char *,unsigned int,char)",?ZSGetParamInt@@YAHPADID@Z,0,yes
+791,0x65BF0,0x55065BF0,.text,func,,"int ZSGetParamStr(char *,unsigned int,char *,char)",?ZSGetParamStr@@YAHPADI0D@Z,0,yes
+792,0x65E90,0x55065E90,.text,func,,"int ZSGetParamTopic(char *,char *,unsigned int *,unsigned int *,char)",?ZSGetParamTopic@@YAHPAD0PAI1D@Z,0,
+793,0x65B10,0x55065B10,.text,func,,int ZSIsStrDigit(char *),?ZSIsStrDigit@@YAHPAD@Z,0,
+798,0x66CD0,0x55066CD0,.text,func,,"int ZSMaskCompare(char *,char *)",?ZSMaskCompare@@YAHPAD0@Z,0,
+799,0x65A50,0x55065A50,.text,func,,"int ZSMemCmpAnyCase(char *,char *,int)",?ZSMemCmpAnyCase@@YAHPAD0H@Z,0,
+802,0x65DA0,0x55065DA0,.text,func,,"int ZSParamCmp(char *,unsigned int,char *,char)",?ZSParamCmp@@YAHPADI0D@Z,0,
+803,0x65E30,0x55065E30,.text,func,,"int ZSParamFind(char *,unsigned int,char *,char)",?ZSParamFind@@YAHPADI0D@Z,0,
+1339,0x56380,0x55056380,.text,func,,int __fastcall pwGetTypeBitSize(int),?pwGetTypeBitSize@@YIHH@Z,0,
+809,0x440DA78,0x5940DA78,.data,data,,int _false,?_false@@3HA,0,yes
+810,0xAD110,0x550AD110,.data,data,,int _true,?_true@@3HA,0,yes
+816,0x48C30,0x55048C30,.text,func,,int aiEditGetRecordCount(struct t_levnet *),?aiEditGetRecordCount@@YAHPAUt_levnet@@@Z,0,
+838,0xB77448,0x55B77448,.data,data,,int ai_SearchBestLevel,?ai_SearchBestLevel@@3HA,0,
+839,0xADB044,0x55ADB044,.data,data,,int ai_SearchBestNode,?ai_SearchBestNode@@3HA,0,yes
+840,0x3C9C8BC,0x58C9C8BC,.data,data,,int ai_SearchFlags,?ai_SearchFlags@@3HA,0,
+841,0x3C9C850,0x58C9C850,.data,data,,int ai_SearchMode,?ai_SearchMode@@3HA,0,yes
+843,0x3CB02C8,0x58CB02C8,.data,data,,int ai_SearchRadius,?ai_SearchRadius@@3HA,0,
+849,0x3C9C8B8,0x58C9C8B8,.data,data,,int ai_search_nstack,?ai_search_nstack@@3HA,0,
+852,0x5AC0,0x55005AC0,.text,func,,int ambientFetchGrpID(char *),?ambientFetchGrpID@@YAHPAD@Z,0,
+860,0x5D70,0x55005D70,.text,func,,int ambtypeGetIntKind(int),?ambtypeGetIntKind@@YAHH@Z,0,
+862,0x65480,0x55065480,.text,func,,"int bpCompare(struct t_bitptr *,struct t_bitptr *,int)",?bpCompare@@YAHPAUt_bitptr@@0H@Z,0,
+863,0x65450,0x55065450,.text,func,,"int bpCompare(struct t_bitptr *,void *,int)",?bpCompare@@YAHPAUt_bitptr@@PAXH@Z,0,
+865,0x651B0,0x550651B0,.text,func,,int bpGetByteLen(struct t_bitptr *),?bpGetByteLen@@YAHPAUt_bitptr@@@Z,0,yes
+867,0x65180,0x55065180,.text,func,,int bpGetLen(struct t_bitptr *),?bpGetLen@@YAHPAUt_bitptr@@@Z,0,
+866,0x65190,0x55065190,.text,func,,"int bpGetLen(struct t_bitptr *,struct t_bitptr *)",?bpGetLen@@YAHPAUt_bitptr@@0@Z,0,yes
+884,0x67040,0x55067040,.text,func,,"int cDec(int,int,int)",?cDec@@YAHHHH@Z,0,
+885,0x67020,0x55067020,.text,func,,"int cInc(int,int,int)",?cInc@@YAHHHH@Z,0,yes
+892,0xC900,0x5500C900,.text,func,,"int cdSegmentWithBox(float * const,float * const,float * const,float * const)",?cdSegmentWithBox@@YAHQAM000@Z,0,
+891,0x10CC0,0x55010CC0,.text,func,,"int cdSegmentWithBox(float * const,float * const,float * const,float * const,float * const)",?cdSegmentWithBox@@YAHQAM0000@Z,0,
+893,0x10700,0x55010700,.text,func,,"int cdSegmentWithBox(float * const,float * const,float,float * const,float * const,float * const,float &)",?cdSegmentWithBox@@YAHQAM0M000AAM@Z,0,
+894,0xC7A0,0x5500C7A0,.text,func,,"int cdSegmentWithRect(float * const,float * const,float * const,float * const)",?cdSegmentWithRect@@YAHQAM000@Z,0,
+896,0xFD40,0x5500FD40,.text,func,,"int cdTriagWithAABox(float * const,float * const,float (* const)[3])",?cdTriagWithAABox@@YAHQAM0QAY02M@Z,0,yes
+897,0xEF80,0x5500EF80,.text,func,,"int cdTriagWithBox(float (* const)[3],float * const,float * const,float * const,float * const)",?cdTriagWithBox@@YAHQAY02MQAM111@Z,0,
+898,0xC580,0x5500C580,.text,func,,"int cdTriagWithBoxEx(float * const,float * const,float (* const)[3],int,float *)",?cdTriagWithBoxEx@@YAHQAM0QAY02MHPAM@Z,0,
+907,0x3C190,0x5503C190,.text,func,,"int clGetEntityAnimParams(int,float * const,float * const,struct tMorphParams *,int,unsigned char *)",?clGetEntityAnimParams@@YAHHQAM0PAUtMorphParams@@HPAE@Z,0,yes
+908,0x3C0E0,0x5503C0E0,.text,func,,"int clGetEntityCachedAnimParams(int,float * const,float * const,struct tMorphParams *,int,unsigned char *)",?clGetEntityCachedAnimParams@@YAHHQAM0PAUtMorphParams@@HPAE@Z,0,yes
+909,0x3C0A0,0x5503C0A0,.text,func,,"int clGetEntityModelParams(int,float * const,float * const)",?clGetEntityModelParams@@YAHHQAM0@Z,0,yes
+911,0x3C5A0,0x5503C5A0,.text,func,,"int clInSoundFocus(float * const,float)",?clInSoundFocus@@YAHQAMM@Z,0,
+939,0x3C860,0x5503C860,.text,func,,"int demoReadInit(char *,char *)",?demoReadInit@@YAHPAD0@Z,0,
+940,0x3C7C0,0x5503C7C0,.text,func,,"int demoWriteInit(char *,char *)",?demoWriteInit@@YAHPAD0@Z,0,
+969,0x4A480,0x5504A480,.text,func,,int gamemanConParseCmd(char *),?gamemanConParseCmd@@YAHPAD@Z,0,
+1008,0x4DEA0,0x5504DEA0,.text,func,,int gfFileNameIsCorrect(char *),?gfFileNameIsCorrect@@YAHPAD@Z,0,
+1010,0x4CD20,0x5504CD20,.text,func,,int gfFindFirstFolder(struct t_findfirst *),?gfFindFirstFolder@@YAHPAUt_findfirst@@@Z,0,
+1011,0x4CE70,0x5504CE70,.text,func,,int gfFindNextFolder(struct t_findfirst *),?gfFindNextFolder@@YAHPAUt_findfirst@@@Z,0,
+1013,0x4D8D0,0x5504D8D0,.text,func,,int gfInsertFile(char *),?gfInsertFile@@YAHPAD@Z,0,
+1014,0x4DE10,0x5504DE10,.text,func,,int gfIsWaitingForCompletion(struct GFILE *),?gfIsWaitingForCompletion@@YAHPAUGFILE@@@Z,0,
+1037,0xA704D8,0x55A704D8,.data,data,,int idResFile,?idResFile@@3HA,0,yes
+1074,0x51470,0x55051470,.text,func,,"int kmGetHardkeyName(int,char *)",?kmGetHardkeyName@@YAHHPAD@Z,0,yes
+1078,0x50FA0,0x55050FA0,.text,func,,int kmGetLastKeyCode(void),?kmGetLastKeyCode@@YAHXZ,0,
+1080,0x518B0,0x550518B0,.text,func,,int kmMenuReadKey(void),?kmMenuReadKey@@YAHXZ,0,
+1119,0x51DB0,0x55051DB0,.text,func,,int lsmIsLoading(void),?lsmIsLoading@@YAHXZ,0,yes
+1120,0x51DC0,0x55051DC0,.text,func,,int lsmLoadFile(char *),?lsmLoadFile@@YAHPAD@Z,0,yes
+1121,0x523F0,0x550523F0,.text,func,,"int lsmReadPortion(struct GFILE *,unsigned long *,unsigned char *)",?lsmReadPortion@@YAHPAUGFILE@@PAKPAE@Z,0,
+1122,0x52180,0x55052180,.text,func,,int lsmSaveFile(char *),?lsmSaveFile@@YAHPAD@Z,0,yes
+1129,0x64370,0x55064370,.text,func,,"int managerGetParamValueInt(int,int)",?managerGetParamValueInt@@YAHHH@Z,0,yes
+1130,0x58FA0,0x55058FA0,.text,func,,int materialGetType(int),?materialGetType@@YAHH@Z,0,
+1136,0x52810,0x55052810,.text,func,,"int mdlGetPartBits(int,int)",?mdlGetPartBits@@YAHHH@Z,0,yes
+1139,0x52840,0x55052840,.text,func,,"int mdlGetSndID(int,int)",?mdlGetSndID@@YAHHH@Z,0,yes
+1143,0x52990,0x55052990,.text,func,,"int mdlGetVarInt(int,int)",?mdlGetVarInt@@YAHHH@Z,0,yes
+1144,0x52550,0x55052550,.text,func,,"int mdlIsExist(int,int)",?mdlIsExist@@YAHHH@Z,0,yes
+1154,0x64450,0x55064450,.text,func,,int memGetUsedSize(void),?memGetUsedSize@@YAHXZ,4,
+1155,0x64460,0x55064460,.text,func,,int memLeaksCount(void),?memLeaksCount@@YAHXZ,0,
+1167,0x53240,0x55053240,.text,func,,int msgGetObjColor(int),?msgGetObjColor@@YAHH@Z,0,
+1169,0x530F0,0x550530F0,.text,func,,int msgGetTextureID(char *),?msgGetTextureID@@YAHPAD@Z,0,yes
+1170,0x532A0,0x550532A0,.text,func,,"int msgGetTrackInfo(short,float,struct t_msgTrackInfo *)",?msgGetTrackInfo@@YAHFMPAUt_msgTrackInfo@@@Z,0,
+1177,0x52EA0,0x55052EA0,.text,func,,"int msgSendInside(int,int,void *,void *)",?msgSendInside@@YAHHHPAX0@Z,0,
+1180,0x3F4F0,0x5503F4F0,.text,func,,"int netAddressAdd(int,void *)",?netAddressAdd@@YAHHPAX@Z,0,
+1181,0x3F4B0,0x5503F4B0,.text,func,,"int netAddressCmp(int,void *,void *)",?netAddressCmp@@YAHHPAX0@Z,0,
+1191,0x3F750,0x5503F750,.text,func,,int netGetAddressByName(char *),?netGetAddressByName@@YAHPAD@Z,0,yes
+1192,0x3F6D0,0x5503F6D0,.text,func,,int netGetMIDbyAddress(int),?netGetMIDbyAddress@@YAHH@Z,0,yes
+1197,0x3F330,0x5503F330,.text,func,,int netPacketEOF(struct t_netpacket *),?netPacketEOF@@YAHPAUt_netpacket@@@Z,0,
+1218,0x3F670,0x5503F670,.text,func,,"int netReceive(unsigned short *,void *,int *)",?netReceive@@YAHPAGPAXPAH@Z,0,
+1217,0x3E910,0x5503E910,.text,func,,"int netReceive(unsigned short,struct t_netpacket *)",?netReceive@@YAHGPAUt_netpacket@@@Z,0,
+1220,0x3E890,0x5503E890,.text,func,,"int netSend(unsigned short,unsigned short,struct t_netpacket *,int)",?netSend@@YAHGGPAUt_netpacket@@H@Z,0,
+1244,0x40B368,0x5540B368,.data,data,,int npmBodySize,?npmBodySize@@3HA,0,yes
+1245,0x3DB00,0x5503DB00,.text,func,,int nvtChanged(unsigned char *),?nvtChanged@@YAHPAE@Z,0,yes
+1257,0x3D3F0,0x5503D3F0,.text,func,,"int nvtGetMark(unsigned char *,int)",?nvtGetMark@@YAHPAEH@Z,0,
+1263,0x3D9B0,0x5503D9B0,.text,func,,"int nvtGetVarFromPacket(unsigned char *,short,struct t_bitptr *,struct t_bitptr *,int)",?nvtGetVarFromPacket@@YAHPAEFPAUt_bitptr@@1H@Z,0,
+1266,0x3D490,0x5503D490,.text,func,,int nvtIsValid(unsigned char *),?nvtIsValid@@YAHPAE@Z,0,
+1268,0x3D520,0x5503D520,.text,func,,"int nvtMakePacket(unsigned char *,struct t_bitptr *)",?nvtMakePacket@@YAHPAEPAUt_bitptr@@@Z,0,yes
+1287,0x7290,0x55007290,.text,func,,"int oggDecode(char *,unsigned char *,int)",?oggDecode@@YAHPADPAEH@Z,0,yes
+1289,0x73A0,0x550073A0,.text,func,,"int oggDecodeEx(void *,unsigned long,unsigned char *,int)",?oggDecodeEx@@YAHPAXKPAEH@Z,0,
+1288,0x7360,0x55007360,.text,func,,"int oggDecodeEx(void *,unsigned long,unsigned long,unsigned char *,int)",?oggDecodeEx@@YAHPAXKKPAEH@Z,0,yes
+1332,0x3F9B0,0x5503F9B0,.text,func,,"int protoReceive(unsigned short *,void *,int *)",?protoReceive@@YAHPAGPAXPAH@Z,0,yes
+1333,0x3F8A0,0x5503F8A0,.text,func,,"int protoSend(unsigned short,void *,int)",?protoSend@@YAHGPAXH@Z,0,yes
+1334,0x3F910,0x5503F910,.text,func,,"int protoSend(void *,int)",?protoSend@@YAHPAXH@Z,0,yes
+1337,0x33EF0,0x55033EF0,.text,func,,"int pwGetMotionRID(float * const,float * const,int,int)",?pwGetMotionRID@@YAHQAM0HH@Z,0,
+1340,0x56D50,0x55056D50,.text,func,,"int pwIsTypeChildOf(int,int)",?pwIsTypeChildOf@@YAHHH@Z,0,yes
+1377,0x64490,0x55064490,.text,func,,"int resGetString(int,char *,char *)",?resGetString@@YAHHPAD0@Z,0,yes
+1378,0x64470,0x55064470,.text,func,,"int resGetStringID(int,int,int)",?resGetStringID@@YAHHHH@Z,0,
+1407,0x543A0,0x550543A0,.text,func,,int sidCreate(int),?sidCreate@@YAHH@Z,0,yes
+1409,0x547D0,0x550547D0,.text,func,,int sidGetClosestSID(int),?sidGetClosestSID@@YAHH@Z,0,yes
+1412,0x54E40,0x55054E40,.text,func,,int sidGetModelID(int),?sidGetModelID@@YAHH@Z,0,yes
+1413,0x55290,0x55055290,.text,func,,int sidGetOwnerPID(int),?sidGetOwnerPID@@YAHH@Z,0,yes
+1421,0x545C0,0x550545C0,.text,func,,int sidGetParamsCount(int),?sidGetParamsCount@@YAHH@Z,0,yes
+1423,0x54330,0x55054330,.text,func,,int sidGetUpgradeableParamsCount(int),?sidGetUpgradeableParamsCount@@YAHH@Z,0,yes
+1424,0x55000,0x55055000,.text,func,,"int sidIsParamExist(int,char *)",?sidIsParamExist@@YAHHPAD@Z,0,yes
+1438,0xBAF0,0x5500BAF0,.text,func,,"int sndCreateCluster(unsigned char,float,float,unsigned char,int)",?sndCreateCluster@@YAHEMMEH@Z,0,
+1454,0x8FA0,0x55008FA0,.text,func,,int sndGet(long),?sndGet@@YAHJ@Z,0,
+1455,0x8FF0,0x55008FF0,.text,func,,"int sndGet(unsigned long,long)",?sndGet@@YAHKJ@Z,0,yes
+1457,0xBD30,0x5500BD30,.text,func,,int sndGetClass(unsigned long),?sndGetClass@@YAHK@Z,0,
+1467,0xAAD0,0x5500AAD0,.text,func,,int sndGetOwner(unsigned long),?sndGetOwner@@YAHK@Z,0,
+1469,0x8A80,0x55008A80,.text,func,,int sndGetPriority(unsigned long),?sndGetPriority@@YAHK@Z,0,
+1470,0xAA90,0x5500AA90,.text,func,,int sndGetSense(unsigned long),?sndGetSense@@YAHK@Z,0,
+1473,0xAFF0,0x5500AFF0,.text,func,,int sndIsLayerMuted(unsigned char),?sndIsLayerMuted@@YAHE@Z,0,
+1474,0x89C0,0x550089C0,.text,func,,int sndIsMuted(struct sndTrack *),?sndIsMuted@@YAHPAUsndTrack@@@Z,0,yes
+1495,0x9040,0x55009040,.text,func,,int sndValid(unsigned long),?sndValid@@YAHK@Z,0,
+1499,0x58300,0x55058300,.text,func,,"int stCreateStaticEntity(int,unsigned char *)",?stCreateStaticEntity@@YAHHPAE@Z,0,yes
+1502,0x43570,0x55043570,.text,func,,int stGetLanguage(void),?stGetLanguage@@YAHXZ,0,yes
+1505,0x43580,0x55043580,.text,func,,int stIfReleaseVersion(void),?stIfReleaseVersion@@YAHXZ,0,
+1510,0x4EB90,0x5504EB90,.text,func,,int stInventoryFetch(short),?stInventoryFetch@@YAHF@Z,0,
+1511,0x4EB50,0x5504EB50,.text,func,,int stInventoryGetLockIndex(short),?stInventoryGetLockIndex@@YAHF@Z,0,
+1512,0x4EC40,0x5504EC40,.text,func,,int stInventoryGetLockMID(short),?stInventoryGetLockMID@@YAHF@Z,0,
+1517,0x440DA50,0x5940DA50,.data,data,,int stMode,?stMode@@3HA,0,yes
+1520,0x42EA0,0x55042EA0,.text,func,,int stStartGame(void),?stStartGame@@YAHXZ,0,yes
+1522,0x43970,0x55043970,.text,func,,int stTimingCallGetCount(int),?stTimingCallGetCount@@YAHH@Z,0,
+1525,0x43A60,0x55043A60,.text,func,,int stTimingGetPrintMode(void),?stTimingGetPrintMode@@YAHXZ,0,
+1561,0x40230,0x55040230,.text,func,,"int svGetFocus(unsigned short,int)",?svGetFocus@@YAHGH@Z,0,yes
+1593,0x30AB0,0x55030AB0,.text,func,,int wldGetFreePAID(void),?wldGetFreePAID@@YAHXZ,0,
+1594,0x30A70,0x55030A70,.text,func,,int wldGetFreeRBID(void),?wldGetFreeRBID@@YAHXZ,0,
+1596,0x302A0,0x550302A0,.text,func,,"int wldGetNeighbourSMID(int,int,int)",?wldGetNeighbourSMID@@YAHHHH@Z,0,yes
+1598,0x38210,0x55038210,.text,func,,int wldGetRBCount(void),?wldGetRBCount@@YAHXZ,0,
+1599,0x33C20,0x55033C20,.text,func,,int wldGetRIDFromPoint(float * const),?wldGetRIDFromPoint@@YAHQAM@Z,0,yes
+1601,0x32B10,0x55032B10,.text,func,,int wldGetSMIDbyPoint(float * const),?wldGetSMIDbyPoint@@YAHQAM@Z,0,yes
+1602,0x30490,0x55030490,.text,func,,int wldGetSMIDbyXSMID(int),?wldGetSMIDbyXSMID@@YAHH@Z,0,
+1606,0x38200,0x55038200,.text,func,,int wldGetSmImpostorMode(unsigned long),?wldGetSmImpostorMode@@YAHK@Z,0,
+1613,0x304C0,0x550304C0,.text,func,,int wldGetXSMIDbySMID(int),?wldGetXSMIDbySMID@@YAHH@Z,0,
+1615,0x35960,0x55035960,.text,func,,"int wldJointCreateBall(int,int,float * const,float,float)",?wldJointCreateBall@@YAHHHQAMMM@Z,0,yes
+1616,0x36550,0x55036550,.text,func,,"int wldJointCreateFixed(int,int,float * const)",?wldJointCreateFixed@@YAHHHQAM@Z,0,
+1617,0x34BC0,0x55034BC0,.text,func,,"int wldJointCreateHinge(int,int,float * const,float * const,float,float)",?wldJointCreateHinge@@YAHHHQAM0MM@Z,0,yes
+1623,0x30860,0x55030860,.text,func,,"int wldMakeTIDfromXSMID(int,int,int)",?wldMakeTIDfromXSMID@@YAHHHH@Z,0,
+1631,0x33350,0x55033350,.text,func,,int wldSelectGetTID(struct t_tsindex *),?wldSelectGetTID@@YAHPAUt_tsindex@@@Z,0,yes
+1639,0x334C0,0x550334C0,.text,func,,"int wldTraceSegment(float * const,float * const,float,struct t_trace *,short *,int,int *,int,int)",?wldTraceSegment@@YAHQAM0MPAUt_trace@@PAFHPAHHH@Z,0,yes
+1665,0x66D90,0x55066D90,.text,func,,"int xstrcmp(char *,char *)",?xstrcmp@@YAHPAD0@Z,0,yes
+47,0x51120,0x55051120,.text,func,,kmDisable,kmDisable,0,
+48,0x51150,0x55051150,.text,func,,kmEnable,kmEnable,0,
+508,0x511F0,0x550511F0,.text,func,,kmGetFlag,kmGetFlag,0,
+42,0x50EC0,0x55050EC0,.text,func,,kmGetHardKeys,kmGetHardKeys,0,
+38,0x50FB0,0x55050FB0,.text,func,,kmGetKeyList,kmGetKeyList,0,
+1030,0x513A0,0x550513A0,.text,func,,kmPatchGetJoystick,kmPatchGetJoystick,0,
+1029,0x51390,0x55051390,.text,func,,kmPatchGetMouse,kmPatchGetMouse,0,
+40,0x51050,0x55051050,.text,func,,kmReadFromIni,kmReadFromIni,0,
+41,0x51200,0x55051200,.text,func,,kmSetSensivity,kmSetSensivity,0,
+1022,0x50F10,0x55050F10,.text,func,,kmWndKeyDown,kmWndKeyDown,0,
+1023,0x5D980,0x5505D980,.text,func,,kmWndKeyUp,kmWndKeyUp,18,
+39,0x50FC0,0x55050FC0,.text,func,,kmWriteToIni,kmWriteToIni,0,
+357,0x58B30,0x55058B30,.text,func,,long EN_GetFreePIDCount(int),?EN_GetFreePIDCount@@YAJH@Z,0,
+942,0x7F90,0x55007F90,.text,func,,"long doCreateGlobalSound(float * const,char *,int,float * const,int,float,float,int,int,int)",?doCreateGlobalSound@@YAJQAMPADH0HMMHHH@Z,0,
+943,0x7F30,0x55007F30,.text,func,,"long doCreateGlobalSound(float * const,char *,int,int,float,float,int,int,int)",?doCreateGlobalSound@@YAJQAMPADHHMMHHH@Z,0,
+944,0x7E50,0x55007E50,.text,func,,"long doCreateLocalSound(float * const,char *,int,float * const,int,float,float,int,int,int)",?doCreateLocalSound@@YAJQAMPADH0HMMHHH@Z,0,
+945,0x7DF0,0x55007DF0,.text,func,,"long doCreateLocalSound(float * const,char *,int,int,float,float,int,int,int)",?doCreateLocalSound@@YAJQAMPADHHMMHHH@Z,0,yes
+948,0x7D40,0x55007D40,.text,func,,"long doCreateSoundObject(int,float * const,int,float * const,int,int,int)",?doCreateSoundObject@@YAJHQAMH0HHH@Z,0,
+949,0x7CD0,0x55007CD0,.text,func,,"long doCreateSoundObject(int,float * const,int,int,int,int)",?doCreateSoundObject@@YAJHQAMHHHH@Z,0,yes
+1081,0x440D9FC,0x5940D9FC,.data,data,,long lDrawFrame,?lDrawFrame@@3JA,0,
+1082,0xA4F898,0x55A4F898,.data,data,,long lFrameNumber,?lFrameNumber@@3JA,0,yes
+1153,0x64440,0x55064440,.text,func,,long memGetBlockLen(void *),?memGetBlockLen@@YAJPAX@Z,0,
+1179,0x43260,0x55043260,.text,func,,"long netAddMachine(unsigned short,int)",?netAddMachine@@YAJGH@Z,0,yes
+1208,0x3EF20,0x5503EF20,.text,func,,long netReadLong(struct t_netpacket *),?netReadLong@@YAJPAUt_netpacket@@@Z,0,yes
+1256,0x3DB70,0x5503DB70,.text,func,,"long nvtGetLong(unsigned char *,int)",?nvtGetLong@@YAJPAEH@Z,0,yes
+1336,0x56D10,0x55056D10,.text,func,,long pwGetBufferType(unsigned char *),?pwGetBufferType@@YAJPAE@Z,0,yes
+1459,0xAAF0,0x5500AAF0,.text,func,,long sndGetCount(void),?sndGetCount@@YAJXZ,0,
+1491,0x9150,0x55009150,.text,func,,long sndStatus(unsigned long),?sndStatus@@YAJK@Z,0,
+1068,0x642B0,0x550642B0,.text,func,,managerGetParamName,managerGetParamName,0,
+25,0x52E10,0x55052E10,.text,func,,msgAddHandler,msgAddHandler,0,
+26,0x52E30,0x55052E30,.text,func,,msgRemoveHandler,msgRemoveHandler,0,
+669,0x52E50,0x55052E50,.text,func,,msgSendOutside,msgSendOutside,0,
+667,0x52EF0,0x55052EF0,.text,func,,msgSvSend,msgSvSend,0,
+1031,0x3E5D0,0x5503E5D0,.text,func,,netGetSpeed,netGetSpeed,0,
+1027,0x3F870,0x5503F870,.text,func,,protoIsActiveWork,protoIsActiveWork,0,
+1026,0x3F7F0,0x5503F7F0,.text,func,,protoSetActive,protoSetActive,0,
+208,0x56820,0x55056820,.text,func,,pwDeleteInitBuffer,pwDeleteInitBuffer,0,
+214,0x56AA0,0x55056AA0,.text,func,,pwGetBufferFloat,pwGetBufferFloat,0,
+210,0x569E0,0x550569E0,.text,func,,pwGetBufferLong,pwGetBufferLong,0,
+221,0x56D30,0x55056D30,.text,func,,pwGetBufferSize,pwGetBufferSize,0,
+216,0x56B00,0x55056B00,.text,func,,pwGetBufferStr,pwGetBufferStr,0,
+218,0x56B80,0x55056B80,.text,func,,pwGetBufferVector,pwGetBufferVector,0,
+223,0x56C00,0x55056C00,.text,func,,pwGetBufferVoid,pwGetBufferVoid,0,
+212,0x56A40,0x55056A40,.text,func,,pwGetBufferWord,pwGetBufferWord,0,
+8,0x56F90,0x55056F90,.text,func,,pwGetClassList,pwGetClassList,0,
+9,0x57970,0x55057970,.text,func,,pwGetClassNameByID,pwGetClassNameByID,0,
+1065,0x56DF0,0x55056DF0,.text,func,,pwGetDrawAnimParams,pwGetDrawAnimParams,0,
+220,0x56D90,0x55056D90,.text,func,,pwGetDrawBufferType,pwGetDrawBufferType,0,
+1064,0x56DA0,0x55056DA0,.text,func,,pwGetDrawModel,pwGetDrawModel,0,
+11,0x56C30,0x55056C30,.text,func,,pwGetEntityPacketSize,pwGetEntityPacketSize,0,
+12,0x56C70,0x55056C70,.text,func,,pwGetEntityPacketVal,pwGetEntityPacketVal,0,
+10,0x579C0,0x550579C0,.text,func,,pwGetInitClassInfo,pwGetInitClassInfo,0,
+209,0x569A0,0x550569A0,.text,func,,pwGetRawSize,pwGetRawSize,0,
+205,0x56350,0x55056350,.text,func,,pwGetTypeSize,pwGetTypeSize,0,
+670,0x570D0,0x550570D0,.text,func,,pwGetVarDisplayStatus,pwGetVarDisplayStatus,0,
+663,0x57840,0x55057840,.text,func,,pwGetVarFlagsInfo,pwGetVarFlagsInfo,0,
+664,0x56FB0,0x55056FB0,.text,func,,pwGetVarInfo,pwGetVarInfo,0,
+222,0x56CF0,0x55056CF0,.text,func,,pwIsBufferValid,pwIsBufferValid,0,
+206,0x563A0,0x550563A0,.text,func,,pwNewInitBuffer,pwNewInitBuffer,0,
+207,0x566D0,0x550566D0,.text,func,,pwNewInitBufferEx,pwNewInitBufferEx,0,
+215,0x56AD0,0x55056AD0,.text,func,,pwSetBufferFloat,pwSetBufferFloat,0,
+211,0x56A10,0x55056A10,.text,func,,pwSetBufferLong,pwSetBufferLong,0,
+217,0x56B40,0x55056B40,.text,func,,pwSetBufferStr,pwSetBufferStr,0,
+219,0x56BC0,0x55056BC0,.text,func,,pwSetBufferVector,pwSetBufferVector,0,
+213,0x56A70,0x55056A70,.text,func,,pwSetBufferWord,pwSetBufferWord,0,
+236,0x53E60,0x55053E60,.text,func,,resCloseFile,resCloseFile,0,
+230,0x53680,0x55053680,.text,func,,resCreateFile,resCreateFile,0,
+237,0x53EE0,0x55053EE0,.text,func,,resDelete,resDelete,0,
+232,0x53960,0x55053960,.text,func,,resFindResource,resFindResource,0,
+242,0x53A20,0x55053A20,.text,func,,resGetItemByPos,resGetItemByPos,0,
+238,0x539F0,0x550539F0,.text,func,,resGetItemCount,resGetItemCount,0,
+241,0x53A80,0x55053A80,.text,func,,resGetItemLine,resGetItemLine,0,
+239,0x53AB0,0x55053AB0,.text,func,,resGetPosByID,resGetPosByID,0,
+247,0x644C0,0x550644C0,.text,func,,resGetStringEx,resGetStringEx,0,
+233,0x53B00,0x55053B00,.text,func,,resLoadResource,resLoadResource,0,
+231,0x53730,0x55053730,.text,func,,resOpenFile,resOpenFile,0,
+240,0x53B50,0x55053B50,.text,func,,resReadResource,resReadResource,0,
+245,0x538C0,0x550538C0,.text,func,,resRepackTo,resRepackTo,0,
+249,0x53C80,0x55053C80,.text,func,,resSetCurrentUser,resSetCurrentUser,0,
+246,0x53890,0x55053890,.text,func,,resSetPassword,resSetPassword,0,
+234,0x53BB0,0x55053BB0,.text,func,,resUpdateLinesAndHeader,resUpdateLinesAndHeader,0,
+235,0x53C90,0x55053C90,.text,func,,resUpdateResource,resUpdateResource,0,
+248,0x64910,0x55064910,.text,func,,resUpdateStringEx,resUpdateStringEx,0,
+1592,0x43EB00,0x5543EB00,.data,data,,short * wBitCnt,?wBitCnt@@3PAFA,0,
+874,0x65770,0x55065770,.text,func,,short bpReadShort(struct t_bitptr *),?bpReadShort@@YAFPAUt_bitptr@@@Z,0,yes
+1083,0x43E5454,0x593E5454,.data,data,,short last_global_pid,?last_global_pid@@3FA,0,
+1084,0x43E5450,0x593E5450,.data,data,,short last_local_pid,?last_local_pid@@3FA,0,
+1207,0x3F070,0x5503F070,.text,func,,short netReadLinkedLight(struct t_netpacket *),?netReadLinkedLight@@YAFPAUt_netpacket@@@Z,1,
+1211,0x3EEF0,0x5503EEF0,.text,func,,short netReadShort(struct t_netpacket *),?netReadShort@@YAFPAUt_netpacket@@@Z,0,yes
+1261,0x3E190,0x5503E190,.text,func,,"short nvtGetShort(unsigned char *,int)",?nvtGetShort@@YAFPAEH@Z,1,yes
+1419,0x54770,0x55054770,.text,func,,"short sidGetParamValueLo(int,int)",?sidGetParamValueLo@@YAFHH@Z,0,yes
+1060,0x54E80,0x55054E80,.text,func,,sidGetModel,sidGetModel,0,
+1061,0x54EE0,0x55054EE0,.text,func,,sidGetName,sidGetName,0,
+1062,0x54F40,0x55054F40,.text,func,,sidGetSmallModel,sidGetSmallModel,0,
+515,0x9510,0x55009510,.text,func,,sndAddSound,sndAddSound,0,
+518,0x9E70,0x55009E70,.text,func,,sndClearStream,sndClearStream,0,
+514,0x8490,0x55008490,.text,func,,sndClose,sndClose,0,
+501,0x8590,0x55008590,.text,func,,sndCreate,sndCreate,0,
+502,0x88A0,0x550088A0,.text,func,,sndDelete,sndDelete,0,
+517,0x9110,0x55009110,.text,func,,sndGetInfo,sndGetInfo,0,
+1054,0xB810,0x5500B810,.text,func,,sndGetPlayPos,sndGetPlayPos,0,
+513,0x80C0,0x550080C0,.text,func,,sndInit,sndInit,0,
+511,0xAF90,0x5500AF90,.text,func,,sndMuteLayer,sndMuteLayer,0,
+507,0x8B70,0x55008B70,.text,func,,sndPause,sndPause,0,
+503,0x8AA0,0x55008AA0,.text,func,,sndPlay,sndPlay,0,
+1034,0xB720,0x5500B720,.text,func,,sndSetCameraSoundParams,sndSetCameraSoundParams,0,
+516,0x9210,0x55009210,.text,func,,sndSetDefaultStream,sndSetDefaultStream,0,
+510,0x8A10,0x55008A10,.text,func,,sndSetLayer,sndSetLayer,0,
+506,0x8B30,0x55008B30,.text,func,,sndStop,sndStop,0,
+56,0xBFA0,0x5500BFA0,.text,func,,sndTestClose,sndTestClose,0,
+57,0xBFC0,0x5500BFC0,.text,func,,sndTestGetError,sndTestGetError,0,
+55,0xBEE0,0x5500BEE0,.text,func,,sndTestInit,sndTestInit,0,
+60,0xC0B0,0x5500C0B0,.text,func,,sndTestPause,sndTestPause,0,
+59,0xC090,0x5500C090,.text,func,,sndTestPlay,sndTestPlay,0,
+62,0xBFF0,0x5500BFF0,.text,func,,sndTestSetParams,sndTestSetParams,0,
+58,0xBFD0,0x5500BFD0,.text,func,,sndTestSetReverse,sndTestSetReverse,0,
+61,0xC0C0,0x5500C0C0,.text,func,,sndTestStop,sndTestStop,0,
+512,0xAFC0,0x5500AFC0,.text,func,,sndUnmuteLayer,sndUnmuteLayer,0,
+505,0xA4D0,0x5500A4D0,.text,func,,sndUpdate,sndUpdate,0,
+504,0x8C00,0x55008C00,.text,func,,sndVolume,sndVolume,0,
+24,0x42E50,0x55042E50,.text,func,,stClose,stClose,0,
+1051,0x435E0,0x550435E0,.text,func,,stDebugGetContactPoints,stDebugGetContactPoints,0,
+1050,0x435A0,0x550435A0,.text,func,,stDebugGetRBBox,stDebugGetRBBox,0,
+1067,0x43120,0x55043120,.text,func,,stFileSystemClose,stFileSystemClose,0,
+21,0x43000,0x55043000,.text,func,,stFileSystemInit,stFileSystemInit,0,
+23,0x42C70,0x55042C70,.text,func,,stInit,stInit,0,
+1003,0x4E260,0x5504E260,.text,func,,stInventoryAdd,stInventoryAdd,0,
+1000,0x4E8B0,0x5504E8B0,.text,func,,stInventoryGetCount,stInventoryGetCount,0,
+1002,0x4EA50,0x5504EA50,.text,func,,stInventoryGetItem,stInventoryGetItem,0,
+1001,0x4E8F0,0x5504E8F0,.text,func,,stInventoryGetMaxWeight,stInventoryGetMaxWeight,0,
+1006,0x4E980,0x5504E980,.text,func,,stInventoryItemCount,stInventoryItemCount,0,
+1005,0x4E3A0,0x5504E3A0,.text,func,,stInventoryMove,stInventoryMove,0,
+1004,0x4E300,0x5504E300,.text,func,,stInventoryRemove,stInventoryRemove,0,
+1021,0x43350,0x55043350,.text,func,,stSetPause,stSetPause,0,
+665,0x42EE0,0x55042EE0,.text,func,,stStartSession,stStartSession,0,
+953,0x56F00,0x55056F00,.text,func,,struct en_varinfo * ebsFetch(int),?ebsFetch@@YAPAUen_varinfo@@H@Z,0,
+1450,0x9010,0x55009010,.text,func,,struct sndTrack * sndFetch(unsigned long),?sndFetch@@YAPAUsndTrack@@K@Z,0,yes
+629,0x440D9D4,0x5940D9D4,.data,data,,struct struct_list * PaLst,?PaLst@@3PAUstruct_list@@A,0,
+640,0x440D9D0,0x5940D9D0,.data,data,,struct struct_list * RbLst,?RbLst@@3PAUstruct_list@@A,0,
+681,0x440D9CC,0x5940D9CC,.data,data,,struct struct_list * SmLst,?SmLst@@3PAUstruct_list@@A,0,yes
+562,0x55510,0x55055510,.text,func,,"struct struct_list * __fastcall List_Add(struct struct_list * &,int)",?List_Add@@YIPAUstruct_list@@AAPAU1@H@Z,0,yes
+563,0x55520,0x55055520,.text,func,,"struct struct_list * __fastcall List_Add(struct struct_list * &,void *)",?List_Add@@YIPAUstruct_list@@AAPAU1@PAX@Z,0,yes
+565,0x55670,0x55055670,.text,func,,"struct struct_list * __fastcall List_AddToEnd(struct struct_list * &,void *)",?List_AddToEnd@@YIPAUstruct_list@@AAPAU1@PAX@Z,0,yes
+566,0x555D0,0x550555D0,.text,func,,"struct struct_list * __fastcall List_AddToHead(struct struct_list * &,void *)",?List_AddToHead@@YIPAUstruct_list@@AAPAU1@PAX@Z,0,yes
+569,0x556A0,0x550556A0,.text,func,,"struct struct_list * __fastcall List_Del(struct struct_list * &,struct struct_list *)",?List_Del@@YIPAUstruct_list@@AAPAU1@PAU1@@Z,0,yes
+570,0x557A0,0x550557A0,.text,func,,"struct struct_list * __fastcall List_DelByData(struct struct_list * &,void *)",?List_DelByData@@YIPAUstruct_list@@AAPAU1@PAX@Z,0,yes
+571,0x557C0,0x550557C0,.text,func,,"struct struct_list * __fastcall List_Find(struct struct_list * &,void *)",?List_Find@@YIPAUstruct_list@@AAPAU1@PAX@Z,0,yes
+1461,0xAA60,0x5500AA60,.text,func,,struct struct_list * sndGetEarList(void),?sndGetEarList@@YAPAUstruct_list@@XZ,0,yes
+1597,0x34410,0x55034410,.text,func,,"struct struct_list * wldGetPortalList(float * const,float * const)",?wldGetPortalList@@YAPAUstruct_list@@QAM0@Z,0,
+1610,0x34360,0x55034360,.text,func,,"struct struct_list * wldGetTriagList(float * const,float * const)",?wldGetTriagList@@YAPAUstruct_list@@QAM0@Z,0,
+1634,0x32D30,0x55032D30,.text,func,,"struct struct_list * wldSelectRigidBodies(float * const,float * const)",?wldSelectRigidBodies@@YAPAUstruct_list@@QAM0@Z,0,yes
+536,0xAD358,0x550AD358,.data,data,,struct t_KeyItem * KeyList,?KeyList@@3PAUt_KeyItem@@A,0,
+1072,0x50E40,0x55050E40,.text,func,,struct t_KeyItem * kmConvertHardKey(int),?kmConvertHardKey@@YAPAUt_KeyItem@@H@Z,0,
+1073,0x50E80,0x55050E80,.text,func,,struct t_KeyItem * kmConvertKey(int),?kmConvertKey@@YAPAUt_KeyItem@@H@Z,0,yes
+1182,0x3F430,0x5503F430,.text,func,,struct t_address * netAddressFetch(int),?netAddressFetch@@YAPAUt_address@@H@Z,0,
+1335,0x56840,0x55056840,.text,func,,"struct t_ebvaritem * pwFetchEntry(unsigned char *,char *)",?pwFetchEntry@@YAPAUt_ebvaritem@@PAEPAD@Z,0,
+1012,0x4B830,0x5504B830,.text,func,,struct t_gfFileInfo * gfGetFileInfo(char *),?gfGetFileInfo@@YAPAUt_gfFileInfo@@PAD@Z,0,yes
+1618,0x34A60,0x55034A60,.text,func,,struct t_joint * wldJointFetch(int),?wldJointFetch@@YAPAUt_joint@@H@Z,0,yes
+1126,0xAB7BF8,0x55AB7BF8,.data,data,,struct t_machine * machine,?machine@@3PAUt_machine@@A,0,yes
+1242,0xA4F8B0,0x55A4F8B0,.data,data,,struct t_netpacket netpkt,?netpkt@@3Ut_netpacket@@A,0,yes
+1292,0x43E880,0x5543E880,.data,data,,struct t_pmCharacter * pmBodySize,?pmBodySize@@3PAUt_pmCharacter@@A,0,yes
+954,0x56F20,0x55056F20,.text,func,,struct t_regclass * ebsFetchLo(int),?ebsFetchLo@@YAPAUt_regclass@@H@Z,0,
+859,0x5D10,0x55005D10,.text,func,,struct t_resambtype * ambtypeFetch(int),?ambtypeFetch@@YAPAUt_resambtype@@H@Z,0,
+1451,0xBCB0,0x5500BCB0,.text,func,,struct t_sndcluster * sndFetchCluster(int),?sndFetchCluster@@YAPAUt_sndcluster@@H@Z,0,
+1609,0x308D0,0x550308D0,.text,func,,struct t_trgobj * wldGetTrg(int),?wldGetTrg@@YAPAUt_trgobj@@H@Z,0,yes
+1611,0x30430,0x55030430,.text,func,,struct t_trgobj * wldGetTriags(int),?wldGetTriags@@YAPAUt_trgobj@@H@Z,0,
+1614,0x30520,0x55030520,.text,func,,"struct t_trgobj * wldGetXTriag(int,int,int)",?wldGetXTriag@@YAPAUt_trgobj@@HHH@Z,0,
+1591,0x3C9C8C0,0x58C9C8C0,.data,data,,struct t_wpath unipath,?unipath@@3Ut_wpath@@A,0,yes
+1020,0x42BC0,0x55042BC0,.text,func,,svGetServerDelay,svGetServerDelay,0,
+413,0x44220,0x55044220,.text,func,,tdmGetDateTime,tdmGetDateTime,0,
+411,0x441A0,0x550441A0,.text,func,,tdmSetDate,tdmSetDate,0,
+412,0x44200,0x55044200,.text,func,,tdmSetScale,tdmSetScale,0,
+410,0x44160,0x55044160,.text,func,,tdmSetTime,tdmSetTime,0,
+1044,0x39EB0,0x55039EB0,.text,func,,testEditAddLink,testEditAddLink,0,
+1047,0x39F70,0x55039F70,.text,func,,testEditGetRecordCount,testEditGetRecordCount,0,
+1045,0x39EF0,0x55039EF0,.text,func,,testEditRemoveLink,testEditRemoveLink,0,
+1046,0x39F30,0x55039F30,.text,func,,testEditSetNodeFlags,testEditSetNodeFlags,0,
+1043,0x39E90,0x55039E90,.text,func,,testEditStartLo,testEditStartLo,0,
+1042,0x39E50,0x55039E50,.text,func,,testGetNetPositions,testGetNetPositions,0,
+1040,0x39DA0,0x55039DA0,.text,func,,testLoadNet,testLoadNet,0,
+1041,0x39E20,0x55039E20,.text,func,,testUnloadNet,testUnloadNet,0,
+801,0x3FBE0,0x5503FBE0,.text,func,,udpMakeAddress,udpMakeAddress,0,
+1585,0x43EE960,0x593EE960,.data,data,,unsigned char (*)[31] sv_bits,?sv_bits@@3PAY0BP@EA,0,yes
+680,0x43A478,0x5543A478,.data,data,,unsigned char * SmLevel,?SmLevel@@3PAEA,0,yes
+848,0x3CA08C8,0x58CA08C8,.data,data,,unsigned char * ai_search_mark,?ai_search_mark@@3PAEA,0,yes
+974,0x650A0,0x550650A0,.text,func,,"unsigned char * get_a(unsigned char *,void *,long)",?get_a@@YAPAEPAEPAXJ@Z,0,yes
+975,0x64F70,0x55064F70,.text,func,,"unsigned char * get_angle(unsigned char *,float * const)",?get_angle@@YAPAEPAEQAM@Z,0,
+976,0x64FC0,0x55064FC0,.text,func,,"unsigned char * get_b(unsigned char *,unsigned char &)",?get_b@@YAPAEPAEAAE@Z,2,yes
+978,0x64FC0,0x55064FC0,.text,func,,"unsigned char * get_bool(unsigned char *,bool &)",?get_bool@@YAPAEPAEAA_N@Z,2,
+977,0x64E70,0x55064E70,.text,func,,"unsigned char * get_bool(unsigned char *,int &)",?get_bool@@YAPAEPAEAAH@Z,6,yes
+979,0x64FC0,0x55064FC0,.text,func,,"unsigned char * get_c(unsigned char *,char &)",?get_c@@YAPAEPAEAAD@Z,2,yes
+980,0x64E70,0x55064E70,.text,func,,"unsigned char * get_dw(unsigned char *,unsigned long &)",?get_dw@@YAPAEPAEAAK@Z,6,yes
+981,0x64E70,0x55064E70,.text,func,,"unsigned char * get_f(unsigned char *,float &)",?get_f@@YAPAEPAEAAM@Z,6,yes
+982,0x64E70,0x55064E70,.text,func,,"unsigned char * get_hsnd(unsigned char *,unsigned long &)",?get_hsnd@@YAPAEPAEAAK@Z,6,yes
+983,0x64E70,0x55064E70,.text,func,,"unsigned char * get_i(unsigned char *,int &)",?get_i@@YAPAEPAEAAH@Z,6,yes
+984,0x64DB0,0x55064DB0,.text,func,,"unsigned char * get_intlst(unsigned char *,struct struct_list * &)",?get_intlst@@YAPAEPAEAAPAUstruct_list@@@Z,0,yes
+985,0x64E70,0x55064E70,.text,func,,"unsigned char * get_l(unsigned char *,long &)",?get_l@@YAPAEPAEAAJ@Z,6,yes
+986,0x64F40,0x55064F40,.text,func,,"unsigned char * get_lf(unsigned char *,double &)",?get_lf@@YAPAEPAEAAN@Z,0,yes
+987,0x64EE0,0x55064EE0,.text,func,,"unsigned char * get_lrawtime(unsigned char *,double &)",?get_lrawtime@@YAPAEPAEAAN@Z,0,
+988,0x64E10,0x55064E10,.text,func,,"unsigned char * get_lst(unsigned char *,struct struct_list * &,int)",?get_lst@@YAPAEPAEAAPAUstruct_list@@H@Z,0,yes
+989,0x64E80,0x55064E80,.text,func,,"unsigned char * get_ltime(unsigned char *,double &)",?get_ltime@@YAPAEPAEAAN@Z,0,
+990,0x65020,0x55065020,.text,func,,"unsigned char * get_ns(unsigned char *,char * &)",?get_ns@@YAPAEPAEAAPAD@Z,0,yes
+991,0x650E0,0x550650E0,.text,func,,"unsigned char * get_q(unsigned char *,float * const)",?get_q@@YAPAEPAEQAM@Z,0,yes
+992,0x64F10,0x55064F10,.text,func,,"unsigned char * get_rawtime(unsigned char *,float &)",?get_rawtime@@YAPAEPAEAAM@Z,0,
+994,0x64FD0,0x55064FD0,.text,func,,"unsigned char * get_s(unsigned char *,char *)",?get_s@@YAPAEPAEPAD@Z,0,yes
+993,0x64D90,0x55064D90,.text,func,,"unsigned char * get_s(unsigned char *,short &)",?get_s@@YAPAEPAEAAF@Z,2,
+995,0x64D90,0x55064D90,.text,func,,"unsigned char * get_si(unsigned char *,short &)",?get_si@@YAPAEPAEAAF@Z,2,yes
+996,0x64EB0,0x55064EB0,.text,func,,"unsigned char * get_time(unsigned char *,float &)",?get_time@@YAPAEPAEAAM@Z,0,
+997,0x64E70,0x55064E70,.text,func,,"unsigned char * get_ul(unsigned char *,unsigned long &)",?get_ul@@YAPAEPAEAAK@Z,6,
+998,0x650C0,0x550650C0,.text,func,,"unsigned char * get_v(unsigned char *,float * const)",?get_v@@YAPAEPAEQAM@Z,0,yes
+1007,0x64F50,0x55064F50,.text,func,,"unsigned char * get_w(unsigned char *,int &)",?get_w@@YAPAEPAEAAH@Z,0,
+999,0x64D90,0x55064D90,.text,func,,"unsigned char * get_w(unsigned char *,unsigned short &)",?get_w@@YAPAEPAEAAG@Z,2,yes
+1267,0x3E520,0x5503E520,.text,func,,"unsigned char * nvtLoad(unsigned char *,struct t_nvtitem *,unsigned char * &)",?nvtLoad@@YAPAEPAEPAUt_nvtitem@@AAPAE@Z,0,
+1269,0x3D340,0x5503D340,.text,func,,unsigned char * nvtNew(struct t_nvtitem *),?nvtNew@@YAPAEPAUt_nvtitem@@@Z,0,
+1271,0x3E4C0,0x5503E4C0,.text,func,,"unsigned char * nvtSave(unsigned char *,struct t_nvtitem *,unsigned char *)",?nvtSave@@YAPAEPAEPAUt_nvtitem@@0@Z,0,
+1529,0x64D30,0x55064D30,.text,func,,"unsigned char * store_a(unsigned char *,void *,long)",?store_a@@YAPAEPAEPAXJ@Z,0,yes
+1530,0x64C80,0x55064C80,.text,func,,"unsigned char * store_angle(unsigned char *,float * const)",?store_angle@@YAPAEPAEQAM@Z,0,
+1531,0x64CC0,0x55064CC0,.text,func,,"unsigned char * store_b(unsigned char *,unsigned char)",?store_b@@YAPAEPAEE@Z,2,yes
+1533,0x64CC0,0x55064CC0,.text,func,,"unsigned char * store_bool(unsigned char *,bool)",?store_bool@@YAPAEPAE_N@Z,2,
+1532,0x64A90,0x55064A90,.text,func,,"unsigned char * store_bool(unsigned char *,int)",?store_bool@@YAPAEPAEH@Z,5,yes
+1534,0x64CC0,0x55064CC0,.text,func,,"unsigned char * store_c(unsigned char *,char)",?store_c@@YAPAEPAED@Z,2,yes
+1535,0x64A90,0x55064A90,.text,func,,"unsigned char * store_dw(unsigned char *,unsigned long)",?store_dw@@YAPAEPAEK@Z,5,yes
+1536,0x64B20,0x55064B20,.text,func,,"unsigned char * store_f(unsigned char *,float)",?store_f@@YAPAEPAEM@Z,0,yes
+1537,0x64A90,0x55064A90,.text,func,,"unsigned char * store_hsnd(unsigned char *,unsigned long)",?store_hsnd@@YAPAEPAEK@Z,5,yes
+1538,0x64A90,0x55064A90,.text,func,,"unsigned char * store_i(unsigned char *,int)",?store_i@@YAPAEPAEH@Z,5,yes
+1539,0x64AA0,0x55064AA0,.text,func,,"unsigned char * store_intlst(unsigned char *,struct struct_list *)",?store_intlst@@YAPAEPAEPAUstruct_list@@@Z,0,yes
+1540,0x64A90,0x55064A90,.text,func,,"unsigned char * store_l(unsigned char *,long)",?store_l@@YAPAEPAEJ@Z,5,yes
+1541,0x64C60,0x55064C60,.text,func,,"unsigned char * store_lf(unsigned char *,double)",?store_lf@@YAPAEPAEN@Z,0,yes
+1542,0x64BD0,0x55064BD0,.text,func,,"unsigned char * store_lrawtime(unsigned char *,double)",?store_lrawtime@@YAPAEPAEN@Z,0,
+1543,0x64AE0,0x55064AE0,.text,func,,"unsigned char * store_lst(unsigned char *,struct struct_list *,int)",?store_lst@@YAPAEPAEPAUstruct_list@@H@Z,0,yes
+1544,0x64B40,0x55064B40,.text,func,,"unsigned char * store_ltime(unsigned char *,double)",?store_ltime@@YAPAEPAEN@Z,0,
+1545,0x64D70,0x55064D70,.text,func,,"unsigned char * store_q(unsigned char *,float * const)",?store_q@@YAPAEPAEQAM@Z,0,yes
+1546,0x64C10,0x55064C10,.text,func,,"unsigned char * store_rawtime(unsigned char *,float)",?store_rawtime@@YAPAEPAEM@Z,0,
+1548,0x64CD0,0x55064CD0,.text,func,,"unsigned char * store_s(unsigned char *,char *)",?store_s@@YAPAEPAEPAD@Z,0,yes
+1547,0x64C70,0x55064C70,.text,func,,"unsigned char * store_s(unsigned char *,short)",?store_s@@YAPAEPAEF@Z,2,
+1549,0x64C70,0x55064C70,.text,func,,"unsigned char * store_si(unsigned char *,short)",?store_si@@YAPAEPAEF@Z,2,yes
+1550,0x64B80,0x55064B80,.text,func,,"unsigned char * store_time(unsigned char *,float)",?store_time@@YAPAEPAEM@Z,0,
+1551,0x64A90,0x55064A90,.text,func,,"unsigned char * store_ul(unsigned char *,unsigned long)",?store_ul@@YAPAEPAEK@Z,5,
+1552,0x64D50,0x55064D50,.text,func,,"unsigned char * store_v(unsigned char *,float * const)",?store_v@@YAPAEPAEQAM@Z,0,yes
+1553,0x64C70,0x55064C70,.text,func,,"unsigned char * store_w(unsigned char *,unsigned short)",?store_w@@YAPAEPAEG@Z,2,yes
+780,0x593B0,0x550593B0,.text,func,,unsigned char XCameraGet(unsigned char),?XCameraGet@@YAEE@Z,0,yes
+871,0x65710,0x55065710,.text,func,,unsigned char bpReadByte(struct t_bitptr *),?bpReadByte@@YAEPAUt_bitptr@@@Z,0,
+1133,0x528D0,0x550528D0,.text,func,,unsigned char mdlGetKind(int),?mdlGetKind@@YAEH@Z,0,yes
+1203,0x3EE00,0x5503EE00,.text,func,,unsigned char netReadByte(struct t_netpacket *),?netReadByte@@YAEPAUt_netpacket@@@Z,0,yes
+1252,0x3E060,0x5503E060,.text,func,,"unsigned char nvtGetByte(unsigned char *,int)",?nvtGetByte@@YAEPAEH@Z,2,yes
+1410,0x54FD0,0x55054FD0,.text,func,,unsigned char sidGetKind(int),?sidGetKind@@YAEH@Z,0,yes
+1422,0x552B0,0x550552B0,.text,func,,unsigned char sidGetSide(int),?sidGetSide@@YAEH@Z,0,yes
+1458,0xBE10,0x5500BE10,.text,func,,unsigned char sndGetCluster(unsigned long),?sndGetCluster@@YAEK@Z,0,
+1464,0x8A40,0x55008A40,.text,func,,unsigned char sndGetLayer(unsigned long),?sndGetLayer@@YAEK@Z,0,
+1503,0x43410,0x55043410,.text,func,,unsigned char stGetPause(void),?stGetPause@@YAEXZ,0,yes
+784,0x666B0,0x550666B0,.text,func,,"unsigned int ZSGetCParamCount(char *,char)",?ZSGetCParamCount@@YAIPADD@Z,0,
+786,0x65BB0,0x55065BB0,.text,func,,"unsigned int ZSGetParamCount(char *,char)",?ZSGetParamCount@@YAIPADD@Z,0,yes
+790,0x65B70,0x55065B70,.text,func,,"unsigned int ZSGetParamOffset(char *,unsigned int,char)",?ZSGetParamOffset@@YAIPADID@Z,0,
+1589,0xAD1FF0,0x55AD1FF0,.data,data,,unsigned long * sv_strbits,?sv_strbits@@3PAKA,0,
+400,0x66DF0,0x55066DF0,.text,func,,unsigned long GetCurTickCount(void),?GetCurTickCount@@YAKXZ,0,
+946,0x7BD0,0x55007BD0,.text,func,,"unsigned long doCreateSoundHandle(int,int,int,int)",?doCreateSoundHandle@@YAKHHHH@Z,0,yes
+947,0x7C50,0x55007C50,.text,func,,"unsigned long doCreateSoundHandleEx(int,int,int,int,int)",?doCreateSoundHandleEx@@YAKHHHHH@Z,0,yes
+1009,0x4DE40,0x5504DE40,.text,func,,unsigned long gfFileTimeToPackedTime(struct _FILETIME *),?gfFileTimeToPackedTime@@YAKPAU_FILETIME@@@Z,0,
+1117,0x51DA0,0x55051DA0,.text,func,,unsigned long lsmGetCurrentVersion(unsigned char),?lsmGetCurrentVersion@@YAKE@Z,0,yes
+1118,0x51D90,0x55051D90,.text,func,,unsigned long lsmGetLatestVersion(unsigned char),?lsmGetLatestVersion@@YAKE@Z,0,
+1131,0x52D20,0x55052D20,.text,func,,"unsigned long mdlGetAnimeClass(int,int)",?mdlGetAnimeClass@@YAKHH@Z,0,yes
+1137,0x52870,0x55052870,.text,func,,unsigned long mdlGetReqParts(int),?mdlGetReqParts@@YAKH@Z,0,yes
+1138,0x52890,0x55052890,.text,func,,unsigned long mdlGetRndParts(int),?mdlGetRndParts@@YAKH@Z,0,yes
+1171,0x531A0,0x550531A0,.text,func,,unsigned long msgGetVertexColor(float * const),?msgGetVertexColor@@YAKQAM@Z,0,
+1213,0x3F170,0x5503F170,.text,func,,unsigned long netReadStrID(struct t_netpacket *),?netReadStrID@@YAKPAUt_netpacket@@@Z,0,yes
+1258,0x3D4B0,0x5503D4B0,.text,func,,unsigned long nvtGetMarkedField(unsigned char *),?nvtGetMarkedField@@YAKPAE@Z,0,
+1452,0xAB20,0x5500AB20,.text,func,,unsigned long sndFindSoundByFileName(char *),?sndFindSoundByFileName@@YAKPAD@Z,0,yes
+1463,0x90F0,0x550090F0,.text,func,,unsigned long sndGetFrequency(char *),?sndGetFrequency@@YAKPAD@Z,0,yes
+1462,0x90C0,0x550090C0,.text,func,,unsigned long sndGetFrequency(unsigned long),?sndGetFrequency@@YAKK@Z,0,yes
+1472,0xB010,0x5500B010,.text,func,,unsigned long sndGetTrackSound(int),?sndGetTrackSound@@YAKH@Z,0,yes
+1555,0x43BA0,0x55043BA0,.text,func,,unsigned long svAddString(char *),?svAddString@@YAKPAD@Z,0,
+1595,0x37EE0,0x55037EE0,.text,func,,unsigned long wldGetGrpIDByTID(int),?wldGetGrpIDByTID@@YAKH@Z,0,yes
+1600,0x30890,0x55030890,.text,func,,unsigned long wldGetSMIDPIDfromTID(int),?wldGetSMIDPIDfromTID@@YAKH@Z,0,
+847,0xB58048,0x55B58048,.data,data,,unsigned short * ai_search_id,?ai_search_id@@3PAGA,0,
+850,0x3C98850,0x58C98850,.data,data,,unsigned short * ai_search_stack,?ai_search_stack@@3PAGA,0,
+338,0x6C400,0x5506C400,.text,func,,unsigned short CvtUnitFloatToWord(float),?CvtUnitFloatToWord@@YAGM@Z,0,yes
+690,0x55F40,0x55055F40,.text,func,,"unsigned short TrigerGet(unsigned short,unsigned long)",?TrigerGet@@YAGGK@Z,0,yes
+830,0x46BE0,0x55046BE0,.text,func,,unsigned short aiPathGetLastNode(struct t_wpath *),?aiPathGetLastNode@@YAGPAUt_wpath@@@Z,0,
+1194,0x3F740,0x5503F740,.text,func,,unsigned short netGetNewAddress(void),?netGetNewAddress@@YAGXZ,0,
+1210,0x3F070,0x5503F070,.text,func,,unsigned short netReadSID(struct t_netpacket *),?netReadSID@@YAGPAUt_netpacket@@@Z,1,yes
+1216,0x3EEC0,0x5503EEC0,.text,func,,unsigned short netReadWord(struct t_netpacket *),?netReadWord@@YAGPAUt_netpacket@@@Z,0,yes
+1265,0x3E190,0x5503E190,.text,func,,"unsigned short nvtGetWord(unsigned char *,int)",?nvtGetWord@@YAGPAEH@Z,1,
+1156,0x64410,0x55064410,.text,func,,void * memNew(unsigned int),?memNew@@YAPAXI@Z,0,yes
+1157,0x64430,0x55064430,.text,func,,"void * memNewDbg(unsigned int,char const *,int)",?memNewDbg@@YAPAXIPBDH@Z,0,
+306,0x67E20,0x55067E20,.text,func,,"void AnglesToQuat(float * const,float * const)",?AnglesToQuat@@YAXQAM0@Z,0,yes
+309,0x6BD70,0x5506BD70,.text,func,,"void BuildBBox(float * const,float * const,float * const,float * const)",?BuildBBox@@YAXQAM000@Z,0,
+311,0x65920,0x55065920,.text,func,,void CKillUnusedSpacesEtc(char *),?CKillUnusedSpacesEtc@@YAXPAD@Z,0,
+317,0x657A0,0x550657A0,.text,func,,"void ChrToStr(char *,char)",?ChrToStr@@YAXPADD@Z,0,
+326,0x49CF0,0x55049CF0,.text,func,,"void ConPrintf(char *,...)",?ConPrintf@@YAXPADZZ,0,yes
+327,0x686F0,0x550686F0,.text,func,,"void ConvertAnglesToBase(float * const,float (* const)[3])",?ConvertAnglesToBase@@YAXQAMQAY02M@Z,0,
+339,0x49B30,0x55049B30,.text,func,,void DebugAttachFile(char *),?DebugAttachFile@@YAXPAD@Z,0,
+340,0x49B70,0x55049B70,.text,func,,void DebugFlushAll(void),?DebugFlushAll@@YAXXZ,0,
+344,0x49B90,0x55049B90,.text,func,,"void DebugPrintf(char *,...)",?DebugPrintf@@YAXPADZZ,0,yes
+342,0x6B4D0,0x5506B4D0,.text,func,,void DebugPrintf(class t_bigmatrix &),?DebugPrintf@@YAXAAVt_bigmatrix@@@Z,0,
+343,0x6B530,0x5506B530,.text,func,,void DebugPrintf(class t_bigvector &),?DebugPrintf@@YAXAAVt_bigvector@@@Z,0,
+345,0x49AF0,0x55049AF0,.text,func,,void DebugStart(void),?DebugStart@@YAXXZ,0,
+346,0x49B10,0x55049B10,.text,func,,void DebugStop(void),?DebugStop@@YAXXZ,0,
+351,0x58A10,0x55058A10,.text,func,,void EN_AddToScene(class t_entity *),?EN_AddToScene@@YAXPAVt_entity@@@Z,0,yes
+354,0x58E70,0x55058E70,.text,func,,"void EN_ChangeModel(short,char *)",?EN_ChangeModel@@YAXFPAD@Z,0,yes
+355,0x58230,0x55058230,.text,func,,void EN_Delete(class t_entity *),?EN_Delete@@YAXPAVt_entity@@@Z,0,yes
+356,0x581B0,0x550581B0,.text,func,,void EN_DeleteStatic(class t_staticentity *),?EN_DeleteStatic@@YAXPAVt_staticentity@@@Z,0,
+371,0x6ABA0,0x5506ABA0,.text,func,,"void FindPolynomeRoots(float *,int,float *,float *,float)",?FindPolynomeRoots@@YAXPAMH00M@Z,0,
+373,0x6BDE0,0x5506BDE0,.text,func,,"void FixBBox(float * const,float * const)",?FixBBox@@YAXQAM0@Z,0,
+390,0x691A0,0x550691A0,.text,func,,"void GetBSplinePoint(float * const,float * const,float * const,float * const,float,float * const)",?GetBSplinePoint@@YAXQAM000M0@Z,0,yes
+391,0x69330,0x55069330,.text,func,,"void GetBSplineTangent(float * const,float * const,float * const,float * const,float,float * const)",?GetBSplineTangent@@YAXQAM000M0@Z,0,yes
+392,0x69060,0x55069060,.text,func,,"void GetBezierSplinePoint(float * const,float * const,float * const,float * const,float,float * const)",?GetBezierSplinePoint@@YAXQAM000M0@Z,0,
+470,0x6C430,0x5506C430,.text,func,,"void GetPlaneSpace(float * const,float * const,float * const)",?GetPlaneSpace@@YAXQAM00@Z,0,
+494,0x8070,0x55008070,.text,func,,"void GetSoundEffectFile(int,int,char *)",?GetSoundEffectFile@@YAXHHPAD@Z,0,yes
+519,0x68DC0,0x55068DC0,.text,func,,"void GetVToVMatrix(float * const,float * const,float (* const)[4])",?GetVToVMatrix@@YAXQAM0QAY03M@Z,0,yes
+537,0x65830,0x55065830,.text,func,,void KillAllSpacesAndTabs(char *),?KillAllSpacesAndTabs@@YAXPAD@Z,0,yes
+539,0x66900,0x55066900,.text,func,,void KillTailCRLF(char *),?KillTailCRLF@@YAXPAD@Z,0,
+540,0x65870,0x55065870,.text,func,,void KillUnusedSpacesEtc(char *),?KillUnusedSpacesEtc@@YAXPAD@Z,0,yes
+564,0x55850,0x55055850,.text,func,,"void List_AddList(struct struct_list * &,struct struct_list *)",?List_AddList@@YAXAAPAUstruct_list@@PAU1@@Z,0,
+567,0x55820,0x55055820,.text,func,,"void List_Copy(struct struct_list * &,struct struct_list *)",?List_Copy@@YAXAAPAUstruct_list@@PAU1@@Z,0,
+572,0x557E0,0x550557E0,.text,func,,void List_Free(struct struct_list * &),?List_Free@@YAXAAPAUstruct_list@@@Z,0,yes
+573,0x55B40,0x55055B40,.text,func,,"void List_GetSummary(long *,long *,long *)",?List_GetSummary@@YAXPAJ00@Z,0,
+589,0x6AB90,0x5506AB90,.text,func,,"void MatrixCopy(class t_bigmatrix &,class t_bigmatrix &)",?MatrixCopy@@YAXAAVt_bigmatrix@@0@Z,0,
+591,0x67D40,0x55067D40,.text,func,,"void MatrixForCamera(float (* const)[4],float,float,float)",?MatrixForCamera@@YAXQAY03MMMM@Z,0,yes
+592,0x67BE0,0x55067BE0,.text,func,,"void MatrixForCamera(float (* const)[4],float,float,float,float * const)",?MatrixForCamera@@YAXQAY03MMMMQAM@Z,0,
+593,0x6AA20,0x5506AA20,.text,func,,"void MatrixMul(class t_bigmatrix &,class t_bigmatrix &,class t_bigmatrix &)",?MatrixMul@@YAXAAVt_bigmatrix@@00@Z,0,
+594,0x6A930,0x5506A930,.text,func,,"void MatrixMul(class t_bigmatrix &,class t_bigvector &,class t_bigvector &)",?MatrixMul@@YAXAAVt_bigmatrix@@AAVt_bigvector@@1@Z,0,
+595,0x67A80,0x55067A80,.text,func,,"void MatrixRotateLine(float (* const)[4],float * const,float)",?MatrixRotateLine@@YAXQAY03MQAMM@Z,0,yes
+636,0x68130,0x55068130,.text,func,,"void QuatLinear(float * const,float * const,float,float * const)",?QuatLinear@@YAXQAM0M0@Z,0,yes
+638,0x680D0,0x550680D0,.text,func,,void QuatNormalize(float * const),?QuatNormalize@@YAXQAM@Z,0,
+639,0x67FC0,0x55067FC0,.text,func,,"void QuatToMatrix(float * const,float (* const)[4])",?QuatToMatrix@@YAXQAMQAY03M@Z,0,yes
+645,0x66A00,0x55066A00,.text,func,,"void ReadHdrLN(int,char *,long)",?ReadHdrLN@@YAXHPADJ@Z,0,
+646,0x66B70,0x55066B70,.text,func,,"void ReadLN(int,void *,long)",?ReadLN@@YAXHPAXJ@Z,0,
+684,0x66940,0x55066940,.text,func,,"void SplitToNE(char *,char *,char *)",?SplitToNE@@YAXPAD00@Z,0,
+691,0x55E40,0x55055E40,.text,func,,"void TrigerSet(unsigned short,unsigned long,unsigned char)",?TrigerSet@@YAXGKE@Z,0,yes
+692,0x55D90,0x55055D90,.text,func,,"void TrigerSetInTime(unsigned short,unsigned long,unsigned char,float)",?TrigerSetInTime@@YAXGKEM@Z,0,
+717,0x694B0,0x550694B0,.text,func,,"void UnwindMatrix(float (* const)[4],float *,float *,float *)",?UnwindMatrix@@YAXQAY03MPAM11@Z,0,yes
+719,0x68F30,0x55068F30,.text,func,,"void UnwindVector(float * const,float *,float *,float *)",?UnwindVector@@YAXQAMPAM11@Z,0,yes
+737,0x6A700,0x5506A700,.text,func,,"void VectorAdd(class t_bigvector &,class t_bigvector &,class t_bigvector &)",?VectorAdd@@YAXAAVt_bigvector@@00@Z,0,
+735,0x672E0,0x550672E0,.text,func,,"void VectorAdd2D(float * const,float * const,float * const)",?VectorAdd2D@@YAXQAM00@Z,0,
+736,0x675B0,0x550675B0,.text,func,,"void VectorAdd2DI(int,float * const,float * const,float * const)",?VectorAdd2DI@@YAXHQAM00@Z,0,
+740,0x6A750,0x5506A750,.text,func,,"void VectorAddScaled(class t_bigvector &,class t_bigvector &,float,class t_bigvector &)",?VectorAddScaled@@YAXAAVt_bigvector@@0M0@Z,0,
+738,0x67310,0x55067310,.text,func,,"void VectorAddScaled2D(float * const,float * const,float,float * const)",?VectorAddScaled2D@@YAXQAM0M0@Z,0,
+739,0x67640,0x55067640,.text,func,,"void VectorAddScaled2DI(int,float * const,float * const,float,float * const)",?VectorAddScaled2DI@@YAXHQAM0M0@Z,0,
+742,0x67230,0x55067230,.text,func,,"void VectorConvert(float * const,short * const,float)",?VectorConvert@@YAXQAMQAFM@Z,0,
+741,0x671F0,0x550671F0,.text,func,,"void VectorConvert(short * const,float * const,float)",?VectorConvert@@YAXQAFQAMM@Z,0,
+745,0x6A670,0x5506A670,.text,func,,"void VectorCopy(class t_bigvector &,class t_bigvector &)",?VectorCopy@@YAXAAVt_bigvector@@0@Z,0,
+743,0x67270,0x55067270,.text,func,,"void VectorCopy2D(float * const,float * const)",?VectorCopy2D@@YAXQAM0@Z,0,
+744,0x67460,0x55067460,.text,func,,"void VectorCopy2DI(int,float * const,float * const)",?VectorCopy2DI@@YAXHQAM0@Z,0,
+748,0x6A8C0,0x5506A8C0,.text,func,,void VectorInverse(class t_bigvector &),?VectorInverse@@YAXAAVt_bigvector@@@Z,0,
+746,0x67410,0x55067410,.text,func,,void VectorInverse2D(float * const),?VectorInverse2D@@YAXQAM@Z,0,
+747,0x67980,0x55067980,.text,func,,"void VectorInverse2DI(int,float * const)",?VectorInverse2DI@@YAXHQAM@Z,0,
+758,0x6A8F0,0x5506A8F0,.text,func,,"void VectorScale(class t_bigvector &,float,class t_bigvector &)",?VectorScale@@YAXAAVt_bigvector@@M0@Z,0,
+756,0x67430,0x55067430,.text,func,,"void VectorScale2D(float * const,float,float * const)",?VectorScale2D@@YAXQAMM0@Z,0,
+757,0x679F0,0x550679F0,.text,func,,"void VectorScale2DI(int,float * const,float,float * const)",?VectorScale2DI@@YAXHQAMM0@Z,0,
+759,0x67290,0x55067290,.text,func,,"void VectorSet2D(float * const,float,float)",?VectorSet2D@@YAXQAMMM@Z,0,yes
+760,0x674B0,0x550674B0,.text,func,,"void VectorSet2DI(int,float * const,float,float)",?VectorSet2DI@@YAXHQAMMM@Z,0,
+763,0x6A6B0,0x5506A6B0,.text,func,,"void VectorSub(class t_bigvector &,class t_bigvector &,class t_bigvector &)",?VectorSub@@YAXAAVt_bigvector@@00@Z,0,
+761,0x672B0,0x550672B0,.text,func,,"void VectorSub2D(float * const,float * const,float * const)",?VectorSub2D@@YAXQAM00@Z,0,
+762,0x67520,0x55067520,.text,func,,"void VectorSub2DI(int,float * const,float * const,float * const)",?VectorSub2DI@@YAXHQAM00@Z,0,
+766,0x6A7A0,0x5506A7A0,.text,func,,"void VectorSubScaled(class t_bigvector &,class t_bigvector &,float,class t_bigvector &)",?VectorSubScaled@@YAXAAVt_bigvector@@0M0@Z,0,
+764,0x67350,0x55067350,.text,func,,"void VectorSubScaled2D(float * const,float * const,float,float * const)",?VectorSubScaled2D@@YAXQAM0M0@Z,0,
+765,0x67700,0x55067700,.text,func,,"void VectorSubScaled2DI(int,float * const,float * const,float,float * const)",?VectorSubScaled2DI@@YAXHQAM0M0@Z,0,
+767,0x49E40,0x55049E40,.text,func,,"void W32ConPrintf(char *,...)",?W32ConPrintf@@YAXPADZZ,0,
+781,0x593C0,0x550593C0,.text,func,,"void XCameraSet(unsigned char,unsigned char)",?XCameraSet@@YAXEE@Z,0,yes
+782,0x662F0,0x550662F0,.text,func,,void ZSAddPathSlash(char *),?ZSAddPathSlash@@YAXPAD@Z,0,
+783,0x661F0,0x550661F0,.text,func,,"void ZSFitPathToSize(char *,int)",?ZSFitPathToSize@@YAXPADH@Z,0,
+794,0x65F70,0x55065F70,.text,func,,"void ZSKillParamStr(char *,unsigned int,char)",?ZSKillParamStr@@YAXPADID@Z,0,
+795,0x66330,0x55066330,.text,func,,"void ZSLogToDir(char *,char *)",?ZSLogToDir@@YAXPAD0@Z,0,
+796,0x66380,0x55066380,.text,func,,"void ZSLogoutFromDir(char *,int)",?ZSLogoutFromDir@@YAXPADH@Z,0,
+797,0x663E0,0x550663E0,.text,func,,void ZSMakePath(char *),?ZSMakePath@@YAXPAD@Z,0,
+804,0x66890,0x55066890,.text,func,,"void ZSReplaceString(char *,char *,char *)",?ZSReplaceString@@YAXPAD00@Z,0,
+805,0x66190,0x55066190,.text,func,,"void ZSSetParamInt(char *,unsigned int,unsigned int,char)",?ZSSetParamInt@@YAXPADIID@Z,0,yes
+806,0x66050,0x55066050,.text,func,,"void ZSSetParamStr(char *,unsigned int,char *,char)",?ZSSetParamStr@@YAXPADI0D@Z,0,
+1341,0x56390,0x55056390,.text,func,,"void __fastcall pwSetTypeBitSize(int,int)",?pwSetTypeBitSize@@YIXHH@Z,0,
+812,0x46E60,0x55046E60,.text,func,,"void aiAStarSearch(unsigned long,short,unsigned short,unsigned short *,int &)",?aiAStarSearch@@YAXKFGPAGAAH@Z,0,yes
+813,0x464B0,0x550464B0,.text,func,,void aiCachePrint(void),?aiCachePrint@@YAXXZ,0,
+814,0x489F0,0x550489F0,.text,func,,"void aiEditAddLink(struct t_levnet *,unsigned short,unsigned short,unsigned char,unsigned char)",?aiEditAddLink@@YAXPAUt_levnet@@GGEE@Z,0,
+815,0x48650,0x55048650,.text,func,,void aiEditApply(struct t_levnet *),?aiEditApply@@YAXPAUt_levnet@@@Z,0,
+817,0x48B20,0x55048B20,.text,func,,"void aiEditRemoveLink(struct t_levnet *,unsigned short,unsigned short)",?aiEditRemoveLink@@YAXPAUt_levnet@@GG@Z,0,
+818,0x48900,0x55048900,.text,func,,"void aiEditSetNodeFlags(struct t_levnet *,unsigned short,unsigned char)",?aiEditSetNodeFlags@@YAXPAUt_levnet@@GE@Z,0,
+819,0x48570,0x55048570,.text,func,,"void aiEditStartLo(struct t_levnet *,char *)",?aiEditStartLo@@YAXPAUt_levnet@@PAD@Z,0,
+820,0x48600,0x55048600,.text,func,,void aiEditUpdateFile(struct t_levnet *),?aiEditUpdateFile@@YAXPAUt_levnet@@@Z,0,
+821,0x46C60,0x55046C60,.text,func,,"void aiGetShortestPath(short,float * const,float * const,struct t_wpath *,unsigned long,short *)",?aiGetShortestPath@@YAXFQAM0PAUt_wpath@@KPAF@Z,0,yes
+822,0x48330,0x55048330,.text,func,,"void aiLoadVisibilityData(struct t_levnet *,char *)",?aiLoadVisibilityData@@YAXPAUt_levnet@@PAD@Z,0,
+823,0x46C10,0x55046C10,.text,func,,"void aiLookForShortPath(short,short,int,int,unsigned short *,int &)",?aiLookForShortPath@@YAXFFHHPAGAAH@Z,0,
+824,0x46100,0x55046100,.text,func,,void aiNewFrame(void),?aiNewFrame@@YAXXZ,0,
+825,0x46650,0x55046650,.text,func,,"void aiPathAddNode(struct t_wpath *,int,unsigned short *,int)",?aiPathAddNode@@YAXPAUt_wpath@@HPAGH@Z,0,yes
+827,0x46A70,0x55046A70,.text,func,,"void aiPathAddVertex(struct t_wpath *,float (*)[3],int *,int)",?aiPathAddVertex@@YAXPAUt_wpath@@PAY02MPAHH@Z,0,
+826,0x468E0,0x550468E0,.text,func,,"void aiPathAddVertex(struct t_wpath *,float (*)[3],int)",?aiPathAddVertex@@YAXPAUt_wpath@@PAY02MH@Z,0,yes
+828,0x46640,0x55046640,.text,func,,void aiPathClear(struct t_wpath *),?aiPathClear@@YAXPAUt_wpath@@@Z,0,yes
+829,0x46AF0,0x55046AF0,.text,func,,"void aiPathGetLast(struct t_wpath *,float * const)",?aiPathGetLast@@YAXPAUt_wpath@@QAM@Z,0,yes
+832,0x46740,0x55046740,.text,func,,void aiPathSmooth(struct t_wpath *),?aiPathSmooth@@YAXPAUt_wpath@@@Z,0,yes
+833,0x47C10,0x55047C10,.text,func,,void aiPrecache(char *),?aiPrecache@@YAXPAD@Z,0,
+834,0x46D40,0x55046D40,.text,func,,void aiWideClear(unsigned long),?aiWideClear@@YAXK@Z,0,
+835,0x46D80,0x55046D80,.text,func,,void aiWideClearMarks(unsigned long),?aiWideClearMarks@@YAXK@Z,0,yes
+836,0x47300,0x55047300,.text,func,,"void aiWideSearch(unsigned long,short,struct struct_list *,unsigned short *,int &)",?aiWideSearch@@YAXKFPAUstruct_list@@PAGAAH@Z,0,yes
+837,0x46DC0,0x55046DC0,.text,func,,"void aiWideSetMode(int,int,int)",?aiWideSetMode@@YAXHHH@Z,0,yes
+851,0x5420,0x55005420,.text,func,,void ambientClose(void),?ambientClose@@YAXXZ,0,
+853,0x5BA0,0x55005BA0,.text,func,,void ambientGetCurKeyName(char *),?ambientGetCurKeyName@@YAXPAD@Z,0,yes
+855,0x5140,0x55005140,.text,func,,void ambientInit(void),?ambientInit@@YAXXZ,0,
+856,0x54A0,0x550054A0,.text,func,,void ambientNewFrame(void),?ambientNewFrame@@YAXXZ,0,
+857,0x5B20,0x55005B20,.text,func,,void ambientSetFireDelay(float),?ambientSetFireDelay@@YAXM@Z,0,yes
+858,0x5AA0,0x55005AA0,.text,func,,void ambientSetVolume(float),?ambientSetVolume@@YAXM@Z,0,yes
+864,0x65300,0x55065300,.text,func,,"void bpCopy(struct t_bitptr *,struct t_bitptr *,int)",?bpCopy@@YAXPAUt_bitptr@@0H@Z,0,
+868,0x65100,0x55065100,.text,func,,"void bpInit(struct t_bitptr *,void *)",?bpInit@@YAXPAUt_bitptr@@PAX@Z,0,yes
+869,0x65200,0x55065200,.text,func,,"void bpRead(struct t_bitptr *,void *,int)",?bpRead@@YAXPAUt_bitptr@@PAXH@Z,0,
+872,0x65680,0x55065680,.text,func,,"void bpReadOrigin(struct t_bitptr *,float * const)",?bpReadOrigin@@YAXPAUt_bitptr@@QAM@Z,0,
+873,0x65230,0x55065230,.text,func,,"void bpReadS(struct t_bitptr *,void *,int,int)",?bpReadS@@YAXPAUt_bitptr@@PAXHH@Z,0,
+875,0x653C0,0x550653C0,.text,func,,"void bpReadStr(struct t_bitptr *,char *)",?bpReadStr@@YAXPAUt_bitptr@@PAD@Z,0,
+876,0x652B0,0x550652B0,.text,func,,"void bpReadU(struct t_bitptr *,void *,int,int)",?bpReadU@@YAXPAUt_bitptr@@PAXHH@Z,0,
+877,0x65120,0x55065120,.text,func,,"void bpSeek(struct t_bitptr *,int)",?bpSeek@@YAXPAUt_bitptr@@H@Z,0,yes
+878,0x651D0,0x550651D0,.text,func,,"void bpWrite(struct t_bitptr *,void *,int)",?bpWrite@@YAXPAUt_bitptr@@PAXH@Z,0,yes
+879,0x65530,0x55065530,.text,func,,"void bpWriteAngle(struct t_bitptr *,float)",?bpWriteAngle@@YAXPAUt_bitptr@@M@Z,0,yes
+880,0x656E0,0x550656E0,.text,func,,"void bpWriteByte(struct t_bitptr *,unsigned char)",?bpWriteByte@@YAXPAUt_bitptr@@E@Z,0,yes
+881,0x65590,0x55065590,.text,func,,"void bpWriteOrigin(struct t_bitptr *,float * const)",?bpWriteOrigin@@YAXPAUt_bitptr@@QAM@Z,0,yes
+882,0x65740,0x55065740,.text,func,,"void bpWriteShort(struct t_bitptr *,short)",?bpWriteShort@@YAXPAUt_bitptr@@F@Z,0,yes
+883,0x65400,0x55065400,.text,func,,"void bpWriteStr(struct t_bitptr *,char *)",?bpWriteStr@@YAXPAUt_bitptr@@PAD@Z,0,
+886,0xC990,0x5500C990,.text,func,,"void cdClassifyTrgList(int,float * const,float * const,float * const,struct struct_list * &,struct struct_list * &,float *)",?cdClassifyTrgList@@YAXHQAM00AAPAUstruct_list@@1PAM@Z,0,yes
+887,0xC720,0x5500C720,.text,func,,"void cdClipVelocity(float * const,float * const,float * const,float)",?cdClipVelocity@@YAXQAM00M@Z,0,
+888,0x5D980,0x5505D980,.text,func,,void cdClose(void),?cdClose@@YAXXZ,18,
+889,0xCDA0,0x5500CDA0,.text,func,,"void cdGetContacts(int,struct struct_list *,float * const,float * const,float * const,struct t_contact *,int *,int,float *)",?cdGetContacts@@YAXHPAUstruct_list@@QAM11PAUt_contact@@PAHHPAM@Z,0,
+890,0x5D90,0x55005D90,.text,func,,void cdInit(void),?cdInit@@YAXXZ,0,
+895,0x60F0,0x550060F0,.text,func,,void cdSetVolume(float),?cdSetVolume@@YAXM@Z,0,
+912,0x4F3A0,0x5504F3A0,.text,func,,"void clInventoryAdd(short,short,unsigned short,int)",?clInventoryAdd@@YAXFFGH@Z,0,
+913,0x4F700,0x5504F700,.text,func,,"void clInventoryMove(short,short,short,unsigned char,unsigned short,int)",?clInventoryMove@@YAXFFFEGH@Z,0,
+914,0x4F560,0x5504F560,.text,func,,"void clInventoryRemove(short,short,unsigned short,int)",?clInventoryRemove@@YAXFFGH@Z,0,
+915,0x4F630,0x5504F630,.text,func,,"void clInventoryUse(short,short,unsigned short,int)",?clInventoryUse@@YAXFFGH@Z,0,
+916,0x3C390,0x5503C390,.text,func,,void clNewFrame(void),?clNewFrame@@YAXXZ,0,
+923,0x3BDC0,0x5503BDC0,.text,func,,void clUpdateRoomLinkFor(short),?clUpdateRoomLinkFor@@YAXF@Z,0,
+938,0x3C9F0,0x5503C9F0,.text,func,,void demoClose(void),?demoClose@@YAXXZ,0,
+941,0x3CA60,0x5503CA60,.text,func,,"void demoWriteOutsideMessage(int,void *,int,int,void *,int,int)",?demoWriteOutsideMessage@@YAXHPAXHH0HH@Z,0,yes
+955,0x56E90,0x55056E90,.text,func,,"void ebsRegister(int,struct en_varinfo *)",?ebsRegister@@YAXHPAUen_varinfo@@@Z,0,
+1015,0x4DE70,0x5504DE70,.text,func,,"void gfPackedTimeToFileTime(unsigned long,struct _FILETIME *)",?gfPackedTimeToFileTime@@YAXKPAU_FILETIME@@@Z,0,
+1016,0x4DD60,0x5504DD60,.text,func,,void gfPrintCache(void),?gfPrintCache@@YAXXZ,0,
+1017,0x4D850,0x5504D850,.text,func,,"void gfPrintf(struct GFILE *,char *,...)",?gfPrintf@@YAXPAUGFILE@@PADZZ,0,
+1018,0x4DC30,0x5504DC30,.text,func,,"void gfRenameFile(char *,char *)",?gfRenameFile@@YAXPAD0@Z,0,yes
+1019,0x4BB70,0x5504BB70,.text,func,,"void gfSetPassword(struct GFILE *,char *)",?gfSetPassword@@YAXPAUGFILE@@PAD@Z,0,
+1024,0x4AD70,0x5504AD70,.text,func,,void gfStartLo(void),?gfStartLo@@YAXXZ,0,
+1025,0x4B5C0,0x5504B5C0,.text,func,,void gfStop(void),?gfStop@@YAXXZ,0,
+1028,0x4BA90,0x5504BA90,.text,func,,void gfUncacheFile(int),?gfUncacheFile@@YAXH@Z,0,
+1032,0x4B9C0,0x5504B9C0,.text,func,,void gfUncacheFile(void),?gfUncacheFile@@YAXXZ,0,
+1033,0x4C320,0x5504C320,.text,func,,void gfUnpack(char *),?gfUnpack@@YAXPAD@Z,0,
+1035,0x66C60,0x55066C60,.text,func,,"void hprintf(int,char *,...)",?hprintf@@YAXHPADZZ,0,
+1036,0x667B0,0x550667B0,.text,func,,"void iZSReplaceString(char *,int,int,char *)",?iZSReplaceString@@YAXPADHH0@Z,0,
+1057,0x503B0,0x550503B0,.text,func,,void kmCheckCompletition(void),?kmCheckCompletition@@YAXXZ,0,
+1058,0x51240,0x55051240,.text,func,,void kmClear(void),?kmClear@@YAXXZ,0,yes
+1059,0x513B0,0x550513B0,.text,func,,"void kmClearRelKeyState(int,int)",?kmClearRelKeyState@@YAXHH@Z,0,yes
+1075,0x51410,0x55051410,.text,func,,"void kmGetKeyName(int,char *)",?kmGetKeyName@@YAXHPAD@Z,0,
+1123,0x51D70,0x55051D70,.text,func,,"void lsmSetLatestVersion(unsigned char,unsigned long)",?lsmSetLatestVersion@@YAXEK@Z,0,yes
+1124,0x52430,0x55052430,.text,func,,"void lsmWriteErrorRead(struct GFILE *,unsigned long,unsigned long,unsigned long)",?lsmWriteErrorRead@@YAXPAUGFILE@@KKK@Z,0,
+1125,0x523A0,0x550523A0,.text,func,,"void lsmWritePortion(struct GFILE *,unsigned long,unsigned char *,unsigned char *)",?lsmWritePortion@@YAXPAUGFILE@@KPAE1@Z,0,yes
+1127,0x642D0,0x550642D0,.text,func,,"void managerGetParamValue(int,int,char *)",?managerGetParamValue@@YAXHHPAD@Z,0,yes
+1132,0x525A0,0x550525A0,.text,func,,"void mdlGetFrames(int,int,unsigned short *,unsigned short *,int *,int *)",?mdlGetFrames@@YAXHHPAG0PAH1@Z,0,yes
+1134,0x52920,0x55052920,.text,func,,"void mdlGetMovement(int,float (*)[3] *,int *)",?mdlGetMovement@@YAXHPAPAY02MPAH@Z,0,yes
+1140,0x52D60,0x55052D60,.text,func,,"void mdlGetString(unsigned char,char *)",?mdlGetString@@YAXEPAD@Z,0,yes
+1145,0x529F0,0x550529F0,.text,func,,void mdlReadResource(void),?mdlReadResource@@YAXXZ,0,
+1146,0x52660,0x55052660,.text,func,,"void mdlSetFrames(int,int,unsigned short,unsigned short,unsigned char,unsigned short,unsigned long)",?mdlSetFrames@@YAXHHGGEGK@Z,0,
+1147,0x528F0,0x550528F0,.text,func,,"void mdlSetName(int,char *)",?mdlSetName@@YAXHPAD@Z,0,
+1148,0x52750,0x55052750,.text,func,,"void mdlSetPartBits(int,int,int)",?mdlSetPartBits@@YAXHHH@Z,0,
+1149,0x527B0,0x550527B0,.text,func,,"void mdlSetSndID(int,int,int)",?mdlSetSndID@@YAXHHH@Z,0,
+1150,0x52960,0x55052960,.text,func,,"void mdlSetVar(int,int,float)",?mdlSetVar@@YAXHHM@Z,0,
+1151,0x64420,0x55064420,.text,func,,void memDelete(void *),?memDelete@@YAXPAX@Z,1,yes
+1152,0x64420,0x55064420,.text,func,,void memDeleteDbg(void *),?memDeleteDbg@@YAXPAX@Z,1,
+1158,0x52FB0,0x55052FB0,.text,func,,"void msgBroadcast(int,void *,void *,int,int)",?msgBroadcast@@YAXHPAX0HH@Z,0,
+1159,0x53110,0x55053110,.text,func,,"void msgChangeModel(int,char *)",?msgChangeModel@@YAXHPAD@Z,0,
+1160,0x52F30,0x55052F30,.text,func,,"void msgClSend(int,void *,void *)",?msgClSend@@YAXHPAX0@Z,0,yes
+1161,0x52DC0,0x55052DC0,.text,func,,void msgClose(void),?msgClose@@YAXXZ,0,
+1162,0x531E0,0x550531E0,.text,func,,void msgCreateDynaLight(struct t_msgCreateDynaLight *),?msgCreateDynaLight@@YAXPAUt_msgCreateDynaLight@@@Z,0,
+1163,0x53220,0x55053220,.text,func,,void msgDestroyDynaLight(int),?msgDestroyDynaLight@@YAXH@Z,0,
+1164,0x531C0,0x550531C0,.text,func,,void msgDisableTrg(int),?msgDisableTrg@@YAXH@Z,0,
+1165,0x52F50,0x55052F50,.text,func,,"void msgEntity(int,void *,void *,int)",?msgEntity@@YAXHPAX0H@Z,0,
+1166,0x530D0,0x550530D0,.text,func,,"void msgEntityWasCreated(int,unsigned char *)",?msgEntityWasCreated@@YAXHPAE@Z,0,yes
+1168,0x53130,0x55053130,.text,func,,"void msgGetRofMoveInfo(char *,float (*)[3] &,int &)",?msgGetRofMoveInfo@@YAXPADAAPAY02MAAH@Z,0,
+1172,0x52DB0,0x55052DB0,.text,func,,void msgInit(void),?msgInit@@YAXXZ,0,
+1173,0x53200,0x55053200,.text,func,,void msgModifyDynaLight(struct t_msgCreateDynaLight *),?msgModifyDynaLight@@YAXPAUt_msgCreateDynaLight@@@Z,0,
+1174,0x532E0,0x550532E0,.text,func,,"void msgPlayMovie(float,float,float)",?msgPlayMovie@@YAXMMM@Z,0,
+1175,0x53280,0x55053280,.text,func,,"void msgPrintEntText(short,char *)",?msgPrintEntText@@YAXFPAD@Z,0,
+1176,0x53260,0x55053260,.text,func,,void msgPrintText(char *),?msgPrintText@@YAXPAD@Z,0,
+1178,0x53090,0x55053090,.text,func,,"void msgSplash(unsigned long,unsigned long,float)",?msgSplash@@YAXKKM@Z,0,
+1183,0x3F460,0x5503F460,.text,func,,"void netAddressName(int,char *)",?netAddressName@@YAXHPAD@Z,0,yes
+1184,0x3F580,0x5503F580,.text,func,,void netAddressPrint(void),?netAddressPrint@@YAXXZ,0,
+1185,0x3F630,0x5503F630,.text,func,,"void netAddressRegister(int,int)",?netAddressRegister@@YAXHH@Z,0,
+1186,0x3F610,0x5503F610,.text,func,,void netAddressRemove(int),?netAddressRemove@@YAXH@Z,0,
+1187,0x43240,0x55043240,.text,func,,void netClearRemoteMachines(void),?netClearRemoteMachines@@YAXXZ,0,yes
+1188,0x3F6B0,0x5503F6B0,.text,func,,void netDisableNetwork(void),?netDisableNetwork@@YAXXZ,0,yes
+1189,0x3F690,0x5503F690,.text,func,,void netEnableNetwork(void),?netEnableNetwork@@YAXXZ,0,yes
+1190,0x3E740,0x5503E740,.text,func,,void netFreeMachine(int),?netFreeMachine@@YAXH@Z,0,yes
+1196,0x3F360,0x5503F360,.text,func,,void netPacketClear(struct t_netpacket *),?netPacketClear@@YAXPAUt_netpacket@@@Z,0,yes
+1199,0x3EE90,0x5503EE90,.text,func,,"void netReadAngle(struct t_netpacket *,float * const)",?netReadAngle@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1200,0x3F2C0,0x5503F2C0,.text,func,,"void netReadArray(struct t_netpacket *,void *,int)",?netReadArray@@YAXPAUt_netpacket@@PAXH@Z,0,
+1201,0x3F310,0x5503F310,.text,func,,"void netReadBitArray(struct t_netpacket *,void *,int)",?netReadBitArray@@YAXPAUt_netpacket@@PAXH@Z,0,yes
+1202,0x3F3F0,0x5503F3F0,.text,func,,"void netReadBitSkip(struct t_netpacket *,int)",?netReadBitSkip@@YAXPAUt_netpacket@@H@Z,0,
+1209,0x3EFF0,0x5503EFF0,.text,func,,"void netReadOrigin(struct t_netpacket *,float * const)",?netReadOrigin@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1212,0x3F390,0x5503F390,.text,func,,"void netReadSkip(struct t_netpacket *,int)",?netReadSkip@@YAXPAUt_netpacket@@H@Z,0,
+1214,0x3F210,0x5503F210,.text,func,,"void netReadString(struct t_netpacket *,char *)",?netReadString@@YAXPAUt_netpacket@@PAD@Z,0,yes
+1215,0x3EF70,0x5503EF70,.text,func,,"void netReadVector(struct t_netpacket *,float * const)",?netReadVector@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1219,0x43310,0x55043310,.text,func,,void netRemoveMachine(unsigned short),?netRemoveMachine@@YAXG@Z,0,
+1221,0x3F640,0x5503F640,.text,func,,"void netSend(unsigned short,void *,int)",?netSend@@YAXGPAXH@Z,0,yes
+1222,0x3F730,0x5503F730,.text,func,,void netSetMaxByteRate(float),?netSetMaxByteRate@@YAXM@Z,0,yes
+1224,0x3ECA0,0x5503ECA0,.text,func,,"void netWriteAngle(struct t_netpacket *,float * const)",?netWriteAngle@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1223,0x3EC70,0x5503EC70,.text,func,,"void netWriteAngle(struct t_netpacket *,float)",?netWriteAngle@@YAXPAUt_netpacket@@M@Z,0,yes
+1225,0x3F290,0x5503F290,.text,func,,"void netWriteArray(struct t_netpacket *,void *,int)",?netWriteArray@@YAXPAUt_netpacket@@PAXH@Z,0,
+1226,0x3F2F0,0x5503F2F0,.text,func,,"void netWriteBitArray(struct t_netpacket *,void *,int)",?netWriteBitArray@@YAXPAUt_netpacket@@PAXH@Z,0,yes
+1227,0x3F410,0x5503F410,.text,func,,"void netWriteBitSkip(struct t_netpacket *,int)",?netWriteBitSkip@@YAXPAUt_netpacket@@H@Z,0,yes
+1228,0x3EC30,0x5503EC30,.text,func,,"void netWriteByte(struct t_netpacket *,unsigned char)",?netWriteByte@@YAXPAUt_netpacket@@E@Z,1,yes
+1229,0x3EC30,0x5503EC30,.text,func,,"void netWriteChar(struct t_netpacket *,char)",?netWriteChar@@YAXPAUt_netpacket@@D@Z,1,
+1230,0x3ED30,0x5503ED30,.text,func,,"void netWriteCord(struct t_netpacket *,float,int)",?netWriteCord@@YAXPAUt_netpacket@@MH@Z,0,
+1231,0x3ECD0,0x5503ECD0,.text,func,,"void netWriteFloat(struct t_netpacket *,float)",?netWriteFloat@@YAXPAUt_netpacket@@M@Z,1,yes
+1232,0x3F010,0x5503F010,.text,func,,"void netWriteLinkedLight(struct t_netpacket *,short)",?netWriteLinkedLight@@YAXPAUt_netpacket@@F@Z,1,
+1233,0x3ECD0,0x5503ECD0,.text,func,,"void netWriteLong(struct t_netpacket *,long)",?netWriteLong@@YAXPAUt_netpacket@@J@Z,1,yes
+1234,0x3EDE0,0x5503EDE0,.text,func,,"void netWriteOrigin(struct t_netpacket *,float * const)",?netWriteOrigin@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1235,0x3F010,0x5503F010,.text,func,,"void netWriteSID(struct t_netpacket *,unsigned short)",?netWriteSID@@YAXPAUt_netpacket@@G@Z,1,yes
+1236,0x3EC50,0x5503EC50,.text,func,,"void netWriteShort(struct t_netpacket *,short)",?netWriteShort@@YAXPAUt_netpacket@@F@Z,1,yes
+1237,0x3F3C0,0x5503F3C0,.text,func,,"void netWriteSkip(struct t_netpacket *,int)",?netWriteSkip@@YAXPAUt_netpacket@@H@Z,0,yes
+1238,0x3F0D0,0x5503F0D0,.text,func,,"void netWriteStrID(struct t_netpacket *,unsigned long)",?netWriteStrID@@YAXPAUt_netpacket@@K@Z,0,yes
+1239,0x3F260,0x5503F260,.text,func,,"void netWriteString(struct t_netpacket *,char *)",?netWriteString@@YAXPAUt_netpacket@@PAD@Z,0,yes
+1240,0x3ECF0,0x5503ECF0,.text,func,,"void netWriteVector(struct t_netpacket *,float * const)",?netWriteVector@@YAXPAUt_netpacket@@QAM@Z,0,yes
+1241,0x3EC50,0x5503EC50,.text,func,,"void netWriteWord(struct t_netpacket *,unsigned short)",?netWriteWord@@YAXPAUt_netpacket@@G@Z,1,yes
+1246,0x3D440,0x5503D440,.text,func,,"void nvtClearMark(unsigned char *,int)",?nvtClearMark@@YAXPAEH@Z,0,
+1247,0x3D7F0,0x5503D7F0,.text,func,,"void nvtCmpPacket(unsigned char *,struct t_bitptr *,int)",?nvtCmpPacket@@YAXPAEPAUt_bitptr@@H@Z,0,yes
+1248,0x540F0,0x550540F0,.text,func,,void nvtDelete(unsigned char *),?nvtDelete@@YAXPAE@Z,1,
+1251,0x3E310,0x5503E310,.text,func,,"void nvtGetAngle(unsigned char *,int,float * const)",?nvtGetAngle@@YAXPAEHQAM@Z,0,yes
+1249,0x3E2C0,0x5503E2C0,.text,func,,"void nvtGetAngle2(unsigned char *,int,float * const)",?nvtGetAngle2@@YAXPAEHQAM@Z,0,yes
+1259,0x3DCF0,0x5503DCF0,.text,func,,"void nvtGetOrigin(unsigned char *,int,float * const)",?nvtGetOrigin@@YAXPAEHQAM@Z,0,yes
+1262,0x3E0C0,0x5503E0C0,.text,func,,"void nvtGetStr(unsigned char *,int,char *)",?nvtGetStr@@YAXPAEHPAD@Z,0,
+1264,0x3DC20,0x5503DC20,.text,func,,"void nvtGetVector(unsigned char *,int,float * const)",?nvtGetVector@@YAXPAEHQAM@Z,0,yes
+1270,0x3D650,0x5503D650,.text,func,,"void nvtParsePacket(unsigned char *,struct t_bitptr *,int)",?nvtParsePacket@@YAXPAEPAUt_bitptr@@H@Z,0,yes
+1274,0x3E370,0x5503E370,.text,func,,"void nvtSetAngle(unsigned char *,int,float * const)",?nvtSetAngle@@YAXPAEHQAM@Z,0,yes
+1273,0x3E470,0x5503E470,.text,func,,"void nvtSetAngle(unsigned char *,int,float)",?nvtSetAngle@@YAXPAEHM@Z,0,yes
+1272,0x3E210,0x5503E210,.text,func,,"void nvtSetAngle2(unsigned char *,int,float * const)",?nvtSetAngle2@@YAXPAEHQAM@Z,0,yes
+1275,0x3E080,0x5503E080,.text,func,,"void nvtSetByte(unsigned char *,int,unsigned char)",?nvtSetByte@@YAXPAEHE@Z,2,yes
+1276,0x3E080,0x5503E080,.text,func,,"void nvtSetChar(unsigned char *,int,char)",?nvtSetChar@@YAXPAEHD@Z,2,
+1277,0x3DF50,0x5503DF50,.text,func,,"void nvtSetCord(unsigned char *,int,float,int)",?nvtSetCord@@YAXPAEHMH@Z,0,
+1278,0x3DBC0,0x5503DBC0,.text,func,,"void nvtSetFloat(unsigned char *,int,float)",?nvtSetFloat@@YAXPAEHM@Z,0,
+1279,0x3DB30,0x5503DB30,.text,func,,"void nvtSetLong(unsigned char *,int,long)",?nvtSetLong@@YAXPAEHJ@Z,0,yes
+1280,0x3D3B0,0x5503D3B0,.text,func,,void nvtSetMark(unsigned char *),?nvtSetMark@@YAXPAE@Z,0,
+1281,0x3DD70,0x5503DD70,.text,func,,"void nvtSetOrigin(unsigned char *,int,float * const)",?nvtSetOrigin@@YAXPAEHQAM@Z,0,yes
+1282,0x3E080,0x5503E080,.text,func,,"void nvtSetSByte(unsigned char *,int,char)",?nvtSetSByte@@YAXPAEHD@Z,2,
+1283,0x3E1C0,0x5503E1C0,.text,func,,"void nvtSetShort(unsigned char *,int,short)",?nvtSetShort@@YAXPAEHF@Z,1,yes
+1284,0x3E0F0,0x5503E0F0,.text,func,,"void nvtSetStr(unsigned char *,int,char *)",?nvtSetStr@@YAXPAEHPAD@Z,0,
+1285,0x3DC60,0x5503DC60,.text,func,,"void nvtSetVector(unsigned char *,int,float * const)",?nvtSetVector@@YAXPAEHQAM@Z,0,yes
+1286,0x3E1C0,0x5503E1C0,.text,func,,"void nvtSetWord(unsigned char *,int,unsigned short)",?nvtSetWord@@YAXPAEHG@Z,1,
+1331,0x3F830,0x5503F830,.text,func,,"void protoGetActive(int *,int *)",?protoGetActive@@YAXPAH0@Z,0,
+1338,0x34190,0x55034190,.text,func,,"void pwGetMotionRID(float * const,float * const,float * const,int *,int *,int *,float *,int)",?pwGetMotionRID@@YAXQAM00PAH11PAMH@Z,0,
+1408,0x54580,0x55054580,.text,func,,void sidDelete(int),?sidDelete@@YAXH@Z,0,
+1414,0x54600,0x55054600,.text,func,,"void sidGetParamDrawName(int,int,char *)",?sidGetParamDrawName@@YAXHHPAD@Z,0,
+1415,0x54670,0x55054670,.text,func,,"void sidGetParamKeyName(int,int,char *)",?sidGetParamKeyName@@YAXHHPAD@Z,0,yes
+1420,0x546E0,0x550546E0,.text,func,,"void sidGetParamValueStr(int,int,char *)",?sidGetParamValueStr@@YAXHHPAD@Z,0,
+1425,0x55270,0x55055270,.text,func,,"void sidSetOwnerPID(int,int)",?sidSetOwnerPID@@YAXHH@Z,0,yes
+1426,0x551E0,0x550551E0,.text,func,,"void sidSetParamValueByNameLo(int,char *,short)",?sidSetParamValueByNameLo@@YAXHPADF@Z,0,yes
+1427,0x54790,0x55054790,.text,func,,"void sidSetParamValueLo(int,int,short)",?sidSetParamValueLo@@YAXHHF@Z,0,yes
+1428,0x8D00,0x55008D00,.text,func,,"void sndAIRadius(unsigned long,float)",?sndAIRadius@@YAXKM@Z,0,yes
+1429,0xAA00,0x5500AA00,.text,func,,void sndAddEar(short),?sndAddEar@@YAXF@Z,0,yes
+1430,0x92E0,0x550092E0,.text,func,,"void sndAddSilence(unsigned long,float)",?sndAddSilence@@YAXKM@Z,0,
+1431,0x9340,0x55009340,.text,func,,"void sndAddSoundFromImage(unsigned long,unsigned char *,float,float)",?sndAddSoundFromImage@@YAXKPAEMM@Z,0,yes
+1432,0x9230,0x55009230,.text,func,,"void sndBeginLoop(unsigned long,int)",?sndBeginLoop@@YAXKH@Z,0,yes
+1433,0xAA30,0x5500AA30,.text,func,,void sndClearEarList(void),?sndClearEarList@@YAXXZ,0,
+1434,0x84D0,0x550084D0,.text,func,,void sndClearTracks(void),?sndClearTracks@@YAXXZ,0,yes
+1435,0x9190,0x55009190,.text,func,,"void sndConeAngles(unsigned long,float,float)",?sndConeAngles@@YAXKMM@Z,0,
+1436,0x91C0,0x550091C0,.text,func,,"void sndConeOrientation(unsigned long,float * const)",?sndConeOrientation@@YAXKQAM@Z,0,
+1437,0x9170,0x55009170,.text,func,,"void sndConeOutVolume(unsigned long,float)",?sndConeOutVolume@@YAXKM@Z,0,
+1439,0xBC80,0x5500BC80,.text,func,,void sndDeleteCluster(int),?sndDeleteCluster@@YAXH@Z,0,
+1440,0xADC0,0x5500ADC0,.text,func,,"void sndDirectedMic(float * const,float,float,float)",?sndDirectedMic@@YAXQAMMMM@Z,0,yes
+1441,0x8F40,0x55008F40,.text,func,,void sndDisable(long),?sndDisable@@YAXJ@Z,0,yes
+1442,0x8FD0,0x55008FD0,.text,func,,"void sndDisable(unsigned long,long)",?sndDisable@@YAXKJ@Z,0,
+1443,0x5D980,0x5505D980,.text,func,,void sndEarAbsorbFactor(float),?sndEarAbsorbFactor@@YAXM@Z,18,
+1444,0x8DA0,0x55008DA0,.text,func,,void sndEarAngles(float * const),?sndEarAngles@@YAXQAM@Z,0,yes
+1445,0x8D40,0x55008D40,.text,func,,"void sndEarPosition(float * const,short)",?sndEarPosition@@YAXQAMF@Z,0,yes
+1446,0x8D90,0x55008D90,.text,func,,void sndEarVelocity(float * const),?sndEarVelocity@@YAXQAM@Z,0,
+1447,0x8F30,0x55008F30,.text,func,,void sndEnable(long),?sndEnable@@YAXJ@Z,0,yes
+1448,0x8FB0,0x55008FB0,.text,func,,"void sndEnable(unsigned long,long)",?sndEnable@@YAXKJ@Z,0,
+1449,0x9290,0x55009290,.text,func,,void sndEndLoop(unsigned long),?sndEndLoop@@YAXK@Z,0,yes
+1453,0xB850,0x5500B850,.text,func,,"void sndFrequency(unsigned long,unsigned long)",?sndFrequency@@YAXKK@Z,0,yes
+1456,0xB780,0x5500B780,.text,func,,"void sndGetCameraSoundParams(float * const,float * const,short &)",?sndGetCameraSoundParams@@YAXQAM0AAF@Z,0,
+1460,0x91F0,0x550091F0,.text,func,,"void sndGetDefaultStream(int *,int *)",?sndGetDefaultStream@@YAXPAH0@Z,0,
+1468,0xB910,0x5500B910,.text,func,,"void sndGetPhonemaAnime(unsigned long,short *,short *,float *)",?sndGetPhonemaAnime@@YAXKPAF0PAM@Z,0,
+1475,0xBE30,0x5500BE30,.text,func,,void sndKillAllSounds(void),?sndKillAllSounds@@YAXXZ,0,
+1476,0x5D980,0x5505D980,.text,func,,void sndKillExecutedCmds(unsigned long),?sndKillExecutedCmds@@YAXK@Z,18,
+1477,0x8BC0,0x55008BC0,.text,func,,void sndMute(unsigned long),?sndMute@@YAXK@Z,0,
+1478,0x8350,0x55008350,.text,func,,void sndNewGame(void),?sndNewGame@@YAXXZ,0,
+1480,0x8C30,0x55008C30,.text,func,,"void sndPosition(unsigned long,float * const,short)",?sndPosition@@YAXKQAMF@Z,0,yes
+1481,0xBE60,0x5500BE60,.text,func,,void sndPrintAllSounds(void),?sndPrintAllSounds@@YAXXZ,0,
+1482,0xABE0,0x5500ABE0,.text,func,,void sndPrintTracks(void),?sndPrintTracks@@YAXXZ,0,
+1483,0x8CC0,0x55008CC0,.text,func,,"void sndRadius(unsigned long,float)",?sndRadius@@YAXKM@Z,0,yes
+1484,0xAA20,0x5500AA20,.text,func,,void sndRemoveEar(short),?sndRemoveEar@@YAXF@Z,0,yes
+1485,0x5D980,0x5505D980,.text,func,,"void sndSegmentPosition(unsigned long,float * const,float * const)",?sndSegmentPosition@@YAXKQAM0@Z,18,
+1486,0xBCE0,0x5500BCE0,.text,func,,"void sndSetClass(unsigned long,unsigned char)",?sndSetClass@@YAXKE@Z,0,yes
+1487,0xAAB0,0x5500AAB0,.text,func,,"void sndSetOwner(unsigned long,int)",?sndSetOwner@@YAXKH@Z,0,yes
+1488,0x8A60,0x55008A60,.text,func,,"void sndSetPriority(unsigned long,int)",?sndSetPriority@@YAXKH@Z,0,yes
+1489,0xAA70,0x5500AA70,.text,func,,"void sndSetSense(unsigned long,int)",?sndSetSense@@YAXKH@Z,0,yes
+1490,0xB6E0,0x5500B6E0,.text,func,,void sndSetSystemVolume(float),?sndSetSystemVolume@@YAXM@Z,0,yes
+1492,0x8BE0,0x55008BE0,.text,func,,void sndUnmute(unsigned long),?sndUnmute@@YAXK@Z,0,
+1493,0xA500,0x5500A500,.text,func,,void sndUpdateCluster(unsigned char),?sndUpdateCluster@@YAXE@Z,0,
+1494,0x96D0,0x550096D0,.text,func,,"void sndUpdateStream(struct sndTrack *,int)",?sndUpdateStream@@YAXPAUsndTrack@@H@Z,0,
+1496,0x8C80,0x55008C80,.text,func,,"void sndVelocity(unsigned long,float * const)",?sndVelocity@@YAXKQAM@Z,0,yes
+1498,0x582C0,0x550582C0,.text,func,,"void stCreateEntity(int,unsigned char *)",?stCreateEntity@@YAXHPAE@Z,0,yes
+1500,0x43640,0x55043640,.text,func,,void stGetCmdLine(char *),?stGetCmdLine@@YAXPAD@Z,0,yes
+1506,0x4E2B0,0x5504E2B0,.text,func,,"void stInventoryAddRaw(short,short,unsigned short,int)",?stInventoryAddRaw@@YAXFFGH@Z,0,
+1507,0x4E200,0x5504E200,.text,func,,"void stInventoryCopy(short,short)",?stInventoryCopy@@YAXFF@Z,0,yes
+1508,0x4E010,0x5504E010,.text,func,,"void stInventoryCreate(short,float)",?stInventoryCreate@@YAXFM@Z,0,yes
+1509,0x4E070,0x5504E070,.text,func,,void stInventoryDelete(short),?stInventoryDelete@@YAXF@Z,0,yes
+1513,0x4E0C0,0x5504E0C0,.text,func,,void stInventoryLock(short),?stInventoryLock@@YAXF@Z,0,yes
+1514,0x4E950,0x5504E950,.text,func,,"void stInventorySetMaxWeight(short,float)",?stInventorySetMaxWeight@@YAXFM@Z,0,yes
+1515,0x4E1C0,0x5504E1C0,.text,func,,void stInventoryUnlock(short),?stInventoryUnlock@@YAXF@Z,0,yes
+1516,0x4E350,0x5504E350,.text,func,,"void stInventoryUse(short,short,unsigned short,int)",?stInventoryUse@@YAXFFGH@Z,0,
+1518,0x43620,0x55043620,.text,func,,void stSetCmdLine(char *),?stSetCmdLine@@YAXPAD@Z,0,
+1519,0x43590,0x55043590,.text,func,,void stSetLanguage(int),?stSetLanguage@@YAXH@Z,0,
+1521,0x43680,0x55043680,.text,func,,"void stTimingAdd(int,char *)",?stTimingAdd@@YAXHPAD@Z,0,yes
+1523,0x43920,0x55043920,.text,func,,void stTimingCallRegister(int),?stTimingCallRegister@@YAXH@Z,0,yes
+1524,0x43660,0x55043660,.text,func,,void stTimingClear(int),?stTimingClear@@YAXH@Z,0,
+1526,0x436F0,0x550436F0,.text,func,,"void stTimingPrint(int,float)",?stTimingPrint@@YAXHM@Z,0,
+1527,0x43A70,0x55043A70,.text,func,,void stTimingSetPrintMode(int),?stTimingSetPrintMode@@YAXH@Z,0,
+1556,0x42160,0x55042160,.text,func,,"void svAttach(unsigned short,float)",?svAttach@@YAXGM@Z,0,yes
+1557,0x42700,0x55042700,.text,func,,void svConnect(int),?svConnect@@YAXH@Z,0,
+1558,0x58550,0x55058550,.text,func,,"void svCreateEntity(int,unsigned char *)",?svCreateEntity@@YAXHPAE@Z,0,yes
+1559,0x41A00,0x55041A00,.text,func,,"void svDisconnectMachine(short,int)",?svDisconnectMachine@@YAXFH@Z,0,
+1560,0x428D0,0x550428D0,.text,func,,void svFindServers(void),?svFindServers@@YAXXZ,0,
+1565,0x42040,0x55042040,.text,func,,void svNewFrame(void),?svNewFrame@@YAXXZ,0,
+1575,0x43CC0,0x55043CC0,.text,func,,void svRemoveString(unsigned long),?svRemoveString@@YAXK@Z,0,yes
+1576,0x423B0,0x550423B0,.text,func,,"void svSendMessage(unsigned char,unsigned char,struct t_bitptr *)",?svSendMessage@@YAXEEPAUt_bitptr@@@Z,0,yes
+1577,0x42470,0x55042470,.text,func,,"void svSendSeqMessage(unsigned char,unsigned char,struct t_bitptr *)",?svSendSeqMessage@@YAXEEPAUt_bitptr@@@Z,0,yes
+1578,0x42650,0x55042650,.text,func,,"void svSendUnreliableMessage(unsigned char,unsigned char,struct t_bitptr *)",?svSendUnreliableMessage@@YAXEEPAUt_bitptr@@@Z,0,yes
+1579,0x40190,0x55040190,.text,func,,"void svSetFocus(unsigned short,int,int)",?svSetFocus@@YAXGHH@Z,0,yes
+1582,0x43DA0,0x55043DA0,.text,func,,void svStrFeedback(short),?svStrFeedback@@YAXF@Z,0,yes
+1590,0x66F20,0x55066F20,.text,func,,void sysAddPauseTime(float),?sysAddPauseTime@@YAXM@Z,0,yes
+1603,0x37F50,0x55037F50,.text,func,,"void wldGetSidRB(int,struct VITALENGINE::t_entrbparams *,int *,int)",?wldGetSidRB@@YAXHPAUt_entrbparams@VITALENGINE@@PAHH@Z,0,
+1604,0x30380,0x55030380,.text,func,,"void wldGetSmAngle(int,float * const)",?wldGetSmAngle@@YAXHQAM@Z,0,
+1605,0x303B0,0x550303B0,.text,func,,"void wldGetSmBBox(int,float * const,float * const)",?wldGetSmBBox@@YAXHQAM0@Z,0,yes
+1607,0x32BD0,0x55032BD0,.text,func,,"void wldGetSmList(float * const,float * const,struct struct_list * &)",?wldGetSmList@@YAXQAM0AAPAUstruct_list@@@Z,0,yes
+1608,0x30300,0x55030300,.text,func,,"void wldGetSmOrigin(int,float * const)",?wldGetSmOrigin@@YAXHQAM@Z,0,yes
+1619,0x359A0,0x550359A0,.text,func,,"void wldJointModifyBall(int,int,int,float * const,float,float)",?wldJointModifyBall@@YAXHHHQAMMM@Z,0,
+1620,0x34C00,0x55034C00,.text,func,,"void wldJointModifyHinge(int,int,int,float * const,float * const,float,float)",?wldJointModifyHinge@@YAXHHHQAM0MM@Z,0,
+1621,0x34B90,0x55034B90,.text,func,,void wldJointRemove(int),?wldJointRemove@@YAXH@Z,0,yes
+1622,0x333D0,0x550333D0,.text,func,,void wldLinkRBID(int),?wldLinkRBID@@YAXH@Z,0,yes
+1624,0x32350,0x55032350,.text,func,,void wldNewFrame(void),?wldNewFrame@@YAXXZ,0,
+1625,0x344C0,0x550344C0,.text,func,,void wldPmLinkRBID(int),?wldPmLinkRBID@@YAXH@Z,0,
+1626,0x34550,0x55034550,.text,func,,void wldPmUnlinkRBID(int),?wldPmUnlinkRBID@@YAXH@Z,0,yes
+1627,0x302E0,0x550302E0,.text,func,,"void wldPresetSmLevel(int,int)",?wldPresetSmLevel@@YAXHH@Z,0,yes
+1628,0x38320,0x55038320,.text,func,,void wldRecheckAllLV2(char *),?wldRecheckAllLV2@@YAXPAD@Z,0,
+1629,0x33E00,0x55033E00,.text,func,,void wldRoomLinkEntity(short),?wldRoomLinkEntity@@YAXF@Z,0,yes
+1630,0x33E90,0x55033E90,.text,func,,void wldRoomUnlinkEntity(short),?wldRoomUnlinkEntity@@YAXF@Z,0,yes
+1632,0x33330,0x55033330,.text,func,,void wldSelectGoFirst(struct t_tsindex *),?wldSelectGoFirst@@YAXPAUt_tsindex@@@Z,0,yes
+1633,0x32EC0,0x55032EC0,.text,func,,void wldSelectRemove(int),?wldSelectRemove@@YAXH@Z,0,yes
+1635,0x32EA0,0x55032EA0,.text,func,,"void wldSelectTriags(int,float * const,float * const)",?wldSelectTriags@@YAXHQAM0@Z,0,yes
+1636,0x32F00,0x55032F00,.text,func,,"void wldSelectTriagsEx(float * const,float * const,int *,int,int)",?wldSelectTriagsEx@@YAXQAM0PAHHH@Z,0,yes
+1637,0x38220,0x55038220,.text,func,,void wldSetCellSize(float),?wldSetCellSize@@YAXM@Z,0,yes
+1638,0x38230,0x55038230,.text,func,,"void wldSetFreezeThreshold(float,float)",?wldSetFreezeThreshold@@YAXMM@Z,0,
+1640,0x33460,0x55033460,.text,func,,void wldUnlinkRBID(int),?wldUnlinkRBID@@YAXH@Z,0,yes
+1066,0x37FD0,0x55037FD0,.text,func,,wldGetUnderwaterKind,wldGetUnderwaterKind,0,

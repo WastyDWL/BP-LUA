@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "notes": "Only explicitly executed calls. Negative/no-game and mocked ABI cases do not certify actual game behavior. Presence/aliases or source mentions are not execution proof. Local test scripts and logs were not published; labels retain the type of evidence.",
+  "records": [
+    {
+      "name": "bp.in_game",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "false",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.player.is_alive",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "false",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.player.get_pointer",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.player.get_position",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.player.get_position_meters",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.vehicle.get_current",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.vehicle.get_speed",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.vehicle.get_speed_kmh",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.texture.get_list",
+      "verification_scope": "sandbox",
+      "arguments": "(\"\")",
+      "observed_result": "0",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, empty table (#result == 0) without game textures."
+    },
+    {
+      "name": "bp.texture.find_by_name",
+      "verification_scope": "sandbox",
+      "arguments": "(\"not_a_texture.tga\")",
+      "observed_result": "nil",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.side.get_name",
+      "verification_scope": "sandbox",
+      "arguments": "(999,\"ru\")",
+      "observed_result": "#999",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.dialog.is_active",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "false",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.dialog.is_line_visible",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "false",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.dialog.are_choices_visible",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "false",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, no game/engine data. Assertion in probe."
+    },
+    {
+      "name": "bp.map.add_marker",
+      "verification_scope": "sandbox",
+      "arguments": "(\"qa_marker\", {x=42,z=90,label=\"QA\"})",
+      "observed_result": "true",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, postcondition verified; observed_result is assertion/postcondition, not raw function return."
+    },
+    {
+      "name": "bp.map.get_markers",
+      "verification_scope": "sandbox",
+      "arguments": "()",
+      "observed_result": "true",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, postcondition verified; observed_result is assertion/postcondition, not raw function return."
+    },
+    {
+      "name": "bp.map.remove_marker",
+      "verification_scope": "sandbox",
+      "arguments": "(\"qa_marker\")",
+      "observed_result": "0",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, postcondition verified; observed_result is assertion/postcondition, not raw function return."
+    },
+    {
+      "name": "events.on",
+      "verification_scope": "sandbox",
+      "arguments": "(\"qa_api_event\", callback)",
+      "observed_result": "1",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, postcondition verified; observed_result is assertion/postcondition, not raw function return."
+    },
+    {
+      "name": "events.off",
+      "verification_scope": "sandbox",
+      "arguments": "(\"qa_api_event\", callback)",
+      "observed_result": "1",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Sandbox, postcondition verified; observed_result is assertion/postcondition, not raw function return."
+    },
+    {
+      "name": "log.info",
+      "verification_scope": "sandbox",
+      "arguments": "(\"[API-EVIDENCE] log.info|(\\\"API audit pass\\\")|emitted\")",
+      "observed_result": "emitted",
+      "script": "api-probe.lua (local QA, not included)",
+      "log": "api-probe.log (local QA, not included)",
+      "detail": "Exact emitted marker observed in session log; not a return value."
+    },
+    {
+      "name": "bp.player.get_position_meters",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "1857.44, 2.32, 5969.18 (numeric xyz)",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "10 rounds, logged game position in meters. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "bp.player.get_health",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "number",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Lua assertion in game probe; no precise health value in this stress log. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "bp.player.get_money",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "number",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Lua assertion in game probe; no precise money value in this stress log. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "bp.texture.get_list",
+      "verification_scope": "actual_game",
+      "arguments": "(\"\")",
+      "observed_result": "2609 materials, 2598 named",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Assert non-empty table and named entries; actual game log provides counts. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "bp.in_game",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "true when player loaded; false branch before load",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Gate for gameplay rounds; pre-game new game request observed. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "events.on",
+      "verification_scope": "actual_game",
+      "arguments": "(\"frame\", callback), (\"game_start\", callback), (\"shutdown\", callback)",
+      "observed_result": "6000 gameplay frames, lifecycle callbacks",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Callbacks ran; 10 rounds completed. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "host.reload",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "9 completed reload cycles",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Rounds 0 to 9, epoch transitions in log. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "log.info",
+      "verification_scope": "actual_game",
+      "arguments": "(\"[RUST-QA] ...\")",
+      "observed_result": "log markers emitted",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Recorded log output. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "mem.process",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "lua_allocs=0; lua_alloc_bytes=0 before/after probe",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Assertions and logged allocation counter; final game stress PASS. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "mem.alloc",
+      "verification_scope": "actual_game",
+      "arguments": "(2048)",
+      "observed_result": "lua_alloc_bytes==2048",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Script checks allocation bytes after call. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "mem.free",
+      "verification_scope": "actual_game",
+      "arguments": "(probe)",
+      "observed_result": "lua_alloc_bytes==0",
+      "script": "qa_smoke.lua (local QA, not included)",
+      "log": "bp-lua.log.before-studio-20261225-042143 (local QA, not included)",
+      "detail": "Script frees exact allocation and checks bytes; final game stress PASS. Previous isolated Steam QA; not a new game run in this audit."
+    },
+    {
+      "name": "bp.game.sideGetEnemyCount__i",
+      "verification_scope": "native_test",
+      "arguments": "(5)",
+      "observed_result": "105",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked native function, actual x86 ABI call."
+    },
+    {
+      "name": "bp.game.sideGetEnemyCount__ii",
+      "verification_scope": "native_test",
+      "arguments": "(5,6)",
+      "observed_result": "5006",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked native function, actual x86 ABI call."
+    },
+    {
+      "name": "bp.game.sideGetEnemyCount_with_integer",
+      "verification_scope": "native_test",
+      "arguments": "(2)",
+      "observed_result": "102",
+      "script": "test_api.cpp (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Readable alias invoked through mock x86 ABI."
+    },
+    {
+      "name": "bp.game.sideGetEnemyCount_with_integer_and_integer",
+      "verification_scope": "native_test",
+      "arguments": "(4,5)",
+      "observed_result": "4005",
+      "script": "test_api.cpp (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Readable alias invoked through mock x86 ABI."
+    },
+    {
+      "name": "bp.game.hpAddExperience",
+      "verification_scope": "native_test",
+      "arguments": "(3,2.5)",
+      "observed_result": "mock observed id=3, amount=2.5",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked x86 ABI argument test."
+    },
+    {
+      "name": "bp.game.t_player.SelectWeapon",
+      "verification_scope": "native_test",
+      "arguments": "(mock_object,7)",
+      "observed_result": "mock_object first i32 == 7",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked x86 thiscall invocation; not game behavior."
+    },
+    {
+      "name": "bp.vital.stGetPause",
+      "verification_scope": "native_test",
+      "arguments": "()",
+      "observed_result": "1",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked x86 ABI return."
+    },
+    {
+      "name": "bp.vital.sidGetMass",
+      "verification_scope": "native_test",
+      "arguments": "(2)",
+      "observed_result": "4.5",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Mocked x86 ABI return."
+    },
+    {
+      "name": "bp.game.hpGetExperience",
+      "verification_scope": "native_test",
+      "arguments": "(1)",
+      "observed_result": "controlled missing-symbol error",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Negative case only, no game/native function executed."
+    },
+    {
+      "name": "bp.player.money",
+      "verification_scope": "native_test",
+      "arguments": "()",
+      "observed_result": "controlled missing-player error",
+      "script": "t_api.lua (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "Negative case only, no actual player."
+    },
+    {
+      "name": "bp.player.get_position",
+      "verification_scope": "native_test",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "test_api.cpp (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "No player provider."
+    },
+    {
+      "name": "bp.vehicle.get_speed",
+      "verification_scope": "native_test",
+      "arguments": "()",
+      "observed_result": "nil",
+      "script": "test_api.cpp (local QA, not included)",
+      "log": "native-api.log (local QA, not included)",
+      "detail": "No player provider."
+    },
+    {
+      "name": "bp.in_game",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "true across 25 × 90 active frames plus baseline",
+      "script": "supervisor.lua (local QA, not included)",
+      "log": "complete-game.log (local QA, not included)",
+      "detail": "The game-active check was used by the supervisor every frame; no feature-specific assertions."
+    },
+    {
+      "name": "events.on",
+      "verification_scope": "actual_game",
+      "arguments": "(\"frame\", callback), (\"shutdown\", callback)",
+      "observed_result": "26 active frame milestones; shutdown callbacks during 25 reloads",
+      "script": "supervisor.lua (local QA, not included)",
+      "log": "complete-game.log (local QA, not included)",
+      "detail": "Callback execution observed; actual isolated Steam game."
+    },
+    {
+      "name": "host.reload",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "25 successful hot reload transitions",
+      "script": "supervisor.lua (local QA, not included)",
+      "log": "complete-game.log (local QA, not included)",
+      "detail": "Every staged mod subsequently logged loaded; no game process exit before completion."
+    },
+    {
+      "name": "log.info",
+      "verification_scope": "actual_game",
+      "arguments": "(\"[SOLO-QA] ...\")",
+      "observed_result": "26 FRAME PASS markers, 25 RELOAD markers",
+      "script": "supervisor.lua (local QA, not included)",
+      "log": "complete-game.log (local QA, not included)",
+      "detail": "Exact observed markers; actual game."
+    },
+    {
+      "name": "mem.process",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "Lua allocation counters 0..5 across stages; subsequent zero stages observed",
+      "script": "supervisor.lua (local QA, not included)",
+      "log": "complete-game.log (local QA, not included)",
+      "detail": "Active mod allocation counts are not leak proof. This run does not assert every allocation freed at final process exit."
+    },
+    {
+      "name": "bp.vital.clGetEntityAnimParams",
+      "verification_scope": "actual_game",
+      "arguments": "(97, pos_buffer, angle_buffer, morph_buffer, 16, lod_buffer)",
+      "observed_result": "1; 16 morph records emitted",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Exact native call in anim_dump snapshot; log [anim_dump] #97 enpc ... ret 1 | records 0..15. Buffers allocated by mod; address values not printed."
+    },
+    {
+      "name": "bp.entity.sid",
+      "verification_scope": "actual_game",
+      "arguments": "(NPC pointer for id=97)",
+      "observed_result": "2150",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Exact legacy helper called in snapshot string format; SID printed. No assertion about readable alias invocation."
+    },
+    {
+      "name": "bp.entity.name",
+      "verification_scope": "actual_game",
+      "arguments": "(NPC pointer for id=97)",
+      "observed_result": "Начальник автобусной остановки в ПС",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Exact legacy helper called in snapshot format; name printed. No assertion about readable alias invocation."
+    },
+    {
+      "name": "bp.entity.each",
+      "verification_scope": "actual_game",
+      "arguments": "(\"enpc\")",
+      "observed_result": "yielded id=97 and NPC pointer",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Log proves loop yielded this entity; no claim about exhaustive enumeration."
+    },
+    {
+      "name": "bp.entity.distance",
+      "verification_scope": "actual_game",
+      "arguments": "(NPC pointer id=97, player pointer)",
+      "observed_result": "<= 15 * bp.known.world_unit",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Snapshot only executed within this radius. Exact distance was not logged."
+    },
+    {
+      "name": "bp.player.ptr",
+      "verification_scope": "actual_game",
+      "arguments": "()",
+      "observed_result": "non-nil player pointer",
+      "script": "main.lua (local QA, not included)",
+      "log": "02-anim_dump.log (local QA, not included)",
+      "detail": "Guard in scan returned only when player pointer existed; NPC snapshot logged. Exact pointer not printed."
+    }
+  ]
+}

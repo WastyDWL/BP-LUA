@@ -1,0 +1,4 @@
+stb_image.h (v2.30), stb_truetype.h (v1.26), stb_rect_pack.h — Sean Barrett, https://github.com/nothings/stb
+Public domain / MIT (dual licensed, see the end of each header).
+stb_truetype.h and stb_rect_pack.h are the Dear ImGui copies (imstb_*.h) with small upstream bug fixes,
+marked [DEAR IMGUI] inside the files.

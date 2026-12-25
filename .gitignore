@@ -1,0 +1,23 @@
+# Build outputs and private runtime data
+/build*/
+/target/
+/core-rust/target/
+/.vs/
+/.vscode/
+/.claude/
+*.exe
+*.dll
+*.asi
+*.pdb
+*.lib
+*.exp
+*.obj
+*.zip
+*.log
+*.luac
+__pycache__/
+**/save/
+**/saves/
+mods/singleplayer/modern_ui/ui/
+.env
+.env.*

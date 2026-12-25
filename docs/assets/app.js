@@ -44,9 +44,10 @@
     $(group).append(card);
   }
   examples.tutorials.forEach(x=>renderExample(x,'tutorials'));examples.modExamples.forEach(x=>renderExample(x,'mod-examples'));
-  (window.BP_LUA_MODS||[]).forEach((m,i)=>{
-    const card=element('article','mod-card'),meta=element('div','mod-meta');append(meta,element('span','mod-index',String(i+1).padStart(2,'0')),element('span','soft-pill','Официальный'));
-    append(card,meta,element('h3','',m.title),element('p','',m.summary),element('p','mod-controls',m.controls),element('p','mod-note',m.note));$('official-mods').append(card);
+  let officialIndex=0;
+  (window.BP_LUA_MODS||[]).forEach(m=>{
+    const card=element('article','mod-card'),meta=element('div','mod-meta');if(m.experimental){meta.append(element('span','soft-pill warning','Экспериментальный комплект'));}else{append(meta,element('span','mod-index',String(++officialIndex).padStart(2,'0')),element('span','soft-pill','Официальный'));}
+    append(card,meta,element('h3','',m.title),element('p','',m.summary),element('p','mod-controls',m.controls),element('p','mod-note',m.note));if(m.source){const a=element('a','text-link','Исходники комплекта ↗');a.href='https://github.com/WastyDWL/BP-LUA/tree/main/'+m.source;a.target='_blank';a.rel='noopener';card.append(a);} $(m.experimental?'experimental-mods':'official-mods').append(card);
   });
   const db=window.BP_LUA_WIKI;
   if(!db || !Array.isArray(db.entries)) { $('catalog-alert').hidden=false; $('result-count').textContent='Каталог недоступен'; return; }

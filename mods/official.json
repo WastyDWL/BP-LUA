@@ -24,17 +24,6 @@
       "note": "Совместим с GTA V HUD, который отдельно отвечает за игровой HUD и диалоги. Включено собственное оформление двух интерфейсных атласов; файлы игры не заменяются на диске."
     },
     {
-      "id": "car_thief",
-      "title": "Угонщик — задания и отмычки",
-      "modules": [
-        "car_thief",
-        "lockpick"
-      ],
-      "summary": "Персонаж-угонщик, задания на доставку машин, покупка отмычек и мини-игра взлома автомобильных замков.",
-      "controls": "При первом запуске выберите место в игре, в консоли BP-Lua (/) введите CARTHIEF here; затем поговорите с угонщиком. Замки открываются через обычное действие взаимодействия; в мини-игре Space/ЛКМ/E, Esc — отмена.",
-      "note": "lockpick — обязательный внутренний компонент этого комплекта, не отдельный официальный мод. Для отображения отмычек в новом инвентаре рекомендуется Modern UI; GTA V HUD улучшает отображение диалогов."
-    },
-    {
       "id": "gunplay",
       "title": "Gunplay — хитмаркеры",
       "modules": [
@@ -48,8 +37,6 @@
   "modules": [
     "gta_hud",
     "modern_ui",
-    "car_thief",
-    "lockpick",
     "gunplay"
   ],
   "experimental": [
@@ -61,7 +48,7 @@
       "enabled_by_default": false,
       "activation": "RAGDOLL on",
       "disable": "RAGDOLL off",
-      "note": "В разработке; не относится к официально поддерживаемым четырём модам. Включайте только для тестирования в отдельной копии игры."
+      "note": "В разработке; не относится к официально поддерживаемым трём модам. Включайте только для тестирования в отдельной копии игры."
     },
     {
       "id": "carjack",
@@ -76,6 +63,35 @@
         "main.lua"
       ],
       "note": "Не входит в официальный набор, устанавливается только отдельно для тестирования. Угонщик и отмычки остаются официальными."
+    },
+    {
+      "id": "car_thief",
+      "title": "Угонщик и отмычки",
+      "status": "experimental",
+      "built_into_core": false,
+      "enabled_by_default": false,
+      "modules": [
+        "car_thief",
+        "lockpick"
+      ],
+      "assets": {
+        "car_thief": [
+          "main.lua",
+          "thief_marker.png"
+        ],
+        "lockpick": [
+          "main.lua",
+          "lockpick.png",
+          "lp_driver_pin.png",
+          "lp_housing.png",
+          "lp_key_pin.png",
+          "lp_pick.png",
+          "lp_plug.png",
+          "lp_spring.png",
+          "lp_wrench.png"
+        ]
+      },
+      "note": "Экспериментальный комплект; задания и мини-игра замков, устанавливается отдельно, не входит в официальный набор."
     }
   ],
   "assets": {
@@ -86,21 +102,6 @@
       "main.lua",
       "ui/hud3_g.tga",
       "ui/hud3_b.tga"
-    ],
-    "car_thief": [
-      "main.lua",
-      "thief_marker.png"
-    ],
-    "lockpick": [
-      "main.lua",
-      "lockpick.png",
-      "lp_driver_pin.png",
-      "lp_housing.png",
-      "lp_key_pin.png",
-      "lp_pick.png",
-      "lp_plug.png",
-      "lp_spring.png",
-      "lp_wrench.png"
     ],
     "gunplay": [
       "main.lua"

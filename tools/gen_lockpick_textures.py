@@ -2,7 +2,7 @@
 
 Процедурные (Pillow): шлифованный металл — шум, растянутый вдоль направления шлифовки; объём — градиент
 поперёк цилиндрической детали с бликом. Запуск: python tools/gen_lockpick_textures.py
-Картинки пишутся в mods/singleplayer/lockpick/ (lp_*.png).
+Картинки пишутся в mods/experimental/lockpick/ (lp_*.png).
 """
 import math
 import os
@@ -10,7 +10,7 @@ import random
 
 from PIL import Image, ImageDraw, ImageFilter
 
-OUT = os.path.join(os.path.dirname(__file__), "..", "mods", "singleplayer", "lockpick")
+OUT = os.path.join(os.path.dirname(__file__), "..", "mods", "experimental", "lockpick")
 random.seed(7)
 
 

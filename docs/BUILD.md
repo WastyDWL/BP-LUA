@@ -1,6 +1,6 @@
 # Сборка BP-LUA из исходников
 
-Игрокам сборка не нужна: [готовый RC1 с ASI Loader и Lua](https://github.com/WastyDWL/BP-LUA/releases/download/v0.1.0-rc.1/BP-LUA-0.1.0-rc.1-Windows-x86.zip).
+Игрокам сборка не нужна: [установщик EXE](https://github.com/WastyDWL/BP-LUA/releases/download/v0.1.0-rc.1/BP-LUA-Setup-0.1.0-rc.1.exe) или [готовый RC1 с ASI Loader и Lua](https://github.com/WastyDWL/BP-LUA/releases/download/v0.1.0-rc.1/BP-LUA-0.1.0-rc.1-Windows-x86.zip).
 
 Ядро рассчитано на Windows x86 (32-битную игру). BP-LUA — гибридный проект. Rust обрабатывает часть инфраструктуры: жизненный цикл Lua-модов, события, конфигурацию и управление ресурсами. C++ пока реализует значительную часть взаимодействия с движком: хуки, Lua C API, вызовы нативных функций, Direct3D 9 и игровые подсистемы. Полный перенос на Rust не завершён.
 

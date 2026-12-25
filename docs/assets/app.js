@@ -32,8 +32,8 @@
   const examples=window.BP_LUA_EXAMPLES||{tutorials:[],modExamples:[]};
   const indexedExamples=new Map();
   function renderExample(x,group){
-    const card=element('article','example-card'); card.id='example-'+x.id;
-    const header=element('div','example-head');append(header,element('h3','',x.title),element('span','soft-pill '+(x.standalone?'':'warning'),x.standalone?'Учебный код':'Фрагмент'));append(card,header);
+    const card=element('details','example-card'); card.id='example-'+x.id;card.dataset.difficulty=x.difficulty||'beginner';
+    const level={beginner:'Начальный',intermediate:'Средний',advanced:'Продвинутый'}[card.dataset.difficulty];const header=element('summary','example-head');append(header,element('span','recipe-title',x.title),element('span','soft-pill level-'+card.dataset.difficulty,level));append(card,header);
     append(card,element('p','',x.goal),element('div','mini-label',x.scope));
     const dl=element('dl','example-facts');
     [['Где',x.where],['Как работает',x.flow],['Параметры',x.inputs],['Результат',x.result],['Ограничение',x.caveat]].forEach(([k,v])=>{const row=element('div','fact');append(row,element('dt','',k),element('dd','',v));append(dl,row);});append(card,dl);
@@ -44,6 +44,8 @@
     $(group).append(card);
   }
   examples.tutorials.forEach(x=>renderExample(x,'tutorials'));examples.modExamples.forEach(x=>renderExample(x,'mod-examples'));
+  function recipeFilter(selectId,group,countId){const sel=$(selectId);const apply=()=>{let n=0;for(const c of $(group).children){c.hidden=sel.value!=='all'&&sel.value!==c.dataset.difficulty;if(!c.hidden)n++;}$(countId).textContent=n+' из '+$(group).children.length+' примеров';};sel.addEventListener('change',apply);apply();return apply;}
+  const filterTutorials=recipeFilter('tutorial-level','tutorials','tutorial-count'),filterSources=recipeFilter('source-level','mod-examples','source-count');
   let officialIndex=0;
   (window.BP_LUA_MODS||[]).forEach(m=>{
     const card=element('article','mod-card'),meta=element('div','mod-meta');if(m.experimental){meta.append(element('span','soft-pill warning','Экспериментальный комплект'));}else{append(meta,element('span','mod-index',String(++officialIndex).padStart(2,'0')),element('span','soft-pill','Официальный'));}
@@ -139,7 +141,7 @@
   function showPage(id){activePage=id;for(const key of pages)$(key).hidden=key!==id;document.querySelectorAll('#sidebar nav a').forEach(a=>{const h=a.getAttribute('href');const active=h===location.hash||h==='#'+id&&(!location.hash||location.hash.startsWith('#example-')||location.hash.startsWith('#api/'));a.classList.toggle('nav-active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});$('sidebar').classList.remove('open');$('nav-toggle').setAttribute('aria-expanded','false');window.scrollTo(0,0);}
   $('nav-toggle').addEventListener('click',()=>{const open=$('sidebar').classList.toggle('open');$('nav-toggle').setAttribute('aria-expanded',String(open));});
   for(const name of [...new Set(all.map(e=>e.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru')))$('category-nav').append(link(name,'#api-category/'+encodeURIComponent(name)));
-  function route(){const hash=location.hash||'#top';if(hash.startsWith('#api/')){showPage('api');readHash();return;}if(hash.startsWith('#api-family/')||hash.startsWith('#api-category/')){showPage('api');const isFamily=hash.startsWith('#api-family/');let value;try{value=decodeURIComponent(hash.slice(hash.indexOf('/')+1));}catch(_){return;}Object.assign(state,{query:'',family:isFamily?value:'all',category:isFamily?'all':value,status:'all',selected:null,page:0});$('api-search').value='';$('api-family').value=state.family;$('api-status').value='all';categories();filter();return;}if(hash.startsWith('#example-')){const target=$(hash.slice(1));if(target){showPage(target.closest('section').id);target.scrollIntoView({block:'start'});return;}}const id=hash.slice(1);showPage(pages.includes(id)?id:'top');if(id==='api'){Object.assign(state,{query:'',family:'all',category:'all',status:'all',selected:null,page:0});$('api-search').value='';$('api-family').value='all';$('api-status').value='all';categories();filter();}}
+  function route(){const hash=location.hash||'#top';if(hash.startsWith('#api/')){showPage('api');readHash();return;}if(hash.startsWith('#api-family/')||hash.startsWith('#api-category/')){showPage('api');const isFamily=hash.startsWith('#api-family/');let value;try{value=decodeURIComponent(hash.slice(hash.indexOf('/')+1));}catch(_){return;}Object.assign(state,{query:'',family:isFamily?value:'all',category:isFamily?'all':value,status:'all',selected:null,page:0});$('api-search').value='';$('api-family').value=state.family;$('api-status').value='all';categories();filter();return;}if(hash.startsWith('#example-')){const target=$(hash.slice(1));if(target){const section=target.closest('section').id;if(section==='examples'){$('tutorial-level').value='all';filterTutorials();}else{$('source-level').value='all';filterSources();}showPage(section);target.open=true;target.scrollIntoView({block:'start'});return;}}const id=hash.slice(1);showPage(pages.includes(id)?id:'top');if(id==='api'){Object.assign(state,{query:'',family:'all',category:'all',status:'all',selected:null,page:0});$('api-search').value='';$('api-family').value='all';$('api-status').value='all';categories();filter();}}
   window.addEventListener('hashchange',route);
   categories();filter();route();
 })();

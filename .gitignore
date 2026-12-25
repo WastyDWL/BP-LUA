@@ -21,3 +21,6 @@ __pycache__/
 mods/singleplayer/modern_ui/ui/
 .env
 .env.*
+
+/installer-rust/payload/
+/installer-rust/target/

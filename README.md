@@ -40,7 +40,7 @@ RC1 — предварительная версия для Windows x86 и оди
 ## Для модмейкеров
 
 - [Документация BP-LUA](https://wastydwl.github.io/BP-LUA/) — справочник API, параметры функций и примеры из реальных модов.
-- [BP-LUA Compiler](https://github.com/WastyDWL/BP-LUA-Compiler/releases) — редактор и компилятор Lua со встроенной проверкой кода.
+- [BP-LUA Compiler](https://github.com/WastyDWL/BP-LUA-Compiler/releases) — редактор Lua-модов с автодополнением Lua, BP-LUA и встроенного LÖVE, проектами и живой проверкой кода. [Руководство по редактору](https://github.com/WastyDWL/BP-LUA-Compiler/blob/main/docs/usage.md).
 - [Сборка ядра из исходников](docs/BUILD.md).
 - [Из чего состоит ядро и что ещё переносится на Rust](docs/ARCHITECTURE.md).
 

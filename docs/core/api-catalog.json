@@ -2008,6 +2008,161 @@
       "line": 47,
       "verification_scopes": [],
       "runtime_evidence": []
+    },
+    {
+      "name": "bp.cinematics.list",
+      "signature": "bp.cinematics.list(kind) -> table | nil, reason",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Список зарегистрированных RF2 или AVI с результатом проверки. kind = «rf2» или «avi». Читает папки и заголовки; не вызывайте каждый кадр.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [
+        {
+          "name": "kind",
+          "type": "string: rf2 | avi"
+        }
+      ],
+      "returns": "table / nil, string",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.play_rf2",
+      "signature": "bp.cinematics.play_rf2(id) -> boolean, reason?",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Ставит в очередь RF2-сцену, зарегистрированную BP-LUA-SCENE.INI. ID без SCENE- или полное имя папки. Нативный вызов произойдёт на следующем кадре; SMID проверяется и загружается.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [
+        {
+          "name": "id",
+          "type": "string"
+        }
+      ],
+      "returns": "boolean, string?",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.play_avi",
+      "signature": "bp.cinematics.play_avi(filename) -> boolean, reason?",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Ставит в очередь AVI (WMV3) из AVI/BP-LUA/. При подготовке и показе приобретает собственную паузу мира и захват ввода; освобождает после окончания или Esc. true — принятие запроса, не завершение.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [
+        {
+          "name": "filename",
+          "type": "string (*.avi)"
+        }
+      ],
+      "returns": "boolean, string?",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.state",
+      "signature": "bp.cinematics.state() -> state, kind?, id?",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Текущее состояние: idle, menu, queued, loading или playing. Тип и ID возвращаются при подготовке и воспроизведении.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [],
+      "returns": "string, string?, string?",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.is_busy",
+      "signature": "bp.cinematics.is_busy() -> boolean",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). true, когда открыт каталог, есть очередь, подготовка или воспроизведение. Используйте перед созданием триггера.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [],
+      "returns": "boolean",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.stop_avi",
+      "signature": "bp.cinematics.stop_avi() -> boolean, reason?",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Отменяет ожидающий или текущий AVI. Только собственный просмотр, без остановки произвольной RF2-сцены.",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "sandbox"
+      ],
+      "parameters": [],
+      "returns": "boolean, string?",
+      "runtime_evidence": [
+        {
+          "verification_scope": "sandbox",
+          "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus."
+        }
+      ]
+    },
+    {
+      "name": "bp.cinematics.status",
+      "signature": "bp.cinematics.status() -> string, boolean",
+      "description": "Экспериментальный Cutscene Viewer 0.1.3 (дополнение к BP-LUA RC1). Текущее текстовое состояние и флаг ошибки (последняя диагностика просмотрщика).",
+      "category": "Кат-сцены (дополнение)",
+      "status": "companion_experimental",
+      "requires": "Cutscene Viewer 0.1.3",
+      "callable": true,
+      "verified_runtime": false,
+      "verification_scopes": [],
+      "parameters": [],
+      "returns": "string, boolean",
+      "runtime_evidence": []
     }
   ],
   "advanced": [
@@ -144768,6 +144923,67 @@
       "verified_runtime": false,
       "verification_scopes": [],
       "runtime_evidence": []
+    },
+    {
+      "name": "cutscene.available",
+      "signature": "cutscene.available() -> boolean",
+      "description": "Проверяет доступность нативного хука RF2; true не означает, что безопасно начать сцену.",
+      "category": "Кат-сцены (ядро)",
+      "level": "advanced",
+      "status": "documented_source",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "actual_game"
+      ],
+      "parameters": [],
+      "returns": "boolean",
+      "source": "core/game/hooks.cpp",
+      "runtime_evidence": [
+        {
+          "verification_scope": "actual_game",
+          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus."
+        }
+      ]
+    },
+    {
+      "name": "cutscene.play",
+      "signature": "cutscene.play(id, smid, spawn, flags)",
+      "description": "Запускает нативную RF2-сцену по ID без SCENE-. Требует уже загруженный SMID. spawn=-1 не перемещает игрока в точку миссии; flags=0 — проверенный режим. Не вызывает AVI. Предпочтителен bp.cinematics.play_rf2: он валидирует файлы, сюжет и карту.",
+      "category": "Кат-сцены (ядро)",
+      "level": "advanced",
+      "status": "documented_source",
+      "callable": true,
+      "verified_runtime": true,
+      "verification_scopes": [
+        "actual_game"
+      ],
+      "parameters": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "smid",
+          "type": "integer"
+        },
+        {
+          "name": "spawn",
+          "type": "integer (-1)"
+        },
+        {
+          "name": "flags",
+          "type": "integer (0)"
+        }
+      ],
+      "returns": "void",
+      "source": "core/game/hooks.cpp",
+      "runtime_evidence": [
+        {
+          "verification_scope": "actual_game",
+          "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus."
+        }
+      ]
     }
   ],
   "discovered": [
@@ -156791,8 +157007,8 @@
     }
   ],
   "counts": {
-    "public": 124,
-    "advanced": 2814,
+    "public": 131,
+    "advanced": 2816,
     "sdk_exact_callable": 2514,
     "sdk_named_callable": 2514,
     "sdk_abi_type_match": 2508,

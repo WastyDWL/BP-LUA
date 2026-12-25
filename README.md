@@ -31,6 +31,8 @@ RC1 — предварительная версия для Windows x86 и оди
 
 ## Экспериментальные моды
 
+- [Cutscene Viewer 0.1.3](mods/experimental/cutscene_viewer) — RF2 и AVI, [API и примеры триггеров](https://wastydwl.github.io/BP-LUA/#cinematics).
+
 - [Рэгдолл](https://github.com/WastyDWL/BP-LUA/releases/download/ragdoll-experimental-v0.1.0/BP-LUA-Ragdoll-Experimental.zip) — физическое падение погибших персонажей. Отключён по умолчанию в ядре; архив включает отдельный мод для активации.
 - [Угонщик и отмычки](mods/experimental/car_thief) — задания на доставку машин и вскрытие замков.
 - [Угон транспорта с водителем](mods/experimental/carjack) — отдельная механика взаимодействия с водителем.

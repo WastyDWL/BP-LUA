@@ -1,7 +1,7 @@
 // Ввод для интерфейсов: сообщения окна игры -> события Lua в стиле LÖVE, и захват ввода (ui.capture).
 //
 // Как игра читает ввод (разбор vital.dll): мышь — DirectInput, SetCooperativeLevel(hwnd, EXCLUSIVE|FOREGROUND),
-// формат c_dfDIMouse, устройство в глобале vital.dll+0x440DAE4; клавиатура — GetAsyncKeyState/GetKeyState/
+// формат c_dfDIMouse, глобал устройства проверяется по сигнатуре SDK/Steam; клавиатура — GetAsyncKeyState/GetKeyState/
 // GetKeyboardState. Пока захват включён:
 //   * мышь DirectInput отпускается (Unacquire), Acquire игры — пустышка, GetDeviceState/GetDeviceData отдают нули;
 //   * GetAsyncKeyState/GetKeyState/GetKeyboardState в таблицах импорта game.dll и vital.dll отдают «ничего не нажато»;
@@ -14,6 +14,7 @@
 #include "log.h"
 #include "lua_host.h"
 #include "platform.h"
+#include "mouse_layout.h"
 
 #ifndef NOMINMAX
 #define NOMINMAX
@@ -257,7 +258,50 @@ DevFn0      o_acquire = nullptr, o_unacquire = nullptr;
 DevGetState o_getstate = nullptr;
 DevGetData  o_getdata = nullptr;
 void**      g_di_vtbl = nullptr;
-const uintptr_t kVitalMouseDevRva = 0x440DAE4;   // vital.dll: IDirectInputDevice* мыши (SetCooperativeLevel 5)
+// SDK and Steam have different offsets; derive only from verified layouts.
+uintptr_t resolve_mouse_slot(HMODULE module) {
+    const uintptr_t base = reinterpret_cast<uintptr_t>(module);
+    IMAGE_DOS_HEADER dos{};
+    if (!plat::safe_read(base, &dos, sizeof dos) || dos.e_magic != IMAGE_DOS_SIGNATURE ||
+        dos.e_lfanew < static_cast<LONG>(sizeof dos) || dos.e_lfanew > 0x100000) return 0;
+    IMAGE_NT_HEADERS32 nt{};
+    if (!plat::safe_read(base + static_cast<uintptr_t>(dos.e_lfanew), &nt, sizeof nt) ||
+        nt.Signature != IMAGE_NT_SIGNATURE || nt.FileHeader.Machine != IMAGE_FILE_MACHINE_I386 ||
+        nt.OptionalHeader.Magic != IMAGE_NT_OPTIONAL_HDR32_MAGIC) return 0;
+    const uint32_t size = nt.OptionalHeader.SizeOfImage;
+    uintptr_t result=0;
+    for (const auto& layout : mouse_layout::known) {
+        uint8_t bytes[mouse_layout::signature_size]{};
+        if (layout.instruction_rva > size || sizeof bytes > size - layout.instruction_rva) continue;
+        if (!plat::safe_read(base + layout.instruction_rva, bytes, sizeof bytes)) continue;
+        if (!mouse_layout::matches(bytes, sizeof bytes, base, size, layout)) continue;
+        if (result) return 0; // ambiguous
+        result = base + layout.slot_rva;
+    }
+    return result;
+}
+bool executable_method(void* method) {
+    if (!method) return false;
+    MEMORY_BASIC_INFORMATION mbi{};
+    if (!VirtualQuery(method, &mbi, sizeof mbi) || mbi.State != MEM_COMMIT ||
+        (mbi.Protect & (PAGE_GUARD | PAGE_NOACCESS))) return false;
+    const DWORD p = mbi.Protect & 0xFF;
+    if (p != PAGE_EXECUTE && p != PAGE_EXECUTE_READ && p != PAGE_EXECUTE_READWRITE && p != PAGE_EXECUTE_WRITECOPY) return false;
+    HMODULE owner=nullptr;
+    return GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                              reinterpret_cast<LPCSTR>(method), &owner) != FALSE;
+}
+bool checked_mouse_vtable(void* dev, void*** table) {
+    if (!dev || !table) return false;
+    void** vt=nullptr;
+    void* slots[11]{};
+    if (!plat::safe_read(reinterpret_cast<uintptr_t>(dev), &vt, sizeof vt) || !vt ||
+        !plat::safe_read(reinterpret_cast<uintptr_t>(vt), slots, sizeof slots)) return false;
+    if (g_di_vtbl && vt != g_di_vtbl) return false;
+    for (unsigned i=7;i<=10;++i) if (!executable_method(slots[i])) return false;
+    *table=vt;
+    return true;
+}
 
 HRESULT __stdcall h_acquire(void* self) { return g_captured ? S_OK : o_acquire(self); }
 HRESULT __stdcall h_getstate(void* self, DWORD cb, void* data) {
@@ -312,9 +356,19 @@ HRESULT __stdcall h_getdata(void* self, DWORD cb, void* rg, DWORD* inout, DWORD 
 void* mouse_device() {
     HMODULE v = GetModuleHandleA("vital.dll");
     if (!v) return nullptr;
-    uint32_t dev = 0;
-    if (!plat::safe_read((uintptr_t)v + kVitalMouseDevRva, &dev, 4)) return nullptr;
-    return (void*)(uintptr_t)dev;
+    static HMODULE verified_module = nullptr;
+    static uintptr_t slot = 0;
+    if (verified_module != v) {
+        verified_module = v; slot = resolve_mouse_slot(v);
+        if (!slot) log_line("ui: unsupported vital.dll mouse layout; DirectInput mouse hook disabled");
+        else logf("ui: verified DirectInput mouse RVA 0x%08lX", (unsigned long)(slot - reinterpret_cast<uintptr_t>(v)));
+    }
+    if (!slot) return nullptr;
+    uint32_t raw_dev = 0;
+    if (!plat::safe_read(slot, &raw_dev, sizeof raw_dev) || !raw_dev) return nullptr;
+    void* dev=reinterpret_cast<void*>(static_cast<uintptr_t>(raw_dev));
+    void** table=nullptr;
+    return checked_mouse_vtable(dev, &table) ? dev : nullptr;
 }
 
 bool patch_ptr(void** slot, void* value, void** old) {
@@ -409,14 +463,22 @@ void input_poll_game() {
     if (!g_di_vtbl) {
         void* dev = mouse_device();
         if (!dev) return;
-        void** vtbl = *(void***)dev;
-        HMODULE owner = nullptr;
-        if (!GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT, (LPCSTR)vtbl[7], &owner)) return;
+        void** vtbl = nullptr;
+        if (!checked_mouse_vtable(dev, &vtbl)) return;
+        void* slots[11]{};
+        if (!plat::safe_read(reinterpret_cast<uintptr_t>(vtbl), slots, sizeof slots)) return;
+        o_acquire = reinterpret_cast<DevFn0>(slots[7]);
+        o_unacquire = reinterpret_cast<DevFn0>(slots[8]);
+        o_getstate = reinterpret_cast<DevGetState>(slots[9]);
+        o_getdata = reinterpret_cast<DevGetData>(slots[10]);
+        if (!patch_ptr(&vtbl[7], (void*)&h_acquire, nullptr)) return;
+        if (!patch_ptr(&vtbl[9], (void*)&h_getstate, nullptr)) {
+            patch_ptr(&vtbl[7], slots[7], nullptr); return;
+        }
+        if (!patch_ptr(&vtbl[10], (void*)&h_getdata, nullptr)) {
+            patch_ptr(&vtbl[9], slots[9], nullptr); patch_ptr(&vtbl[7], slots[7], nullptr); return;
+        }
         g_di_vtbl = vtbl;
-        o_unacquire = (DevFn0)vtbl[8];
-        patch_ptr(&vtbl[7], (void*)&h_acquire, (void**)&o_acquire);
-        patch_ptr(&vtbl[9], (void*)&h_getstate, (void**)&o_getstate);
-        patch_ptr(&vtbl[10], (void*)&h_getdata, (void**)&o_getdata);
         logf("ui: мышь DirectInput перехвачена (устройство %p)", dev);
     }
 }

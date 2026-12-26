@@ -1,10 +1,10 @@
 # BP-LUA Setup
 
-Самостоятельный установщик Windows на Rust/Win32. Встраивает готовые файлы RC1, официальный ASI Loader и выбранные пользовательские моды. Не зависит от Python или PowerShell при запуске.
+Самостоятельный установщик Windows на Rust/Win32. Встраивает готовые файлы ядра RC2, официальный ASI Loader и выбранные пользовательские моды. Не зависит от Python или PowerShell при запуске.
 
 ## Сборка
 
-Скачайте архивы RC1 (`BP-LUA-0.1.0-rc.1-Windows-x86.zip`, GTA HUD, Modern UI, Gunplay) и `BP-LUA-Ragdoll-Experimental.zip` в одну папку. Из корня репозитория запустите:
+Скачайте архивы RC2 (ядро) и RC1 (официальные моды) (`BP-LUA-0.1.0-rc.2-Windows-x86.zip`, GTA HUD, Modern UI, Gunplay) и `BP-LUA-Ragdoll-Experimental.zip` в одну папку. Из корня репозитория запустите:
 
 ```powershell
 python tools/prepare_setup_payload.py "D:\Downloads\BP-LUA"

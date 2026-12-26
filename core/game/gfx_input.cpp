@@ -104,6 +104,16 @@ struct Ev { EvType t; float x = 0, y = 0, dx = 0, dy = 0; int button = 0; bool r
 std::mutex g_mu;
 std::vector<Ev> g_queue;
 HWND    g_hwnd = nullptr;
+bool g_safe_borderless = false;
+void borderless_zorder(HWND h,bool foreground){
+    if(!g_safe_borderless||h!=g_hwnd)return;
+    const bool top=foreground&&!IsIconic(h)&&IsWindowVisible(h);
+    const bool actual=(GetWindowLongPtrW(h,GWL_EXSTYLE)&WS_EX_TOPMOST)!=0;
+    if(top==actual)return;
+    if(SetWindowPos(h,top?HWND_TOPMOST:HWND_NOTOPMOST,0,0,0,0,
+        SWP_NOMOVE|SWP_NOSIZE|SWP_NOACTIVATE|SWP_NOOWNERZORDER))
+        logf("focus recovery: borderless topmost=%d",top?1:0);
+}
 WNDPROC g_oldproc = nullptr;
 std::atomic<bool> g_captured{ false };
 std::atomic<bool> g_mouse_only{ false };   // ui.capture("mouse"): игре не достаётся только мышь, клавиатура — её
@@ -163,6 +173,15 @@ void sync_cursor(bool emit_move = false) {
 
 LRESULT CALLBACK wnd_proc(HWND h, UINT m, WPARAM w, LPARAM lp) {
     bool cap = g_captured.load();
+    if((m==WM_ACTIVATEAPP&&!w)||(m==WM_KILLFOCUS)||(m==WM_ACTIVATE&&LOWORD(w)==WA_INACTIVE)){
+        {std::lock_guard<std::mutex> l(g_mu);for(bool& b:g_buttons)b=false;g_queue.clear();}
+        g_hi_surrogate=0;
+        if(GetCapture()==h) ReleaseCapture();
+        borderless_zorder(h,false);
+        log_line("focus recovery: window lost focus");
+    }
+    if(m==WM_SETFOCUS||(m==WM_ACTIVATEAPP&&w)){borderless_zorder(h,GetForegroundWindow()==h);log_line("focus recovery: window gained focus");}
+    if(m==WM_SIZE&&w==SIZE_MINIMIZED)borderless_zorder(h,false);
     if (g_bg_run.load()) {
         if (m == WM_ACTIVATEAPP && !w) return 0;
         if (m == WM_ACTIVATE && LOWORD(w) == WA_INACTIVE) return 0;
@@ -433,6 +452,12 @@ void input_attach(HWND__* hwnd) {
 }
 
 HWND__* input_window() { return g_hwnd; }
+void input_set_borderless(bool enabled){
+    if(!enabled&&g_safe_borderless&&g_hwnd)borderless_zorder(g_hwnd,false);
+    g_safe_borderless=enabled;
+    input_refresh_borderless();
+}
+void input_refresh_borderless(){if(g_hwnd)borderless_zorder(g_hwnd,GetForegroundWindow()==g_hwnd);}
 
 void set_background_run(bool on) {
     if (g_bg_run.exchange(on) != on) logf("ui: работа в фоне %s", on ? "включена" : "выключена");
@@ -441,6 +466,7 @@ void set_background_run(bool on) {
 bool background_run() { return g_bg_run.load(); }
 
 void input_detach() {
+    input_set_borderless(false);
     ClipCursor(nullptr);
     if (g_hwnd && g_oldproc) SetWindowLongPtrW(g_hwnd, GWLP_WNDPROC, (LONG_PTR)g_oldproc);
     g_hwnd = nullptr; g_oldproc = nullptr;

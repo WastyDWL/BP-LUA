@@ -39,6 +39,7 @@ static DWORD WINAPI InitThread(LPVOID) {
     g_cfg = bp::load_config(root + "\\bp-lua.ini");
     bp::logf("bp-lua 0.1.0: старт, папка %s", dir.c_str());
     if (!bp::compat::preflight()) return 0;
+    bp::gfx::install_safe_fullscreen(g_cfg.safe_fullscreen && !g_cfg.disable_gui);
     bp::netfix::report();
     bp::crashlog::install((dir + "\\bp-lua.log").c_str());   // падения: место и цепочка вызовов в журнал
 

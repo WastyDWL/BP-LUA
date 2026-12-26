@@ -17,6 +17,7 @@ struct Config {
     int  wait_game_seconds    = 60;     // сколько ждать появления game.dll
     bool lua_unsafe_os        = false;  // оставить os.execute / io.popen и т.п. (по умолчанию убраны)
     bool reset_on_new_game    = true;
+    bool safe_fullscreen      = true; // requested exclusive mode becomes borderless windowed on known renderers
     int callback_instruction_budget = 5000000; // 0 = выключить; защита от бесконечных циклов Lua
     int load_instruction_budget = 30000000;
     // Для песочницы: свои папки библиотеки и модов (пусто — <корень>/lib и <корень>/mods)

@@ -27,10 +27,14 @@ void render_overlay(IDirect3DDevice9* dev);
 // Слой модов «под HUD игры» (событие Lua "draw_under", love.draw_under): из цикла рисования HUD (verender2) до
 // первого объекта кадра; если HUD в кадре не рисовался — в render_overlay перед "draw"
 void render_under_hud();
+void install_safe_fullscreen(bool enabled);
+void set_device_available(bool ready, IDirect3DDevice9* dev);
 void before_reset(IDirect3DDevice9* dev);     // перед IDirect3DDevice9::Reset
 
 // Ввод: окно, из которого берём сообщения (подклассинг), и разбор очереди в события Lua.
 void input_attach(HWND__* hwnd);
+void input_set_borderless(bool enabled);
+void input_refresh_borderless();
 void set_background_run(bool on);   // окно без фокуса: игра не останавливается (мультиплеер)
 bool background_run();
 void input_detach();

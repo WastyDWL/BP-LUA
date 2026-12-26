@@ -1,6 +1,9 @@
 // Хук IDirect3DDevice9::Present / Reset в игре. Адреса берём из таблицы методов временного устройства
 // (все устройства одной реализации d3d9 делят таблицу; у игры это DXVK, способ проверен в CraftPoint).
 #include "gfx.h"
+#include "compat.h"
+#include "focus_policy.h"
+#include <intrin.h>
 #include "game_tex.h"
 #include "log.h"
 #include "platform.h"
@@ -36,6 +39,52 @@ void*     g_reset_addr = nullptr;
 std::atomic<int> g_presents{ 0 };
 HWND      g_window = nullptr;
 void    (*g_present_tick)() = nullptr;
+using ProfileInt_t=UINT (WINAPI*)(LPCSTR,LPCSTR,INT,LPCSTR);
+ProfileInt_t original_profile_int=nullptr;
+std::atomic<bool> safe_requested{false};
+std::atomic<bool> profile_seen{false};
+bool borderless_applied=false;
+bool borderless_logged=false;
+IDirect3DDevice9* observed_device=nullptr;
+focus_policy::DeviceState gpu_state{};
+
+UINT WINAPI safe_profile_int(LPCSTR section,LPCSTR key,INT fallback,LPCSTR path){
+    const UINT actual=original_profile_int(section,key,fallback,path);
+    if(!section||!key||!path||_stricmp(section,"Game")||_stricmp(key,"Windowed mode"))return actual;
+    const char* name=path;for(const char* p=path;*p;++p)if(*p=='\\'||*p=='/')name=p+1;
+    if(_stricmp(name,"GAME.INI"))return actual;
+    HMODULE caller=nullptr;
+    if(!GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS|GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+            reinterpret_cast<LPCSTR>(_ReturnAddress()),&caller))return actual;
+    if(caller!=GetModuleHandleA("DX8RENDER.DLL")||!compat::known_loaded("dx8render.dll"))return actual;
+    profile_seen.store(true);
+    if(actual==0){safe_requested.store(true);log_line("focus recovery: exclusive fullscreen requested; using windowed D3D9 presentation");return 1;}
+    return actual;
+}
+void apply_safe_borderless(IDirect3DDevice9* dev,HWND wnd){
+    if(!safe_requested.load()||borderless_applied||!wnd||IsIconic(wnd))return;
+    DWORD pid=0;GetWindowThreadProcessId(wnd,&pid);if(pid!=GetCurrentProcessId())return;
+    IDirect3DSwapChain9* sc=nullptr;
+    if(FAILED(dev->GetSwapChain(0,&sc))||!sc)return;
+    D3DPRESENT_PARAMETERS pp{};HRESULT hr=sc->GetPresentParameters(&pp);sc->Release();
+    if(FAILED(hr)||!pp.Windowed){if(!borderless_logged){borderless_logged=true;log_line("focus recovery: native device remained exclusive; not applying window style");}return;}
+    MONITORINFO mi{sizeof(mi)};HMONITOR mon=MonitorFromWindow(wnd,MONITOR_DEFAULTTONEAREST);
+    if(!GetMonitorInfoW(mon,&mi))return;
+    const auto& rc=mi.rcMonitor;auto fit=focus_policy::fit(rc.left,rc.top,rc.right-rc.left,rc.bottom-rc.top,(int)pp.BackBufferWidth,(int)pp.BackBufferHeight);
+    LONG_PTR style=GetWindowLongPtrW(wnd,GWL_STYLE);
+    LONG_PTR ex=GetWindowLongPtrW(wnd,GWL_EXSTYLE);
+    style&=~(WS_CAPTION|WS_THICKFRAME|WS_SYSMENU|WS_MINIMIZEBOX|WS_MAXIMIZEBOX);style|=WS_POPUP|WS_VISIBLE;
+    ex&=~(WS_EX_DLGMODALFRAME|WS_EX_CLIENTEDGE|WS_EX_STATICEDGE|WS_EX_WINDOWEDGE);
+    SetWindowLongPtrW(wnd,GWL_STYLE,style);SetWindowLongPtrW(wnd,GWL_EXSTYLE,ex);
+    if(SetWindowPos(wnd,nullptr,fit.x,fit.y,fit.w,fit.h,SWP_NOACTIVATE|SWP_NOZORDER|SWP_NOOWNERZORDER|SWP_FRAMECHANGED)){
+     input_set_borderless(true);
+     borderless_applied=true;logf("focus recovery: borderless window %dx%d (backbuffer %ux%u)",fit.w,fit.h,pp.BackBufferWidth,pp.BackBufferHeight);
+    }
+}
+void gpu_available(IDirect3DDevice9* dev,bool ready,HRESULT hr){
+    if(gpu_state.set(ready))logf("focus recovery: device %s hr=0x%08lx",ready?"ready":"suspended",(unsigned long)hr);
+    set_device_available(ready,dev);
+}
 
 HWND find_game_window(IDirect3DDevice9* dev) {
     D3DDEVICE_CREATION_PARAMETERS cp = {};
@@ -93,14 +142,25 @@ HRESULT WINAPI h_present(IDirect3DDevice9* dev, const RECT* src, const RECT* dst
         g_window = wnd ? wnd : find_game_window(dev);
         if (g_window) input_attach(g_window);
     }
-    input_poll_game();
-    gametex::on_present();
-    if (g_present_tick) g_present_tick();
-    render_overlay(dev);
-    std::string shot;
-    { std::lock_guard<std::mutex> l(g_shot_mu); shot.swap(g_shot_path); }
-    if (!shot.empty()) take_screenshot(dev, shot);
-    return o_present(dev, src, dst, wnd, dirty);
+    if(observed_device && observed_device!=dev){before_reset(observed_device);borderless_applied=false;}
+    observed_device=dev;
+    HRESULT cooperative=dev->TestCooperativeLevel();
+    const bool ready=SUCCEEDED(cooperative)&&(!g_window||!IsIconic(g_window));
+    gpu_available(dev,ready,cooperative);
+    input_refresh_borderless();
+    if(ready){
+     apply_safe_borderless(dev,g_window);
+     input_poll_game();
+     gametex::on_present();
+     if (g_present_tick) g_present_tick();
+     render_overlay(dev);
+     std::string shot;
+     { std::lock_guard<std::mutex> l(g_shot_mu); shot.swap(g_shot_path); }
+     if (!shot.empty()) take_screenshot(dev, shot);
+    }
+    HRESULT hr=o_present(dev,src,dst,wnd,dirty);
+    if(hr==D3DERR_DEVICELOST||hr==D3DERR_DEVICENOTRESET)gpu_available(dev,false,hr);
+    return hr;
 }
 
 // Замены текстур модов (bp.texture.write): вместо текстуры движка выбрать свою
@@ -109,8 +169,11 @@ HRESULT WINAPI h_settex(IDirect3DDevice9* dev, DWORD stage, IDirect3DBaseTexture
 }
 
 HRESULT WINAPI h_reset(IDirect3DDevice9* dev, D3DPRESENT_PARAMETERS* pp) {
-    before_reset(dev);
-    return o_reset(dev, pp);
+    before_reset(dev);gpu_state.set(false);
+    const HRESULT hr=o_reset(dev,pp);
+    logf("focus recovery: native Reset hr=0x%08lx",(unsigned long)hr);
+    if(SUCCEEDED(hr)){borderless_applied=false;gpu_available(dev,true,hr);}
+    return hr;
 }
 
 LRESULT CALLBACK dummy_proc(HWND h, UINT m, WPARAM w, LPARAM l) { return DefWindowProcA(h, m, w, l); }
@@ -159,6 +222,14 @@ bool device_vtable(void**& vtbl_out) {
 
 } // namespace
 
+void install_safe_fullscreen(bool enabled){
+    if(!enabled)return;
+    auto* k=GetModuleHandleA("kernel32.dll");auto* target=k?GetProcAddress(k,"GetPrivateProfileIntA"):nullptr;
+    auto h=MH_Initialize();if(!target||(h!=MH_OK&&h!=MH_ERROR_ALREADY_INITIALIZED))return;
+    if(MH_CreateHook(reinterpret_cast<void*>(target),reinterpret_cast<void*>(&safe_profile_int),reinterpret_cast<void**>(&original_profile_int))==MH_OK
+      && MH_EnableHook(reinterpret_cast<void*>(target))==MH_OK)log_line("focus recovery: early SafeFullscreen profile hook installed");
+    else log_line("focus recovery: SafeFullscreen unavailable; native settings preserved");
+}
 void set_present_tick(void (*fn)()) { g_present_tick = fn; }
 void request_screenshot(const char* path) { std::lock_guard<std::mutex> l(g_shot_mu); g_shot_path = path ? path : ""; }
 

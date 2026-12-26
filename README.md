@@ -21,6 +21,8 @@ RC2 — предварительная версия для Windows x86 и оди
 
 > **RC3 Experimental:** [отдельный экспериментальный релиз](https://github.com/WastyDWL/BP-LUA/releases/tag/v0.1.0-rc.3-experimental) для проверки совместимости Steam, SDK/Gold, «Большой войны» и «Легенды жива». Тестируйте на копии; RC2 остаётся рекомендованным релизом. [Описание и матрица проверок](docs/rc3-compatibility.md).
 
+> **RC4 Experimental:** [исправление сворачивания и разворачивания](https://github.com/WastyDWL/BP-LUA/releases/tag/v0.1.0-rc.4-experimental) · [девлог и проверки](docs/focus-recovery.md). RC2 остаётся рекомендованным релизом.
+
 ## Моды
 
 | Название | Что делает |

@@ -16,6 +16,7 @@ pub struct IniConfig {
     pub callback_instruction_budget: i32,
     pub load_instruction_budget: i32,
     pub lua_unsafe_os: i32,
+    pub safe_fullscreen: i32,
 }
 impl Default for IniConfig {
     fn default() -> Self {
@@ -33,6 +34,7 @@ impl Default for IniConfig {
             callback_instruction_budget: 5000000,
             load_instruction_budget: 30000000,
             lua_unsafe_os: 0,
+            safe_fullscreen: 1,
         }
     }
 }
@@ -109,6 +111,7 @@ fn parse(bytes: &[u8], mut diagnostic: impl FnMut(&[u8], u8)) -> IniConfig {
                 integer(value, 0, 100000000).map(|v| c.load_instruction_budget = v)
             }
             b"luaunsafeos" => boolean(value).map(|v| c.lua_unsafe_os = v),
+            b"safefullscreen" => boolean(value).map(|v| c.safe_fullscreen = v),
             _ => {
                 diagnostic(&key, 2);
                 continue;

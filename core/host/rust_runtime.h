@@ -48,6 +48,7 @@ struct BpRustIniConfig {
     int32_t callback_instruction_budget;
     int32_t load_instruction_budget;
     int32_t lua_unsafe_os;
+    int32_t safe_fullscreen;
 };
 uint8_t __cdecl bp_rs_event_on(const char*,const char*,uintptr_t,int32_t);
 int32_t __cdecl bp_rs_event_off(const char*,uintptr_t);

@@ -1462,13 +1462,14 @@ void setup_states(IDirect3DDevice9* dev, UINT w, UINT h) {
 }
 
 // Слой «под HUD»: номер кадра, в котором он уже нарисован; нужен ли он модам (ставит love.lua)
+static bool device_available=true;
 int g_frame_no = 0, g_under_done = -1;
 DWORD g_render_thread = 0;
 
 // Нарисовать событие Lua в текущей сцене (BeginScene уже был): состояние устройства сохраняется и возвращается
 void draw_event_in_scene(IDirect3DDevice9* dev, const char* ev, UINT w, UINT h) {
     IDirect3DStateBlock9* sb = nullptr;
-    if (FAILED(dev->CreateStateBlock(D3DSBT_ALL, &sb))) sb = nullptr;
+    if (FAILED(dev->CreateStateBlock(D3DSBT_ALL, &sb))||!sb) return;
     setup_states(dev, w, h);
     g_btex = nullptr;
     reset_state();
@@ -1483,7 +1484,7 @@ void draw_event_in_scene(IDirect3DDevice9* dev, const char* ev, UINT w, UINT h) 
 }
 
 void render_under_hud() {
-    if (!g_under_wanted || !g_dev || g_under_done == g_frame_no || g_in_draw) return;
+    if (!device_available || !g_under_wanted || !g_dev || g_under_done == g_frame_no || g_in_draw) return;
     if (GetCurrentThreadId() != g_render_thread || !LuaHost::get().running()) return;
     g_under_done = g_frame_no;
     IDirect3DSurface9* rt = nullptr;
@@ -1502,7 +1503,7 @@ void render_overlay(IDirect3DDevice9* dev) {
     }
     g_render_thread = GetCurrentThreadId();
     int frame = g_frame_no++;
-    if (!dev || !LuaHost::get().running()) return;
+    if (!device_available || !dev || !LuaHost::get().running()) return;
     count_frame();
     IDirect3DSurface9* bb = nullptr;
     if (FAILED(dev->GetBackBuffer(0, 0, D3DBACKBUFFER_TYPE_MONO, &bb)) || !bb) return;
@@ -1511,7 +1512,7 @@ void render_overlay(IDirect3DDevice9* dev) {
     IDirect3DSurface9* old_rt = nullptr;
     dev->GetRenderTarget(0, &old_rt);
     IDirect3DStateBlock9* sb = nullptr;
-    if (FAILED(dev->CreateStateBlock(D3DSBT_ALL, &sb))) sb = nullptr;
+    if (FAILED(dev->CreateStateBlock(D3DSBT_ALL, &sb))||!sb) {if(old_rt)old_rt->Release();bb->Release();return;}
 
     g_dev = dev; g_w = (int)desc.Width; g_h = (int)desc.Height;
     if (g_white.px.empty()) { g_white.w = g_white.h = 1; g_white.px.assign(1, 0xFFFFFFFFu); }
@@ -1545,7 +1546,13 @@ void render_overlay(IDirect3DDevice9* dev) {
 
 void set_game_texture_resolver(IDirect3DTexture9* (*fn)(int)) { g_game_resolver = fn; }
 
+void set_device_available(bool ready,IDirect3DDevice9* dev){
+    if(!ready&&device_available)before_reset(dev);
+    device_available=ready;
+}
 void before_reset(IDirect3DDevice9*) {
+    device_available=false;
+    g_dev=nullptr;g_btex=nullptr;g_vb.clear();g_in_draw=false;
     // D3DPOOL_MANAGED-текстуры переживают Reset; цели захвата (D3DPOOL_DEFAULT) — нет, их пересоздаём
     capture_release_all();
     std::vector<IDirect3DTexture9*> trash;

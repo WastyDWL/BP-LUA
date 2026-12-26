@@ -64,6 +64,7 @@ Config load_config(const std::string& ini_path) {
     c.callback_instruction_budget=parsed.callback_instruction_budget;
     c.load_instruction_budget=parsed.load_instruction_budget;
     c.lua_unsafe_os=parsed.lua_unsafe_os!=0;
+    c.safe_fullscreen=parsed.safe_fullscreen!=0;
 #else
     std::string line;
     while (std::getline(f, line)) {
@@ -78,6 +79,7 @@ Config load_config(const std::string& ini_path) {
         else if (k == "disableconsolehook")  c.disable_console_hook = to_bool(v,c.disable_console_hook,k);
         else if (k == "disableeventhooks")   c.disable_event_hooks = to_bool(v,c.disable_event_hooks,k);
         else if (k == "disablegui")          c.disable_gui = to_bool(v,c.disable_gui,k);
+        else if (k == "safefullscreen")      c.safe_fullscreen = to_bool(v,c.safe_fullscreen,k);
         else if (k == "disablehudhooks")     c.disable_hud_hooks = to_bool(v,c.disable_hud_hooks,k);
         else if (k == "disablefileoverride") c.disable_file_override = to_bool(v,c.disable_file_override,k);
         else if (k == "resetonnewgame")      c.reset_on_new_game = to_bool(v,c.reset_on_new_game,k);

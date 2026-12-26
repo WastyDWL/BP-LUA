@@ -1,4 +1,5 @@
 #include "hooks.h"
+#include "compat.h"
 #include "game_tex.h"
 #include "hook_stubs.h"
 #include "config.h"
@@ -819,6 +820,7 @@ void __cdecl hook_dealer_scan() {
 void install_dealer_hook() {
     uintptr_t fn = find_pattern("game.dll", kDealerScanPattern);
     if (!fn) { bp::log_line("хук dealer_scan: функция торговца не найдена по шаблону (другая сборка?), пропущен"); return; }
+    if (!bp::compat::hook_target("game.dll","@dealer_scan",fn)) return;
     uint32_t glob = 0;
     bp::plat::safe_read(fn + kDealerOfferImmOffset, &glob, 4);
     g_dealer_offer = glob;
@@ -893,11 +895,12 @@ void __cdecl hook_sv_create_entity(int arg, unsigned char* buf) {
 void install_create_hook() {
     uintptr_t fn = bp::plat::proc_address("vital.dll", "?stCreateEntity@@YAXHPAE@Z");
     if (!fn) { bp::log_line("хук entity_create: vital.dll!stCreateEntity не найдена, пропущен"); return; }
+    if (!bp::compat::hook_target("vital.dll","?stCreateEntity@@YAXHPAE@Z",fn)) return;
     if (MH_CreateHook((void*)fn, (void*)&hook_create_entity, (void**)&g_orig_create) != MH_OK ||
         bp::mh::enable((void*)fn) != MH_OK) { bp::log_line("хук entity_create: MinHook не смог поставить хук"); return; }
     bp::logf("хук entity_create установлен (vital.dll!stCreateEntity = %p)", (void*)fn);
     uintptr_t sv = bp::plat::proc_address("vital.dll", "?svCreateEntity@@YAXHPAE@Z");
-    if (!sv || MH_CreateHook((void*)sv, (void*)&hook_sv_create_entity, (void**)&g_orig_sv_create) != MH_OK ||
+    if (!sv || !bp::compat::hook_target("vital.dll","?svCreateEntity@@YAXHPAE@Z",sv) || MH_CreateHook((void*)sv, (void*)&hook_sv_create_entity, (void**)&g_orig_sv_create) != MH_OK ||
         bp::mh::enable((void*)sv) != MH_OK) { bp::log_line("хук entity_create: svCreateEntity не перехвачена"); return; }
     bp::logf("хук entity_create: и прямые вызовы vital.dll!svCreateEntity = %p", (void*)sv);
 }
@@ -1108,6 +1111,7 @@ std::vector<void*> g_enabled;
 bool make_hook(const char* label, const char* symbol, void* detour, void** orig, const char* dll = "game.dll") {
     uintptr_t target = plat::proc_address(dll, symbol);
     if (!target) { logf("хук %s: символ %s не найден в %s, пропущен", label, symbol, dll); return false; }
+    if (!bp::compat::hook_target(dll,symbol,target)) return false;
     MH_STATUS st = MH_CreateHook((void*)target, detour, orig);
     if (st != MH_OK) { logf("хук %s: MH_CreateHook -> %s", label, MH_StatusToString(st)); return false; }
     st = bp::mh::enable((void*)target);
@@ -1189,8 +1193,7 @@ bool hooks_install(const Config& cfg) {
         make_hook("car_proximity", "?CheckProximity@t_car@@UAEXXZ", (void*)&hook_prox, (void**)&g_orig_prox);
         {   // mapLoadDone без экспорта — по адресу (проверка начала функции: mov eax, [0x627F57B0])
             uintptr_t game = (uintptr_t)GetModuleHandleA("game.dll");
-            uint8_t head[5] = {};
-            if (game && bp::plat::safe_read(game + 0xB5A60, head, 5) && head[0] == 0xA1) {
+            if (game && bp::compat::hook_target("game.dll","@map_cell",game+0xB5A60)) {
                 void* target = (void*)(game + 0xB5A60);
                 if (MH_CreateHook(target, (void*)&hook_mapcell, (void**)&g_orig_mapcell) == MH_OK && bp::mh::enable(target) == MH_OK) {
                     g_enabled.push_back(target);
@@ -1204,8 +1207,7 @@ bool hooks_install(const Config& cfg) {
         g_trigget = (TrigGet_t)GetProcAddress(GetModuleHandleA("vital.dll"), "?TrigerGet@@YAGGK@Z");
         {   // катсцены: game.dll+0xC4780 без экспорта — по адресу (проверка начала: sub esp, 0x200)
             uintptr_t game = (uintptr_t)GetModuleHandleA("game.dll");
-            uint8_t head[6] = {};
-            if (game && bp::plat::safe_read(game + 0xC4780, head, 6) && head[0] == 0x81 && head[1] == 0xEC && head[2] == 0x00 && head[3] == 0x02) {
+            if (game && bp::compat::hook_target("game.dll","@cutscene",game+0xC4780)) {
                 void* target = (void*)(game + 0xC4780);
                 if (MH_CreateHook(target, (void*)&hook_cutscene, (void**)&g_cs_orig) == MH_OK && bp::mh::enable(target) == MH_OK) {
                     g_enabled.push_back(target);

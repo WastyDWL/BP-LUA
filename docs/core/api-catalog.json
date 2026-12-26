@@ -1264,6 +1264,8 @@
       "status": "public_helper",
       "callable": true,
       "verified_runtime": true,
+      "source": "lua/bp/texture.lua",
+      "requires": "BP-LUA RC2 or later; RC1 lacks all-layer enumeration",
       "verification_scopes": [
         "actual_game"
       ],
@@ -1277,9 +1279,7 @@
           "log": "20261226-032542, 20261226-032817, 20261226-033225 (local QA, not included)",
           "detail": "Steam x86, new native candidate. 33 then 54 texture replacements; three QA passes completed without Lua errors and original game assets were byte-identical after restoration. Does not certify the published RC1 binary."
         }
-      ],
-      "source": "lua/bp/texture.lua",
-      "requires": "Core candidate with native gametex.list_layers; current RC1 lacks all-layer enumeration"
+      ]
     },
     {
       "name": "bp.texture.find_by_name",
@@ -1932,7 +1932,7 @@
       "callable": true,
       "verified_runtime": false,
       "source": "lua/bp/texture.lua",
-      "line": 39,
+      "line": 46,
       "verification_scopes": [],
       "runtime_evidence": []
     },
@@ -1946,7 +1946,7 @@
       "callable": true,
       "verified_runtime": false,
       "source": "lua/bp/texture.lua",
-      "line": 43,
+      "line": 50,
       "verification_scopes": [],
       "runtime_evidence": []
     },
@@ -1960,7 +1960,7 @@
       "callable": true,
       "verified_runtime": false,
       "source": "lua/bp/texture.lua",
-      "line": 48,
+      "line": 55,
       "verification_scopes": [],
       "runtime_evidence": []
     },
@@ -2042,10 +2042,6 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
-      "verification_scopes": [
-        "sandbox"
-      ],
       "parameters": [
         {
           "name": "kind",
@@ -2053,13 +2049,17 @@
         }
       ],
       "returns": "table / nil, string",
+      "verification_scopes": [
+        "sandbox"
+      ],
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.list"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.play_rf2",
@@ -2069,10 +2069,6 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
-      "verification_scopes": [
-        "sandbox"
-      ],
       "parameters": [
         {
           "name": "id",
@@ -2080,13 +2076,17 @@
         }
       ],
       "returns": "boolean, string?",
+      "verification_scopes": [
+        "sandbox"
+      ],
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.play_rf2"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.play_avi",
@@ -2096,10 +2096,6 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
-      "verification_scopes": [
-        "sandbox"
-      ],
       "parameters": [
         {
           "name": "filename",
@@ -2107,13 +2103,17 @@
         }
       ],
       "returns": "boolean, string?",
+      "verification_scopes": [
+        "sandbox"
+      ],
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.play_avi"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.state",
@@ -2123,19 +2123,19 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
+      "parameters": [],
+      "returns": "string, string?, string?",
       "verification_scopes": [
         "sandbox"
       ],
-      "parameters": [],
-      "returns": "string, string?, string?",
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.state"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.is_busy",
@@ -2145,19 +2145,19 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
+      "parameters": [],
+      "returns": "boolean",
       "verification_scopes": [
         "sandbox"
       ],
-      "parameters": [],
-      "returns": "boolean",
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.is_busy"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.stop_avi",
@@ -2167,19 +2167,19 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
+      "parameters": [],
+      "returns": "boolean, string?",
       "verification_scopes": [
         "sandbox"
       ],
-      "parameters": [],
-      "returns": "boolean, string?",
       "runtime_evidence": [
         {
           "verification_scope": "sandbox",
           "observed_result": "Отдельный мод: список, проверка, очередь RF2/AVI и отмена ожидающего AVI; фактическое воспроизведение проверено через меню Xenus.",
           "name": "bp.cinematics.stop_avi"
         }
-      ]
+      ],
+      "verified_runtime": false
     },
     {
       "name": "bp.cinematics.status",
@@ -2189,11 +2189,11 @@
       "status": "companion_experimental",
       "requires": "Cutscene Viewer 0.1.3",
       "callable": true,
-      "verified_runtime": false,
-      "verification_scopes": [],
       "parameters": [],
       "returns": "string, boolean",
-      "runtime_evidence": []
+      "verification_scopes": [],
+      "runtime_evidence": [],
+      "verified_runtime": false
     }
   ],
   "advanced": [
@@ -81656,19 +81656,19 @@
           "sdk_name": "sid"
         }
       ],
-      "returns": "integer",
-      "signature": "bp.game.upgradeGetLevel(sid: integer) -> integer",
+      "returns": "byte",
+      "signature": "bp.game.upgradeGetLevel(sid: integer) -> byte",
       "cpp_signature": null,
       "cpp_return_type": "char",
       "calling_convention": "cdecl",
       "export": "upgradeGetLevel",
       "dll": "game.dll",
-      "description": "Возвращает уровень улучшения экземпляра предмета по SID. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Возвращает уровень улучшения экземпляра предмета по SID.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 75,
       "evidence": [
@@ -81760,19 +81760,19 @@
           "sdk_name": "id"
         }
       ],
-      "returns": "integer",
-      "signature": "bp.game.upgradeGetParameterLevel(sid: integer, id: integer) -> integer",
+      "returns": "byte",
+      "signature": "bp.game.upgradeGetParameterLevel(sid: integer, id: integer) -> byte",
       "cpp_signature": null,
       "cpp_return_type": "char",
       "calling_convention": "cdecl",
       "export": "upgradeGetParameterLevel",
       "dll": "game.dll",
-      "description": "Возвращает уровень отдельного параметра улучшения предмета. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Возвращает уровень отдельного параметра улучшения предмета.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 77,
       "evidence": [
@@ -143492,19 +143492,19 @@
           "sdk_name": "focus_id"
         }
       ],
-      "returns": "short_integer",
-      "signature": "bp.vital.clGetFocus(focus_id: integer) -> short_integer",
+      "returns": "integer",
+      "signature": "bp.vital.clGetFocus(focus_id: integer) -> integer",
       "cpp_signature": null,
       "cpp_return_type": "int",
       "calling_convention": "cdecl",
       "export": "clGetFocus",
       "dll": "vital.dll",
-      "description": "Возвращает индекс сущности sv_ent для указанного фокуса; режим 10 используется для получения игрока. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Возвращает индекс сущности sv_ent для указанного фокуса; режим 10 используется для получения игрока.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 16,
       "evidence": [
@@ -143668,30 +143668,30 @@
         },
         {
           "name": "in",
-          "type": "integer",
+          "type": "pointer",
           "cpp_type": "void *",
           "sdk_name": "in"
         },
         {
           "name": "out",
-          "type": "integer",
+          "type": "pointer",
           "cpp_type": "void *",
           "sdk_name": "out"
         }
       ],
       "returns": "integer",
-      "signature": "bp.vital.msgSendOutside(type: integer, msgid: integer, in: integer, out: integer) -> integer",
+      "signature": "bp.vital.msgSendOutside(type: integer, msgid: integer, in: pointer, out: pointer) -> integer",
       "cpp_signature": null,
       "cpp_return_type": "int",
       "calling_convention": "cdecl",
       "export": "msgSendOutside",
       "dll": "vital.dll",
-      "description": "Передаёт игровое сообщение движку. Использовать только документированные виды сообщений; общего контракта для всех кодов нет. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Передаёт игровое сообщение движку. Использовать только документированные виды сообщений; общего контракта для всех кодов нет.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 19,
       "evidence": [
@@ -143829,19 +143829,19 @@
       "category": "Время суток",
       "level": "advanced",
       "parameters": [],
-      "returns": "float",
-      "signature": "bp.vital.GetCurTime() -> float",
+      "returns": "double",
+      "signature": "bp.vital.GetCurTime() -> double",
       "cpp_signature": null,
       "cpp_return_type": "double",
       "calling_convention": "cdecl",
       "export": "GetCurTime",
       "dll": "vital.dll",
-      "description": "Возвращает время игрового таймера в секундах. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Возвращает время игрового таймера в секундах.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 23,
       "evidence": [
@@ -143867,24 +143867,24 @@
       "parameters": [
         {
           "name": "type",
-          "type": "unsigned_integer",
+          "type": "integer",
           "cpp_type": "int",
           "sdk_name": "type"
         }
       ],
       "returns": "pointer",
-      "signature": "bp.vital.pwNewInitBuffer(type: unsigned_integer) -> pointer",
+      "signature": "bp.vital.pwNewInitBuffer(type: integer) -> pointer",
       "cpp_signature": null,
       "cpp_return_type": "unsigned char *",
       "calling_convention": "cdecl",
       "export": "pwNewInitBuffer",
       "dll": "vital.dll",
-      "description": "Создаёт буфер свойств сущности указанного класса FourCC. Внимание: SDK-типы отличаются от текущего Lua ABI. Прежде чем использовать, необходимо сверить конкретную Steam/SDK сборку и проверить нативный вызов.",
-      "status": "abi_review_required",
+      "description": "Создаёт буфер свойств сущности указанного класса FourCC.",
+      "status": "documented_source",
       "callable": true,
       "sdk_exact_signature": true,
       "sdk_named_parameters": true,
-      "sdk_abi_type_match": false,
+      "sdk_abi_type_match": true,
       "source": "lua/bp/known.lua",
       "line": 24,
       "evidence": [
@@ -144963,20 +144963,20 @@
       "level": "advanced",
       "status": "documented_source",
       "callable": true,
-      "verified_runtime": true,
-      "verification_scopes": [
-        "actual_game"
-      ],
       "parameters": [],
       "returns": "boolean",
       "source": "core/game/hooks.cpp",
+      "verification_scopes": [
+        "actual_game"
+      ],
       "runtime_evidence": [
         {
           "verification_scope": "actual_game",
           "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
           "name": "cutscene.available"
         }
-      ]
+      ],
+      "verified_runtime": true
     },
     {
       "name": "cutscene.play",
@@ -144986,10 +144986,6 @@
       "level": "advanced",
       "status": "documented_source",
       "callable": true,
-      "verified_runtime": true,
-      "verification_scopes": [
-        "actual_game"
-      ],
       "parameters": [
         {
           "name": "id",
@@ -145010,13 +145006,17 @@
       ],
       "returns": "void",
       "source": "core/game/hooks.cpp",
+      "verification_scopes": [
+        "actual_game"
+      ],
       "runtime_evidence": [
         {
           "verification_scope": "actual_game",
           "observed_result": "Нативный вызов в Cutscene Viewer: зарегистрированная RF2-сцена стартовала в Xenus.",
           "name": "cutscene.play"
         }
-      ]
+      ],
+      "verified_runtime": true
     }
   ],
   "discovered": [
@@ -157044,8 +157044,8 @@
     "advanced": 2816,
     "sdk_exact_callable": 2514,
     "sdk_named_callable": 2514,
-    "sdk_abi_type_match": 2508,
-    "sdk_abi_review_required": 6,
+    "sdk_abi_type_match": 2514,
+    "sdk_abi_review_required": 0,
     "discovered": 263,
     "excluded": 369,
     "non_callable_data": 144

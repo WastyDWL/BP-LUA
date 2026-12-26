@@ -11,6 +11,7 @@
 //   pose.unset(id, запись) — снять подмену одной записи
 //   pose.calls() -> вызовов всего
 #include "pose.h"
+#include "compat.h"
 #include "ragdoll.h"
 #include "gfx.h"
 #include "log.h"
@@ -391,6 +392,8 @@ int l_drawing(lua_State* L) { lua_pushinteger(L, t_cur_entity); return 1; }
 bool hook_at(uintptr_t a, const uint8_t* sig, size_t n, void* detour, void** orig, void** target, const char* what) {
     std::vector<uint8_t> b(n);
     if (!plat::safe_read(a, b.data(), n) || memcmp(b.data(), sig, n) != 0) { logf("pose: %s — неожиданный код, не перехвачено", what); return false; }
+    const char* module = a>=0x69000000 ? "verender2.dll" : "dx8render.dll";
+    if (!bp::compat::hook_target(module,"@pose",a)) return false;
     if (MH_CreateHook((void*)a, detour, orig) == MH_OK && bp::mh::enable((void*)a) == MH_OK) {
         *target = (void*)a;
         logf("pose: %s перехвачено (%p)", what, (void*)a);
@@ -417,6 +420,7 @@ void install() {
     }
     uintptr_t a = plat::proc_address("vital.dll", "?clGetEntityAnimParams@@YAHHQAM0PAUtMorphParams@@HPAE@Z");
     if (!a) { log_line("pose: vital.dll!clGetEntityAnimParams не найдена"); return; }
+    if (!bp::compat::hook_target("vital.dll","?clGetEntityAnimParams@@YAHHQAM0PAUtMorphParams@@HPAE@Z",a)) return;
     if (MH_CreateHook((void*)a, (void*)&hook, (void**)&g_orig) == MH_OK && bp::mh::enable((void*)a) == MH_OK) {
         g_target = (void*)a;
         logf("pose: хук clGetEntityAnimParams установлен (%p)", (void*)a);

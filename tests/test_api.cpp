@@ -27,6 +27,18 @@ void CC(cdecl) f_addexp(int id, float v) { g_last_exp_id = id; g_last_exp = v; }
 void BP_TEST_THIS f_select(int* self BP_TEST_EDX, int w) { *self = w; }
 unsigned char CC(cdecl) f_pause() { return 1; }
 float CC(cdecl) f_mass(int id) { return id * 2.25f; }
+int CC(cdecl) f_focus(int a) { return a+65536; }
+double CC(cdecl) f_time() { return 1000000000.125; }
+int CC(cdecl) f_msg(int a,int b,void* c,void* d) { return a==3 && b==7 && c==(void*)0x1234 && d==nullptr ? 91 : -1; }
+unsigned char* CC(cdecl) f_pw(int v) { return v==-1 ? reinterpret_cast<unsigned char*>(0x12345) : nullptr; }
+#if defined(_MSC_VER) && defined(_M_IX86)
+// Return signed AL with deliberately dirty upper EAX, as permitted by the x86 ABI.
+__declspec(naked) char CC(cdecl) f_level(int) { __asm { mov eax, 0x123456FE } __asm { ret } }
+__declspec(naked) char CC(cdecl) f_param(int,int) { __asm { mov eax, 0x76543205 } __asm { ret } }
+#else
+char CC(cdecl) f_level(int) { return -2; }
+char CC(cdecl) f_param(int,int) { return 5; }
+#endif
 }
 static int fails = 0;
 int main(int argc, char** argv) {
@@ -42,10 +54,24 @@ int main(int argc, char** argv) {
     test_register_proc("game.dll", "gameNewFrame", (uintptr_t)&f_pause);
     test_register_proc("vital.dll", "?stGetPause@@YAEXZ", (uintptr_t)&f_pause);
     test_register_proc("vital.dll", "?sidGetMass@@YAMH@Z", (uintptr_t)&f_mass);
+    test_register_proc("vital.dll","clGetFocus",(uintptr_t)&f_focus);
+    test_register_proc("vital.dll","GetCurTime",(uintptr_t)&f_time);
+    test_register_proc("vital.dll","msgSendOutside",(uintptr_t)&f_msg);
+    test_register_proc("vital.dll","pwNewInitBuffer",(uintptr_t)&f_pw);
+    test_register_proc("game.dll","upgradeGetLevel",(uintptr_t)&f_level);
+    test_register_proc("game.dll","upgradeGetParameterLevel",(uintptr_t)&f_param);
     bp::Config cfg;
     bp::Providers prov; prov.player_ptr = []() -> uintptr_t { return 0; };
     auto& host = bp::LuaHost::get();
     if (!host.start(argc > 1 ? argv[1] : "tests/api_root", cfg, prov)) { printf("FAIL: start\n"); return 1; }
+    if(host.run_string(R"lua(
+        assert(bp.vital.clGetFocus(10)==65546)
+        assert(bp.vital.GetCurTime()==1000000000.125)
+        assert(bp.vital.msgSendOutside(3,7,0x1234,nil)==91)
+        assert(bp.vital.pwNewInitBuffer(-1)==0x12345)
+        assert(bp.game.upgradeGetLevel(1)==-2)
+        assert(bp.game.upgradeGetParameterLevel(1,2)==5)
+    )lua","=sdk_abi_regression")!=0){printf("FAIL: six SDK ABI regressions\n");++fails;}
     if(host.run_string(R"lua(
         assert(bp.game.sideGetEnemyCount_with_integer(2)==102)
         assert(bp.game.sideGetEnemyCount_with_integer_and_integer(4,5)==4005)

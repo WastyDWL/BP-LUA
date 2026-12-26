@@ -13,6 +13,7 @@ for key in ('discovered','excluded','non_callable_data'):
 assert len({x['name'] for x in catalog['public']+catalog['advanced']})==len(catalog['public']+catalog['advanced'])
 native=[x for x in catalog['advanced'] if x.get('dll') and x.get('export')]
 assert {x['name'] for x in catalog['advanced'] if x not in native} == {'cutscene.available','cutscene.play'}
+assert {x['name'] for x in catalog['public'] if x['name'].startswith('bp.cinematics.')} == {'bp.cinematics.is_busy','bp.cinematics.list','bp.cinematics.play_avi','bp.cinematics.play_rf2','bp.cinematics.state','bp.cinematics.status','bp.cinematics.stop_avi'}
 bykey={(x['dll'],x['export']):x for x in native}
 for mod in ('game','vital'):
     rows=list(csv.DictReader((root/f'docs/reverse/{mod}.dll.exports.csv').open(encoding='utf-8-sig')))
@@ -28,11 +29,11 @@ for mod in ('game','vital'):
         assert not x['sdk_abi_type_match'] is False, 'Steam-generated signature disagrees with exact SDK types'
 known=[x for x in catalog['advanced'] if x['source']=='lua/bp/known.lua']
 assert len(known)==47 and all(x['sdk_exact_signature'] for x in known)
-assert {x['name'] for x in known if x['status']=='abi_review_required'}=={
- 'bp.game.upgradeGetLevel','bp.game.upgradeGetParameterLevel','bp.vital.clGetFocus','bp.vital.msgSendOutside','bp.vital.GetCurTime','bp.vital.pwNewInitBuffer'}
-assert all(x['sdk_abi_type_match'] is False for x in known if x['status']=='abi_review_required')
+assert all(x['sdk_abi_type_match'] is True for x in known)
+assert not any(x['status']=='abi_review_required' for x in known)
 assert sum(x['sdk_exact_signature'] for x in native)==2514
-assert sum(x['sdk_abi_type_match'] is True for x in native)==2508
+assert sum(x['sdk_abi_type_match'] is True for x in native)==2514
+assert catalog['counts']['sdk_abi_review_required']==0
 assert all(p['sdk_name'] for x in native if x['sdk_exact_signature'] for p in x['parameters'])
 found=next(x for x in catalog['discovered'] if x.get('export')=='missionAccomplish')
 assert [p['sdk_name'] for p in found['parameters']]==['mission_id','subid','bSetTriger'] and not found['callable']

@@ -15,6 +15,7 @@
 // экрана для настроек), frontend.restart() — bp-launcher.exe --wait <pid> (дождётся выхода, применит
 // save\mpsettings.ini к GAME.INI, снова Xenus.exe -mpmenu) и закрыть окно игры.
 #include "frontend.h"
+#include "compat.h"
 #include "gfx.h"
 #include "log.h"
 #include "platform.h"
@@ -165,6 +166,7 @@ void install() {
         logf("frontend: кадр меню Xenus не опознан — меню мультиплеера недоступно");
         return;
     }
+    if (!bp::compat::hook_target("xenus.exe","@frontend",reinterpret_cast<uintptr_t>(target))) return;
     if (MH_CreateHook(target, (void*)&hook_menu, (void**)&g_orig_menu) != MH_OK || bp::mh::enable(target) != MH_OK) {
         g_orig_menu = nullptr;
         logf("frontend: перехват кадра меню не установлен");

@@ -18,6 +18,7 @@
 //   ai.stand(юнит, секунд, присесть, спокойно) — в программу юнита: стоять (или присев) столько, оружие наготове
 //   (спокойно = true — руки опущены, как у прохожего)
 #include "ai.h"
+#include "compat.h"
 #include "log.h"
 #include "platform.h"
 #include "MinHook.h"
@@ -219,6 +220,7 @@ int l_available(lua_State* L) { lua_pushboolean(L, g_orig != nullptr); return 1;
 bool hook_one(const char* sym, void* detour, void** orig) {
     uintptr_t fn = plat::proc_address("game.dll", sym);
     if (!fn) { logf("ai: %s не найден", sym); return false; }
+    if (!bp::compat::hook_target("game.dll",sym,fn)) return false;
     if (MH_CreateHook((void*)fn, detour, orig) != MH_OK || bp::mh::enable((void*)fn) != MH_OK) {
         logf("ai: хук %s не встал", sym); *orig = nullptr; return false;
     }

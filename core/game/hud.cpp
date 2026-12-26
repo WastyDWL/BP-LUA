@@ -25,6 +25,7 @@
 //   окна, смерть, диалоги. Все пути открытия (клавиша, сообщение msgShowInventory из game.dll, обыск) идут
 //   через HUD_ShowInventory — ядро перехватывает её для своих окон модов (hud.override_inventory).
 #include "hud.h"
+#include "compat.h"
 #include "gfx.h"
 #include "log.h"
 #include "lua_host.h"
@@ -813,7 +814,7 @@ int l_minimap_rect(lua_State* L) {
 bool install() {
     uintptr_t exe = (uintptr_t)GetModuleHandleA(nullptr);
     uintptr_t a = exe + 0x4B740;
-    if (bytes_match(a, "A1 ?? ?? ?? ?? 53 8B 5C 24 08 F6 C3 40")) {
+    if (bytes_match(a, "A1 ?? ?? ?? ?? 53 8B 5C 24 08 F6 C3 40") && bp::compat::hook_target("xenus.exe","@hud_set",a)) {
         uint32_t p = 0;
         plat::safe_read(a + 1, &p, 4);
         g_mask = (volatile int*)(uintptr_t)p;
@@ -832,7 +833,7 @@ bool install() {
     } else log_line("hud: флаг отрисовки HUD не найден (другая сборка Xenus.exe?)");
 
     uintptr_t lg = plat::proc_address("game.dll", "logAddMessage");
-    if (lg && bytes_match(lg, "A1 ?? ?? ?? ?? 8B 04 C5")) {
+    if (lg && bp::compat::hook_target("game.dll","logAddMessage",lg) && bytes_match(lg, "A1 ?? ?? ?? ?? 8B 04 C5")) {
         if (MH_CreateHook((void*)lg, (void*)&h_log, (void**)&o_log) == MH_OK && bp::mh::enable((void*)lg) == MH_OK)
             logf("hud: logAddMessage перехвачена (%p)", (void*)lg);
         else o_log = nullptr;
@@ -840,16 +841,16 @@ bool install() {
     find_objects();
 
     uintptr_t cp = exe + 0x31410, mm = exe + 0x47C80;
-    if (bytes_match(cp, "A1 ?? ?? ?? ?? 81 EC A0 00 00 00 F6 C4 20") &&
+    if (bp::compat::hook_target("xenus.exe","@hud_compass",cp) && bytes_match(cp, "A1 ?? ?? ?? ?? 81 EC A0 00 00 00 F6 C4 20") &&
         MH_CreateHook((void*)cp, (void*)&h_compass, (void**)&o_compass) == MH_OK && bp::mh::enable((void*)cp) == MH_OK)
         logf("hud: компас перехвачен (%p)", (void*)cp);
     else { o_compass = nullptr; log_line("hud: функция компаса не найдена (другая сборка Xenus.exe?)"); }
     uintptr_t sg = exe + 0x1C0F0;
-    if (bytes_match(sg, "A1 ?? ?? ?? ?? 85 C0 0F 84 ?? ?? ?? ?? F6 05 ?? ?? ?? ?? 09 0F 85") &&
+    if (bp::compat::hook_target("xenus.exe","@hud_signal",sg) && bytes_match(sg, "A1 ?? ?? ?? ?? 85 C0 0F 84 ?? ?? ?? ?? F6 05 ?? ?? ?? ?? 09 0F 85") &&
         MH_CreateHook((void*)sg, (void*)&h_signal, (void**)&o_signal) == MH_OK && bp::mh::enable((void*)sg) == MH_OK)
         logf("hud: значок фракции перехвачен (%p)", (void*)sg);
     else { o_signal = nullptr; log_line("hud: функция значка фракции не найдена (другая сборка Xenus.exe?)"); }
-    if (bytes_match(mm, "55 8B EC 83 E4 F8 B8 80 24 00 00 E8") &&
+    if (bp::compat::hook_target("xenus.exe","@hud_minimap",mm) && bytes_match(mm, "55 8B EC 83 E4 F8 B8 80 24 00 00 E8") &&
         MH_CreateHook((void*)mm, (void*)&h_minimap, (void**)&o_minimap) == MH_OK && bp::mh::enable((void*)mm) == MH_OK)
         logf("hud: миникарта перехвачена (%p)", (void*)mm);
     else { o_minimap = nullptr; log_line("hud: функция миникарты не найдена (другая сборка Xenus.exe?)"); }
@@ -860,7 +861,7 @@ bool install() {
         { exe + 0x2C620, "55 8B EC 83 E4 F8 B8 24 24 00 00 E8 ?? ?? ?? ?? 8A 45 08 8B", (void*)&h_choice_panel, (void**)&o_choice_panel, "панель вариантов" },
     };
     for (auto& d : dlg_hooks) {
-        if (bytes_match(d.at, d.sig) && MH_CreateHook((void*)d.at, d.hook, d.orig) == MH_OK && bp::mh::enable((void*)d.at) == MH_OK)
+        if (bytes_match(d.at, d.sig) && bp::compat::hook_target("xenus.exe","@hud_dialog",d.at) && MH_CreateHook((void*)d.at, d.hook, d.orig) == MH_OK && bp::mh::enable((void*)d.at) == MH_OK)
             logf("hud: диалог — %s перехвачена (%p)", d.what, (void*)d.at);
         else { *d.orig = nullptr; logf("hud: диалог — %s не найдена (другая сборка Xenus.exe?)", d.what); }
     }
@@ -877,7 +878,7 @@ bool install() {
     } else log_line("hud: счётчик патронов не найден (другая сборка Xenus.exe?)");
     // окно инвентаря: HUD_ShowInventory (экспорт) и закрытие (ищем по записи -1 в ту же ячейку вкладки)
     uintptr_t si = plat::proc_address(nullptr, "?HUD_ShowInventory@@YAXHH@Z");
-    if (si && bytes_match(si, "53 56 8B 74 24 0C 57 6A 01 89 35")) {
+    if (si && bp::compat::hook_target("xenus.exe","?HUD_ShowInventory@@YAXHH@Z",si) && bytes_match(si, "53 56 8B 74 24 0C 57 6A 01 89 35")) {
         uint32_t tab = 0;
         plat::safe_read(si + 11, &tab, 4);
         g_inv_tab = (volatile int*)(uintptr_t)tab;
@@ -897,7 +898,7 @@ bool install() {
             }
         }
         uintptr_t tb = exe + 0x4C440;
-        if (bytes_match(tb, "A0 20 54 56 5B 0F B6 C8 83 F9 05 0F 87") &&
+        if (bp::compat::hook_target("xenus.exe","@hud_tab",tb) && bytes_match(tb, "A0 20 54 56 5B 0F B6 C8 83 F9 05 0F 87") &&
             MH_CreateHook((void*)tb, (void*)&h_tabbuild, (void**)&o_tabbuild) == MH_OK && bp::mh::enable((void*)tb) == MH_OK)
             logf("hud: построение вкладки окна перехвачено (%p)", (void*)tb);
         else { o_tabbuild = nullptr; log_line("hud: построение вкладки окна не найдено (другая сборка Xenus.exe?)"); }
@@ -914,7 +915,7 @@ bool install() {
     } else log_line("hud: HUD_ShowInventory не найдена по ожидаемым байтам");
     uintptr_t gd = (uintptr_t)GetModuleHandleA("game.dll");
     uintptr_t ts = plat::proc_address("game.dll", "tutorialShow");
-    if (ts && bytes_match(ts, "B8 00 10 00 00 E8 ?? ?? ?? ?? A1 ?? ?? ?? ?? 85 C0 75 09 33 C0 81 C4 00 10 00 00 C3 A0 ?? ?? ?? ?? 56 33 D2 84 C0 57 74 41 8B BC 24 0C 10 00 00 8B 35 ?? ?? ?? ?? B9")
+    if (ts && bp::compat::hook_target("game.dll","tutorialShow",ts) && bytes_match(ts, "B8 00 10 00 00 E8 ?? ?? ?? ?? A1 ?? ?? ?? ?? 85 C0 75 09 33 C0 81 C4 00 10 00 00 C3 A0 ?? ?? ?? ?? 56 33 D2 84 C0 57 74 41 8B BC 24 0C 10 00 00 8B 35 ?? ?? ?? ?? B9")
         && bytes_match(ts + 0x87, "E8")) {
         uint32_t en = 0, ft = 0, tbl = 0; int32_t rel = 0;
         plat::safe_read(ts + 0xB, &en, 4);

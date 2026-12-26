@@ -446,11 +446,16 @@ if __name__=='__main__':
  # Non-exported research entry: Godot reconstructs original cutscene logic, but
  # this discovery must not produce an autocomplete/native code pointer.
  discovered.append({'name':'game.dll!internal_cutscene_dispatch','display_name':'Внутренний запуск кат-сцены','category':'Миссии и сценарии','description':'Исследована внутренняя функция запуска кат-сцен; не экспортирована, нестандартные регистровые аргументы, требуется загрузка SMID и проверка версии. Не является доступным BP-Lua API.','status':'research_internal','callable':False,'verified_runtime':False,'dll':'game.dll','source':'docs/reverse/reverse-notes.md:171–180','signature':None,'parameters':[]})
+ # Preserve separately documented helpers whose API cannot be inferred from native exports.
+ curated=json.loads((ROOT/'docs/core/api-curated.json').read_text(encoding='utf-8'))
+ public+=curated['public'];advanced+=curated['advanced']
+ for e in public+advanced:
+  if e['name'] in curated['overrides']:e.update(curated['overrides'][e['name']])
  for a in (public,advanced):
   names=[x['name'] for x in a];assert len(names)==len(set(names)), 'duplicate Lua catalog names'
  assert all(x['callable'] is False for x in discovered+excluded+data)
  unmatched_evidence=attach_runtime_evidence(public+advanced)
- counts={'public':len(public),'advanced':len(advanced),'sdk_exact_callable':sum(x['sdk_exact_signature'] for x in advanced),'sdk_named_callable':sum(x['sdk_named_parameters'] for x in advanced),'sdk_abi_type_match':sum(x['sdk_abi_type_match'] is True for x in advanced),'sdk_abi_review_required':sum(x['sdk_abi_type_match'] is False for x in advanced),'discovered':len(discovered),'excluded':len(excluded),'non_callable_data':len(data)}
+ counts={'public':len(public),'advanced':len(advanced),'sdk_exact_callable':sum(bool(x.get('sdk_exact_signature')) for x in advanced),'sdk_named_callable':sum(bool(x.get('sdk_named_parameters')) for x in advanced),'sdk_abi_type_match':sum(x.get('sdk_abi_type_match') is True for x in advanced),'sdk_abi_review_required':sum(x.get('sdk_abi_type_match') is False for x in advanced),'discovered':len(discovered),'excluded':len(excluded),'non_callable_data':len(data)}
  actual={'schema_version':2,'lua_version':'5.4.7','public':public,'advanced':advanced,'discovered':discovered,'excluded':excluded,'non_callable_data':data,'counts':counts,
   'sdk_metadata':{mod:{k:v for k,v in spec.items() if k!='functions'} for mod,spec in metadata['modules'].items()},
   'additional_runtime_evidence':unmatched_evidence}

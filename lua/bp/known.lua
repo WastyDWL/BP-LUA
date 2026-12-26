@@ -13,15 +13,15 @@ local K = {}
 -- { имя экспорта, соглашение (c/s/t/f), "параметры>результат" } — формат как в api_*.lua
 K.natives = {
     ["vital.dll"] = {
-        clGetFocus           = { "clGetFocus", "c", "i>h" },             -- (10) -> индекс игрока в sv_ent
+        clGetFocus           = { "clGetFocus", "c", "i>i" },             -- (10) -> индекс игрока в sv_ent
         stInventoryItemCount = { "stInventoryItemCount", "c", "ii>i" },  -- (владелец, SID предмета) -> сколько есть
         sidGetName           = { "sidGetName", "c", "ip>v" },            -- (SID, буфер cp1251) — имя предмета/объекта
-        msgSendOutside       = { "msgSendOutside", "c", "iiii>i" },
+        msgSendOutside       = { "msgSendOutside", "c", "iipp>i" },
         -- создание сущностей: буфер свойств класса (см. bp.npc)
         EN_GetFreePID        = { "EN_GetFreePID", "c", "i>i" },          -- (1/2) -> свободный PID (индекс sv_ent)
         EN_RemoveFromScene   = { "EN_RemoveFromScene", "c", "p>v" },     -- #401: убрать сущность из мира
-        GetCurTime           = { "GetCurTime", "c", ">f" },              -- #1053: время игры, сек
-        pwNewInitBuffer      = { "pwNewInitBuffer", "c", "u>p" },        -- #206: (FourCC класса) -> буфер
+        GetCurTime           = { "GetCurTime", "c", ">d" },              -- #1053: время игры, сек
+        pwNewInitBuffer      = { "pwNewInitBuffer", "c", "i>p" },        -- #206: (FourCC класса) -> буфер
         pwDeleteInitBuffer   = { "pwDeleteInitBuffer", "c", "p>v" },     -- #208
         pwGetBufferSize      = { "pwGetBufferSize", "c", "p>i" },        -- размер буфера свойств в байтах: заголовок 'SZ',
                                                                          -- [+8] + [+0xA]; самодостаточен (смещения, строки внутри)
@@ -72,9 +72,9 @@ K.natives = {
         -- улучшения оружия: уровень на экземпляре (макс. по параметрам "#…" копии SID; 0 — не улучшено). Родное окно
         -- красит ячейку: 1–2 — синим (0xFFBFBFFF), 3–4 — оранжевым (0xFFFFBF00). Навык улучшения — gameGetUpgradeSkill:
         -- (0 или 0x20 — сам Сол) [игрок+0x1A220]·0.01, мастер — 1.0. Удача своими руками: s²·0.00006 + 0.51875 (s 0..100)
-        upgradeGetLevel      = { "upgradeGetLevel", "c", "i>i" },        -- #84: (SID) -> уровень (байт)
+        upgradeGetLevel      = { "upgradeGetLevel", "c", "i>c" },        -- #84: (SID) -> уровень (байт)
         gameGetUpgradeSkill  = { "gameGetUpgradeSkill", "c", "i>f" },    -- #76: (0/0x20 — сам, иначе мастер)
-        upgradeGetParameterLevel = { "upgradeGetParameterLevel", "c", "ii>i" }, -- #85: (SID, номер параметра) -> уровень
+        upgradeGetParameterLevel = { "upgradeGetParameterLevel", "c", "ii>c" }, -- #85: (SID, номер параметра) -> уровень
         gameGetUpgradePrice  = { "gameGetUpgradePrice", "c", "iip>f" },  -- #75: (кто 0x20/мастер, SID оружия, &наборы[5])
         upgradeGetSidDescStr = { "upgradeGetSidDescStr", "c", "ip>v" },  -- #86: (SID, буфер) — строка описания предмета
     },

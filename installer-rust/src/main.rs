@@ -256,7 +256,7 @@ impl App {
     unsafe fn chrome(&mut self, step: &str) {
         let a = self.label("BP-LUA  •  Установщик", 26, 14, 500, 35, self.title);
         let b = self.label(
-            "0.1.0 RC2   /   Xenus: Точка кипения",
+            "0.1.0 RC3 EXPERIMENTAL   /   Xenus: Точка кипения",
             28,
             49,
             645,

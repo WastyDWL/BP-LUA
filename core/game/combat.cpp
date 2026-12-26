@@ -29,6 +29,7 @@
 //   combat.stats() -> { frames, own, fired, reloads, blind, held_reaction, passed }
 //   combat.suppression(id) -> 0..2
 #include "combat.h"
+#include "compat.h"
 #include "ragdoll.h"
 #include "lua_host.h"
 #include "log.h"
@@ -573,7 +574,14 @@ void on_bullet(const float* origin, const float* dir, int shooter) {
 void install() {
     HMODULE gm = GetModuleHandleA("game.dll");
     if ((uintptr_t)gm != 0x62000000) { logf("combat: game.dll другой сборки — стрельба NPC родная"); return; }
-    g_now = *(float**)0x620E9440;
+    const uintptr_t fire=plat::proc_address("game.dll","?FireFrame@t_mhitman@@UAEXXZ");
+    if (!bp::compat::hook_target("game.dll","?FireFrame@t_mhitman@@UAEXXZ",fire)) return;
+    float* now=nullptr; float probe=0;
+    if (!plat::safe_read(0x620E9440,&now,sizeof now) || !now ||
+        !plat::safe_read(reinterpret_cast<uintptr_t>(now),&probe,sizeof probe)) {
+        logf("compat: combat timer address unavailable"); return;
+    }
+    g_now = now;
     g_game = (uintptr_t)gm;
     g_varint = (VarInt_t)plat::proc_address("vital.dll", "?mdlGetVarInt@@YAHHH@Z");                                           // как FireFrame: [0x620E9440] -> время
     g_sv_ent = plat::proc_address("vital.dll", "?sv_ent@@3PAPAVt_entity@@A");
@@ -593,7 +601,7 @@ void install() {
     // солдаты (t_robot)
     g_wpn_dofire = (WpnDoFire_t)plat::proc_address("game.dll", "?DoFire@t_virtualweapon@@QAEXQAM0H@Z");
     uintptr_t rf = plat::proc_address("game.dll", "?FireFrame@t_robot@@UAEXXZ");
-    if (rf && g_now && g_svfire && g_wpncode && g_wpn_dofire &&
+    if (rf && bp::compat::hook_target("game.dll","?FireFrame@t_robot@@UAEXXZ",rf) && g_now && g_svfire && g_wpncode && g_wpn_dofire &&
         MH_CreateHook((void*)rf, (void*)&hook_frame_robot, (void**)&g_orig_frame_robot) == MH_OK && bp::mh::enable((void*)rf) == MH_OK)
         logf("хук combat_soldier установлен (t_robot::FireFrame = %p) — стрельба солдат своя", (void*)rf);
     uintptr_t vb = plat::proc_address("game.dll", "?DoCreateBullet@t_virtualweapon@@QAEXFHQAM0MH@Z");

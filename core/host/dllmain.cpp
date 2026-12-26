@@ -24,6 +24,7 @@
 #include "plrhook.h"
 #include "clguard.h"
 #include "crashlog.h"
+#include "compat.h"
 
 static volatile LONG g_started = 0;
 static bp::Config g_cfg;
@@ -37,13 +38,14 @@ static DWORD WINAPI InitThread(LPVOID) {
     bp::log_init((dir + "\\bp-lua.log").c_str());
     g_cfg = bp::load_config(root + "\\bp-lua.ini");
     bp::logf("bp-lua 0.1.0: старт, папка %s", dir.c_str());
+    if (!bp::compat::preflight()) return 0;
     bp::netfix::report();
     bp::crashlog::install((dir + "\\bp-lua.log").c_str());   // падения: место и цепочка вызовов в журнал
 
     // Подмена файлов — как можно раньше: текстуры интерфейса движок грузит при запуске
     if (!g_cfg.disable_file_override) {
         for (int i = 0; i < 5000 && !GetModuleHandleA("vital.dll"); ++i) Sleep(1);
-        if (GetModuleHandleA("vital.dll")) bp::fileov::install(root);
+        if (bp::compat::known_loaded("vital.dll")) bp::fileov::install(root);
     }
 
     // game.dll загружает сам движок (vital.dll); ждём её появления
@@ -59,6 +61,7 @@ static DWORD WINAPI InitThread(LPVOID) {
     }
     bp::logf("game.dll=%p vital.dll=%p (ожидание %lu мс)", (void*)GetModuleHandleA("game.dll"),
              (void*)GetModuleHandleA("vital.dll"), (unsigned long)(GetTickCount() - t0));
+    if (!bp::compat::verify_loaded_core()) { bp::fileov::stop_new_overrides(); return 0; }
     bp::netfix::install_netlog();
     bp::plrhook::install();       // t_player «чужих» игроков (куклы мультиплеера)
     bp::clguard::install();       // разбор пакетов клиента: номер сущности >= 4096 не роняет игру (P-06)
@@ -95,7 +98,7 @@ static bool in_game_process() {
 static void StartOnce() {
     if (!in_game_process()) return;
     if (InterlockedCompareExchange(&g_started, 1, 0) != 0) return;
-    bp::netfix::install_early();      // сразу, до WinMain: мьютекс «уже запущено» проверяется в его начале
+    if (bp::compat::known_loaded("xenus.exe")) bp::netfix::install_early();      // сразу, до WinMain: мьютекс «уже запущено» проверяется в его начале
     HANDLE h = CreateThread(nullptr, 0, InitThread, nullptr, 0, nullptr);
     if (h) CloseHandle(h); else InterlockedExchange(&g_started, 0);
 }

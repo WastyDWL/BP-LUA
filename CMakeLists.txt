@@ -69,7 +69,7 @@ set(MINHOOK_SOURCES
 set(BP_CORE_HOST
   core/host/dllmain.cpp core/host/config.cpp core/host/log.cpp core/host/lua_host.cpp core/host/lua_bindings.cpp
   core/host/lua_native.cpp core/host/native_call.cpp core/host/platform_win.cpp core/host/override.cpp
-  core/host/crashlog.cpp)
+  core/host/crashlog.cpp core/host/compat.cpp)
 set(BP_CORE_GAME
   core/game/hooks.cpp core/game/gfx_render.cpp core/game/gfx_input.cpp core/game/gfx_love.cpp core/game/gfx_hooks.cpp
   core/game/hud.cpp core/game/game_tex.cpp core/game/pose.cpp core/game/ragdoll.cpp core/game/ai.cpp
@@ -110,7 +110,7 @@ if(MSVC)
   add_executable(bp-lua-sandbox
     tests/sandbox/sandbox.cpp
     core/host/config.cpp core/host/log.cpp core/host/lua_host.cpp core/host/lua_bindings.cpp core/host/lua_native.cpp
-    core/host/native_call.cpp core/host/platform_win.cpp
+    core/host/native_call.cpp core/host/platform_win.cpp core/host/compat.cpp
     core/game/gfx_render.cpp core/game/gfx_input.cpp core/game/gfx_love.cpp core/game/hud.cpp
     ${LUA_SOURCES} ${MINHOOK_SOURCES})
   target_include_directories(bp-lua-sandbox PRIVATE ${BP_CORE_INCLUDE} ${LUA_DIR} ${MINHOOK_DIR}/include ${CMAKE_CURRENT_SOURCE_DIR}/third_party)
@@ -198,5 +198,10 @@ if(BP_BUILD_TESTS AND MSVC)
   set_property(TARGET bp-test-mission-input PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
   add_test(NAME bp-mission-input COMMAND bp-test-mission-input)
   set_tests_properties(bp-mission-input PROPERTIES TIMEOUT 30)
-  add_custom_target(bp-host-tests DEPENDS bp-test-native bp-test-host bp-test-api bp-test-runtime bp-test-lifecycle bp-test-platform bp-test-mission-input)
+  add_executable(bp-test-compat tests/test_compat.cpp)
+  target_include_directories(bp-test-compat PRIVATE core/host)
+  target_compile_options(bp-test-compat PRIVATE /W3 /EHsc /utf-8)
+  add_test(NAME bp-compat COMMAND bp-test-compat)
+  set_tests_properties(bp-compat PROPERTIES TIMEOUT 30)
+  add_custom_target(bp-host-tests DEPENDS bp-test-compat bp-test-native bp-test-host bp-test-api bp-test-runtime bp-test-lifecycle bp-test-platform bp-test-mission-input)
 endif()

@@ -12,6 +12,7 @@
 //   (пуля, урон); ev.cancel = true — не вызывать. Кукле флаги стрельбы приходят сетевой таблицей: readmsg ->
 //   AdjustAnimation -> clDoFire -> svDoFire -> DoCreateBullet падал (владелец оружия куклы не найден).
 #include "plrhook.h"
+#include "compat.h"
 #include "log.h"
 #include "lua_host.h"
 #include "MinHook.h"
@@ -115,7 +116,7 @@ void __fastcall h_model(void* self, void* edx, char* out) {
 
 bool hook(HMODULE m, const char* sym, void* detour, void** orig) {
     void* t = (void*)GetProcAddress(m, sym);
-    if (!t) return false;
+    if (!t || !bp::compat::hook_target("game.dll",sym,reinterpret_cast<uintptr_t>(t))) return false;
     return MH_CreateHook(t, detour, orig) == MH_OK && MH_EnableHook(t) == MH_OK;
 }
 

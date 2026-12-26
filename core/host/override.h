@@ -9,6 +9,7 @@ namespace fileov {
 
 // Сканирует папки подмен и ставит перехваты файловой системы игры (до загрузки ресурсов). Возвращает число файлов.
 int install(const std::string& bp_root);
+void stop_new_overrides();
 std::vector<std::string> list();   // относительные пути подменённых файлов
 
 } // namespace fileov

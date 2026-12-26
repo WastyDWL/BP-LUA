@@ -10,6 +10,7 @@
 // устаревает, текстура собирается из подмены и кэшируется заново. Без подмены время снова не совпадёт —
 // игра пересоберёт кэш из своего файла.
 #include "override.h"
+#include "compat.h"
 #include "log.h"
 #include "MinHook.h"
 
@@ -42,6 +43,7 @@ Seek_t o_seek = nullptr; Tell_t o_tell = nullptr; Close_t o_close = nullptr; Inf
 
 struct OvFile { std::string path; uint32_t time; };
 std::mutex g_mu;
+std::atomic<bool> g_accept_overrides{true};
 std::unordered_map<std::string, OvFile> g_files;        // относительный путь (строчные, '\') -> подмена
 struct OpenOv { std::vector<uint8_t> data; uint32_t pos = 0; };
 std::unordered_map<void*, OpenOv> g_open;              // открытые дескрипторы с подменой
@@ -77,7 +79,7 @@ void scan_dir(const std::string& root, const std::string& rel) {
 }
 
 const OvFile* find(const char* name) {
-    if (!name || g_files.empty()) return nullptr;
+    if (!g_accept_overrides.load() || !name || g_files.empty()) return nullptr;
     auto it = g_files.find(norm(name));
     return it == g_files.end() ? nullptr : &it->second;
 }
@@ -210,7 +212,7 @@ int install(const std::string& bp_root) {
     for (auto& d : defs) {
         if (!ok) break;
         d.target = (void*)GetProcAddress(vital, d.sym);
-        if (!d.target || MH_CreateHook(d.target, d.detour, d.orig) != MH_OK) { logf("override: vital.dll!%s не перехвачена", d.sym); ok = false; break; }
+        if (!d.target || !bp::compat::hook_target("vital.dll",d.sym,reinterpret_cast<uintptr_t>(d.target)) || MH_CreateHook(d.target, d.detour, d.orig) != MH_OK) { logf("override: vital.dll!%s не перехвачена", d.sym); ok = false; break; }
         ++made;
     }
     if (ok) for (auto& d : defs) if (MH_EnableHook(d.target) != MH_OK) ok = false;
@@ -218,6 +220,8 @@ int install(const std::string& bp_root) {
     logf("override: подмена файлов %s, файлов: %u", ok ? "включена" : "НЕ включена", (unsigned)g_files.size());
     return ok ? (int)g_files.size() : 0;
 }
+
+void stop_new_overrides() { g_accept_overrides.store(false); }
 
 std::vector<std::string> list() {
     std::lock_guard<std::mutex> l(g_mu);
